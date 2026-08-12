@@ -1,0 +1,102 @@
+********************************************************************************
+*** Pegasus DRC SUMMARY
+***
+Execute on Date/Time    : Sat Aug  8 18:02:31 2026
+Pegasus VERSION         : 22.13-s008 Wed Dec 7 16:06:21 PST 2022
+Rule Deck Path          : /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl
+Rule Deck Title         :
+Layout System           : GDSII
+Layout Path             : ../outputs/picosoc.gds
+Current Directory       : /pnr_training/WORK_BATCH1/tonmoy_30/FINAL_PROJECT/pnr/pnr_test/GDS_flow
+User Name               : pnr_trai
+Maximum Results         : unlimited
+Maximum Result Vertices : 4096
+Layout Depth            : ALL
+Text Depth              : 0
+Summary File            : /pnr_training/WORK_BATCH1/tonmoy_30/FINAL_PROJECT/pnr/pnr_test/GDS_flow/fill.sum
+Geometry Flagging       : ACUTE = NO  ANGLED = NO  SKEW = NO  OFFGRID = NO
+                          NONSIMPLE POLYGON = NO  NONSIMPLE PATH = NO
+Keep Empty Checks       : YES
+Excluded Cells          : 
+Layout Primary Cell     : picosoc
+ASCII DRC Error Report  :
+DRC Results Database    : /pnr_training/WORK_BATCH1/tonmoy_30/FINAL_PROJECT/pnr/pnr_test/GDS_flow/picosoc.fill.gds.gz
+--------------------------------------------------------------------------------
+--- RUNNING TIME WARNINGS
+---
+--------------------------------------------------------------------------------
+--- ORIGINAL LAYER STATISTICS
+---
+LAYER diff_dg .............................. Total Original Geometry:        618 (    946453)
+LAYER tap_dg ............................... Total Original Geometry:        365 (    594330)
+LAYER nwell ................................ Total Original Geometry:        308 (    277601)
+LAYER hvi .................................. Total Original Geometry:          0 (         0)
+LAYER poly_dg .............................. Total Original Geometry:       4391 (   1957519)
+LAYER nsdm ................................. Total Original Geometry:        533 (    764329)
+LAYER psdm ................................. Total Original Geometry:        518 (    560757)
+LAYER licon ................................ Total Original Geometry:       9003 (   5654849)
+LAYER li1_dg ............................... Total Original Geometry:      16158 (   4199993)
+LAYER mcon ................................. Total Original Geometry:       3135 (   3771841)
+LAYER m1_dg ................................ Total Original Geometry:     171791 (   4603031)
+LAYER via1 ................................. Total Original Geometry:         91 (   1340272)
+LAYER m2_dg ................................ Total Original Geometry:     284022 (   3147462)
+LAYER via2 ................................. Total Original Geometry:         53 (     77657)
+LAYER m3_dg ................................ Total Original Geometry:      92692 (    231759)
+LAYER via3 ................................. Total Original Geometry:         36 (     49133)
+LAYER m4_dg ................................ Total Original Geometry:      30867 (     78878)
+LAYER via4 ................................. Total Original Geometry:          0 (         0)
+LAYER m5_dg ................................ Total Original Geometry:          0 (         0)
+LAYER capm ................................. Total Original Geometry:          0 (         0)
+LAYER cap2m ................................ Total Original Geometry:          0 (         0)
+LAYER vhvi ................................. Total Original Geometry:          0 (         0)
+LAYER uhvi ................................. Total Original Geometry:          0 (         0)
+LAYER SEALID ............................... Total Original Geometry:          0 (         0)
+LAYER areaid.ce ............................ Total Original Geometry:          4 (    102432)
+LAYER areaid.ft ............................ Total Original Geometry:          0 (         0)
+LAYER li_block ............................. Total Original Geometry:          0 (         0)
+LAYER m1_block ............................. Total Original Geometry:          7 (         7)
+LAYER m2_block ............................. Total Original Geometry:          7 (         7)
+LAYER m3_block ............................. Total Original Geometry:          4 (         4)
+LAYER m4_block ............................. Total Original Geometry:          7 (         7)
+LAYER m5_block ............................. Total Original Geometry:          7 (         7)
+LAYER diff_fill ............................ Total Original Geometry:          0 (         0)
+LAYER poly_fill ............................ Total Original Geometry:          0 (         0)
+LAYER li_fill .............................. Total Original Geometry:          0 (         0)
+LAYER m1_fill .............................. Total Original Geometry:          0 (         0)
+LAYER m2_fill .............................. Total Original Geometry:          0 (         0)
+LAYER m3_fill .............................. Total Original Geometry:          0 (         0)
+LAYER m4_fill .............................. Total Original Geometry:          0 (         0)
+LAYER m5_fill .............................. Total Original Geometry:          0 (         0)
+LAYER m1_fill_block ........................ Total Original Geometry:          0 (         0)
+LAYER m2_fill_block ........................ Total Original Geometry:          0 (         0)
+LAYER m3_fill_block ........................ Total Original Geometry:          0 (         0)
+LAYER m4_fill_block ........................ Total Original Geometry:          0 (         0)
+LAYER m5_fill_block ........................ Total Original Geometry:          0 (         0)
+LAYER diff_fill_block ...................... Total Original Geometry:          0 (         0)
+LAYER poly_fill_block ...................... Total Original Geometry:          0 (         0)
+LAYER li_fill_block ........................ Total Original Geometry:          0 (         0)
+--------------------------------------------------------------------------------
+--- WARNINGS FROM FLAG STATEMENT
+---
+--------------------------------------------------------------------------------
+--- RULECHECK RESULTS STATISTICS
+---
+RULECHECK LI_fillgen ................................... Total Result     505582 (    505582)
+RULECHECK diff_fillgen ................................. Total Result     100915 (    100915)
+RULECHECK diff_poly_fillgen_10 ......................... Total Result       3620 (      3620)
+RULECHECK diff_poly_fillgen_25 ......................... Total Result       6215 (      6215)
+RULECHECK diff_poly_fillgen_3 .......................... Total Result      11349 (     11349)
+RULECHECK m1_fillgen ................................... Total Result     299167 (    299167)
+RULECHECK m2_fillgen ................................... Total Result     316195 (    316195)
+RULECHECK m3_fillgen ................................... Total Result      51563 (     51563)
+RULECHECK m4_fillgen ................................... Total Result     223347 (    223347)
+RULECHECK m5_fillgen ................................... Total Result      27247 (     27247)
+RULECHECK poly_fillgen ................................. Total Result      10480 (     10481)
+--------------------------------------------------------------------------------
+--- SUMMARY
+---
+Total CPU Time                    : 17 + 101(s)
+Total Real Time (Init + Exec)     : 29(0 + 29)(s)
+Total Original Geometry           : 614617 (28358328)
+Total DRC RuleChecks              : 11
+Total DRC Results                 : 1555680 (1555681)

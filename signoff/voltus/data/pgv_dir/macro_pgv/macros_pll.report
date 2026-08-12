@@ -1,0 +1,20 @@
+
+==============================================================================
+Library path name:		macro_pgv/
+Library name:			macros_pll
+Hierarchical library:		NO
+User login:			rosel
+Date:				2015-Jul-22 16:16:09 (2015-Jul-22 23:16:09 GMT)
+ToolIdentifier: 		LIBGEN
+Application version: 		voltus_libGen Version v15.11-s048_1 (06/05/2015 01:35:46)
+Number of cells in library:	1
+==============================================================================
+Cell                PowerNets       Capacitance      PowerGrid Views
+---------------------------------------------------------------------------------------------------------------------|
+
+pll 
+                    VSS(0.0000)     1.5e-13          EARLY(2 taps)EM(81 taps) IR(81 taps)
+                    VDD(0.9000)     1.5e-13          EARLY(2 taps)EM(103 taps) IR(103 taps)
+ Cell Type = MACRO
+Coordinates in spice netlist do not match the coordinates in the layout. This may result in improper current taps creation. Check the coordinates in spice netlist and set -spice_subckts_xyscaling option in set_pg_library_mode command                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 

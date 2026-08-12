@@ -1,0 +1,1213 @@
+#CPF power intent data
+set ::CPF::AOBufUseCpfPGSpec {0}
+set ::CPF::addDownShifterToTable {0}
+set ::CPF::addIsoToTable {0}
+set ::CPF::addUpShifterToTable {0}
+set ::CPF::alias_commands {source define_library_set define_ecsm_libraries create_analysis_view create_bias_net create_delay_corner create_nominal_condition update_nominal_condition create_operating_condition create_operating_corner create_mode_transition create_power_mode update_power_mode create_power_domain update_power_domain define_always_on_cell define_open_source_input_pin define_power_clamp_cell define_isolation_cell define_level_shifter_cell define_power_switch_cell define_state_retention_cell create_isolation_logic create_level_shifter_logic create_power_switch_logic create_state_retention_logic create_isolation_rule update_isolation_rules create_level_shifter_rule update_level_shifter_rules create_power_switch_rule update_power_switch_rule create_state_retention_rule update_state_retention_rules create_ground_nets create_power_nets create_global_connection create_power_ground_connection identify_always_on_driver identify_power_logic set_cpf_version set_design end_design set_top_design set_macro_model set_floating_ports set_input_voltage_tolerance set_wire_feedthrough_ports end_macro_model set_instance set_scope set_hierarchy_separator set_array_naming_style set_register_naming_style set_power_target set_power_unit set_time_unit set_switching_activity update_delay_corner create_assertion_control set_sim_control assert_illegal_domain_configurations set_power_mode_control_group end_power_mode_control_group get_parameter include identify_secondary_domain set_equivalent_control_pins update_mode_transition define_related_power_pins set_analog_ports set_power_source_reference_pin define_global_cell create_mode create_pad_rule set_diode_ports set_pad_ports define_pad_cell define_power_clamp_pins update_design find_design_objects}
+array set ::CPF::always_cell {0,-cells BUFAO 0,-ground VSS 0,-power GVDD 0,-power_switchable VDD}
+array set ::CPF::always_driver {}
+set ::CPF::always_on_libcells ""
+set ::CPF::analog_ports ""
+array set ::CPF::analysis_view {AV_bc_off,delay_corner AV_bc_off_dc AV_wc_off,-mode PM_off AV_wc_on,-mode PM_on AV_bc_off,-mode PM_off AV_bc_on,-domain_corners {PD_external@OC_bc PD_ring@OC_bc PD_column@OC_bc PD_AO@OC_bc} AV_bc_off,default_op OC_bc AV_wc_off,delay_corner AV_wc_off_dc AV_wc_off,-domain_corners {PD_external@OC_off PD_ring@OC_off PD_column@OC_off PD_AO@OC_wc} AV_wc_on,delay_corner AV_wc_on_dc AV_wc_on,-domain_corners {PD_external@OC_wc PD_ring@OC_wc PD_column@OC_wc PD_AO@OC_wc} AV_bc_off,-domain_corners {PD_external@OC_off PD_ring@OC_off PD_column@OC_off PD_AO@OC_bc} AV_wc_off,default_op OC_wc AV_bc_on,-name AV_bc_on AV_bc_on,delay_corner AV_bc_on_dc AV_wc_on,default_op OC_wc AV_wc_off,-name AV_wc_off AV_bc_on,-mode PM_on AV_wc_on,-name AV_wc_on AV_bc_on,default_op OC_bc AV_bc_off,-name AV_bc_off}
+array set ::CPF::aoNets {clkSpec,cellAoPins {} aoDrv {} clkSpec,aoDrv {} swEnPtrs {} clkSpec,srpgEn {} cellAoPins {} swEnVio {} clkSpec,swEnVio {} pdBufList {} isoEn {} srpgEn {} clkSpec,isoEn {}}
+set ::CPF::applyDefaultGncRules {1}
+set ::CPF::array_naming {[%d]}
+set ::CPF::biasNets ""
+set ::CPF::cacheFunctionNet {1}
+array set ::CPF::cellGncArr {PD_AO,AND2X8 {PD_AO AND2X8 {{VDD VDD_AO PD_column} {VDD VDD_AO PD_external} {VDD VDD_AO PD_ring}} {{VSS VSS PD_column} {VSS VSS PD_external} {VSS VSS PD_ring}}}}
+set ::CPF::conflict_commands {create_analysis_view create_delay_corner update_delay_corner set_switching_activity}
+array set ::CPF::connToDiffPdArr {PD_AO,AND2X8,VSS VSS PD_AO,AND2X8,VDD VDD_AO}
+set ::CPF::cpfCommitted {31}
+set ::CPF::cpfLoaded {1}
+array set ::CPF::cpfPgcConnArr {power (VDD_AO:VDD) ground (VSS:VSS)}
+array set ::CPF::cpfPgcVisitedArr {0x2aaab2e8d860 1 0x2aaab2e98360 1 0x2aaab2e22a60 1 0x2aaab2e6c920 1 VSS 1 0x2aaab2e73660 1 0x2aaab2e45fa0 1 0x2aaab2e5c8a0 1 0x2aaab2e7eae0 1 0x2aaab2e752e0 1 0x2aaab2ead960 1 0x2aaab2ea6760 1 0x2aaab2e5b0e0 1 0x2aaab2e8e6a0 1 0x2aaab2e2c260 1 0x2aaab2e94f20 1 0x2aaab2e58620 1 0x2aaab2e7ad20 1 0x2aaab2e719e0 1 0x2aaab2e6bfa0 1 VDD 1 0x2aaab2e81a60 1 0x2aaab2e91160 1}
+set ::CPF::cpfPrefix {CPF}
+set ::CPF::cpf_action {31}
+set ::CPF::cpf_debug {0}
+set ::CPF::cpf_dirlist {/grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/cpf/}
+set ::CPF::cpf_errcnt {0}
+set ::CPF::cpf_errmsg {0}
+set ::CPF::cpf_file {/grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/cpf/super_filter.cpf}
+set ::CPF::cpf_flow_library_loading_on {No}
+set ::CPF::cpf_incremental {1}
+array set ::CPF::cpf_inputs {35 update_isolation_rules\ -names\ ISO_RULE\ \\\n\ \ \ -location\ to\ \\\n\ \ \ -cells\ \{AND2X8\}\ \\\n\ \ \ -prefix\ ISO_RULE\n 36 {create_power_switch_rule -name PSO_RULE1 -domain PD_ring -external_power_net VDD_AO
+} 37 update_power_switch_rule\ -name\ PSO_RULE1\ -enable_condition_1\ !shutdown\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ -cells\ \{RING_SWITCH\}\ -prefix\ PSO_RING_\n 38 {create_power_switch_rule -name PSO_RULE2 -domain PD_column -external_power_net VDD_AO
+} 39 update_power_switch_rule\ -name\ PSO_RULE2\ -enable_condition_1\ !shutdown\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ -cells\ \{HEADER_SWITCH\}\ -prefix\ PSO_COLUMN_\n 40 {create_operating_corner -name OC_wc   -voltage 0.9 -library_set LS_wc -temperature 125 -process 1
+} 41 {create_operating_corner -name OC_bc   -voltage 1.1 -library_set LS_bc -temperature 0   -process 1
+} 42 {create_operating_corner -name OC_off  -voltage 0.0 -library_set LS_wc -temperature 0   -process 1
+} 43 create_analysis_view\ -name\ AV_wc_on\ -mode\ PM_on\ \\\n\ \ \ -domain_corners\ \{PD_external@OC_wc\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_ring@OC_wc\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_column@OC_wc\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_AO@OC_wc\ \}\n 44 create_analysis_view\ -name\ AV_wc_off\ -mode\ PM_off\ \\\n\ \ \ -domain_corners\ \{PD_external@OC_off\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_ring@OC_off\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_column@OC_off\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_AO@OC_wc\ \}\n 45 create_analysis_view\ -name\ AV_bc_on\ -mode\ PM_on\ \\\n\ \ \ -domain_corners\ \{PD_external@OC_bc\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_ring@OC_bc\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_column@OC_bc\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_AO@OC_bc\ \}\n 46 create_analysis_view\ -name\ AV_bc_off\ -mode\ PM_off\ \\\n\ \ \ -domain_corners\ \{PD_external@OC_off\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_ring@OC_off\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_column@OC_off\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PD_AO@OC_bc\ \}\n 47 {end_design
+} 10 define_always_on_cell\ -cells\ \{BUFAO\}\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ -power_switchable\ VDD\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ -power\ GVDD\ \\\n\t\t\t\ -ground\ VSS\n 11 define_power_switch_cell\ -cells\ \"HEADER_SWITCH\"\ \\\n\ \ \ \ \ \ \ \ -stage_1_enable\ NSLEEPIN\ \\\n\ \ \ \ \ \ \ \ -stage_1_output\ NSLEEPOUT\ \\\n\ \ \ \ \ \ \ \ -type\ header\ \\\n\ \ \ \ \ \ \ \ -power\ TVDD\ \\\n\ \ \ \ \ \ \ \ -power_switchable\ VDD\ \n 12 define_power_switch_cell\ -cells\ \"RING_SWITCH\"\ \\\n\ \ \ \ \ \ \ \ -stage_1_enable\ NSLEEPIN\ \\\n\ \ \ \ \ \ \ \ -stage_1_output\ NSLEEPOUT\ \\\n\ \ \ \ \ \ \ \ -type\ header\ \\\n\ \ \ \ \ \ \ \ -power\ TVDD\ \\\n\ \ \ \ \ \ \ \ -power_switchable\ VDD\ \n 13 {set_design super_filter
+} 14 {create_ground_nets -nets VSS
+} 15 {create_power_nets -nets VDD_external   -voltage 1.0 
+} 16 {create_power_nets -nets VDD_ring       -voltage 1.0  -internal
+} 0 {set_cpf_version 1.1
+} 17 {create_power_nets -nets VDD_column     -voltage 1.0  -internal
+} 1 {set_hierarchy_separator /
+} 18 {create_power_nets -nets VDD_AO         -voltage 1.0
+} 2 {global env
+} 19 {create_nominal_condition -name NC_wc  -voltage 0.9
+} 20 {update_nominal_condition -name NC_wc  -library_set LS_wc
+} 3 {set pdk_path $env(PDK_PATH)
+} 21 {create_nominal_condition -name NC_off  -voltage 0.0
+} 4 {set kit_path $env(KIT_PATH)
+} 22 {create_power_domain -name PD_AO -default
+} 5 set\ wc\ \[subst\ \{\ \$pdk_path/gsclib090_v3.3/timing/slow.lib_ecsm\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$kit_path/super_filter/pll/libs/pll.lib\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$kit_path/super_filter/lp_cells/libs/bufao.lib\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$kit_path/super_filter/lp_cells/libs/pso_header.lib\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$kit_path/super_filter/lp_cells/libs/pso_ring.lib\ \}\ \]\n 23 {update_power_domain -name PD_AO -primary_power_net VDD_AO -primary_ground_net VSS
+} 6 set\ bc\ \[subst\ \{\ \$pdk_path/gsclib090_v3.3/timing/fast.lib_ecsm\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$kit_path/super_filter/pll/libs/pll.lib\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$kit_path/super_filter/lp_cells/libs/bufao.lib\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$kit_path/super_filter/lp_cells/libs/pso_header.lib\ \\\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$kit_path/super_filter/lp_cells/libs/pso_ring.lib\ \}\ \]\n 24 {create_power_domain -name PD_external -instances "external" 
+} 7 define_library_set\ -name\ LS_wc\ \\\n\ \ \ \ \ -libraries\ \$wc\n 25 {update_power_domain -name PD_external -primary_power_net VDD_external -primary_ground_net VSS
+} 8 define_library_set\ -name\ LS_bc\ \\\n\ \ \ \ \ -libraries\ \$bc\n 26 {create_power_domain -name PD_ring -instances "ring" -shutoff_condition shutdown -base_domains PD_AO
+} 9 define_isolation_cell\ -cells\ AND2X8\ \\\n\ \ \ \ \ \ \ \ -power\ VDD\ \\\n\ \ \ \ \ \ \ \ -ground\ VSS\ \\\n\ \ \ \ \ \ \ \ -enable\ B\ \ \\\n\ \ \ \ \ \ \ \ -valid_location\ to\ \\\n\ \ \ \ \ \ \ \ -non_dedicated\n 27 {update_power_domain -name PD_ring -primary_power_net VDD_ring -primary_ground_net VSS
+} 28 {create_power_domain -name PD_column -instances "column" -shutoff_condition shutdown -base_domains PD_AO
+} 29 {update_power_domain -name PD_column -primary_power_net VDD_column -primary_ground_net VSS
+} 30 create_power_mode\ \\\n\ \ -name\ PM_on\ \\\n\ \ -domain_conditions\ \"\ \\\n\ \ \ \ PD_AO@NC_wc\ \\\n\ \ \ \ PD_external@NC_wc\ \\\n\ \ \ \ PD_ring@NC_wc\ \\\n\ \ \ \ PD_column@NC_wc\ \"\ \\\n\ -default\n 31 update_power_mode\ \\\n\ \ -name\ PM_on\ \\\n\ \ -sdc_files\ \{\ ../sdc/base.sdc\ \}\n 32 create_power_mode\ \\\n\ \ -name\ PM_off\ \\\n\ \ -domain_conditions\ \"\ \\\n\ \ \ \ PD_AO@NC_wc\ \\\n\ \ \ \ PD_external@NC_off\ \\\n\ \ \ \ PD_ring@NC_off\ \\\n\ \ \ \ PD_column@NC_off\ \"\n 33 update_power_mode\ \\\n\ \ -name\ PM_off\ \\\n\ \ -sdc_files\ \{\ ../sdc/base.sdc\ \}\n 34 create_isolation_rule\ -name\ ISO_RULE\ \\\n\ \ \ -isolation_condition\ \{isolate\}\ \\\n\ \ \ -from\ \{PD_external\ PD_column\ PD_ring\}\ -to\ PD_AO\ \\\n\ \ \ -isolation_output\ low\n}
+set ::CPF::cpf_mmmc {1}
+set ::CPF::cpf_records ""
+set ::CPF::cpf_reinit {1}
+set ::CPF::cpf_user_env_vars {KIT_PATH /grid/tfo/EVAL_KITS/USERS/bwareham PDK_PATH /grid/tfo/EVAL_KITS/SOURCE/libs}
+set ::CPF::cpf_user_vars {kit_path /grid/tfo/EVAL_KITS/USERS/bwareham pdk_path /grid/tfo/EVAL_KITS/SOURCE/libs}
+set ::CPF::cpf_version {1.1}
+set ::CPF::cpfscope_list { . }
+set ::CPF::cteShareDelayCorner {0}
+set ::CPF::current_cpfscope {.}
+set ::CPF::current_design {super_filter}
+set ::CPF::current_fid {file14}
+set ::CPF::current_file ""
+set ::CPF::current_macro ""
+set ::CPF::current_scope {/}
+set ::CPF::dbgAllowShifterIn3rdPD {1}
+set ::CPF::defaultModeVoltage {0.9}
+set ::CPF::default_pd {PD_AO}
+array set ::CPF::designs {super_filter,-ports {} super_filter,design super_filter}
+set ::CPF::domain_mapping_list ""
+set ::CPF::ecoLoad {0}
+set ::CPF::ecsm_lib ""
+set ::CPF::end_lineno {182}
+set ::CPF::evalMacroCommands {0}
+array set ::CPF::followpin {0x2aaab7472bc8 {{ } { } { } { } { } { }} 0x2aaab318e240 {{  VDD } {  VSS } { } { } { } { }} 0x2aaab7472eb8 {{ } { } { } { } { } { }} 0x2aaab7472af0 {{ } { } { } { } { } { }} 0x2aaab7472fa8 {{  VDD } {  VSS } { } { } { } { }} 0x2aaab7472d40 {{ } { } { } { } { } { }}}
+array set ::CPF::functionNet {shutdown shutdown isolate isolate}
+array set ::CPF::globalAO_cell {0,-cells BUFAO 0,-ground VSS 0,-power GVDD 0,-power_switchable VDD}
+array set ::CPF::gnd_nets {0,-nets VSS}
+array set ::CPF::gvoltageRange {PD_external,low 0 PD_AO,low 0 PD_ring,low 0 PD_column,high 0 PD_external,high 0 PD_AO,high 0 PD_ring,high 0 PD_column,low 0}
+set ::CPF::handleAssignForPowerMode {0}
+set ::CPF::handleLibStdCellRelatedPG {1}
+set ::CPF::handleNestedPDRows {1}
+set ::CPF::handleNetsExcludedFromAllRules {1}
+set ::CPF::hidden_commands { exit }
+set ::CPF::hierScript {
+if {[info command merge_power_domain]=="" ||  [info body create_power_domain]==[info body create_power_domain.orig]} {
+set support_power_mode_merge 1
+global cpf_hier_debug_mode
+set ::cpf_hier_debug_mode 0
+if {[info command ::cpf::set_message_severity] != ""} {
+  ::cpf::set_message_severity CPF-LINT-103 Ignore
+  ::cpf::set_message_severity CPF-LINT-108 Ignore
+}
+
+global cpf_pd_mapping cpf_pd_instances cpf_pd_options cpf_pd_shutoff_condition
+global cpf_pd_master
+global cpf_isolation_rules cpf_port_mapping
+global cpf_level_shifter_rules cpf_pd_boundary_ports
+global cpf_update_isolation_rules cpf_update_level_shifter_rules
+global cpf_power_switch_rules cpf_update_power_switch_rules
+#global cpf_update_state_retention_rules
+global cpf_pd_undefined
+
+proc reset_rules_hash {} {
+  global cpf_isolation_rules cpf_level_shifter_rules
+  global cpf_update_isolation_rules cpf_update_level_shifter_rules
+  global cpf_power_switch_rules cpf_update_power_switch_rules
+  global cpf_pd_mapping
+  #  global cpf_update_state_retention_rules
+  global cpf_pd_undefined
+  set cpf_isolation_rules {}
+  set cpf_level_shifter_rules {}
+  set cpf_update_isolation_rules {}
+  set cpf_update_level_shifter_rules {}
+  set cpf_power_switch_rules {}
+  set cpf_update_power_switch_rules {}
+  #  set cpf_update_state_retention_rules {} ;# don't need to cache
+  if {[info exists cpf_pd_undefined]} {unset cpf_pd_undefined}
+  if {[info exists cpf_pd_mapping]} {unset cpf_pd_mapping}
+}
+reset_rules_hash
+
+## PW: added for FSL LP Memory IP Support
+proc set_macro_model {args} {
+   eval set_design $args
+}
+
+proc end_macro_model {args} {
+   eval end_design $args
+}
+### PW: end
+
+
+proc cpf_rename_cmd {cmd} {
+  if {[info command $cmd.orig]!=""} {
+    rename $cmd.orig ""
+  }
+  rename $cmd $cmd.orig
+}
+cpf_rename_cmd create_power_domain 
+cpf_rename_cmd create_isolation_rule
+cpf_rename_cmd update_isolation_rules 
+cpf_rename_cmd create_level_shifter_rule
+cpf_rename_cmd update_level_shifter_rules 
+cpf_rename_cmd create_power_switch_rule
+cpf_rename_cmd update_power_switch_rule
+cpf_rename_cmd create_state_retention_rule 
+# cpf_rename_cmd update_state_retention_rules 
+cpf_rename_cmd update_power_domain 
+cpf_rename_cmd create_global_connection 
+cpf_rename_cmd set_instance 
+cpf_rename_cmd set_design
+
+if {$support_power_mode_merge} {
+  global cpf_power_mode
+  cpf_rename_cmd create_power_mode 
+}
+
+proc debug_puts {args} {
+  global cpf_hier_debug_mode 
+  if {$cpf_hier_debug_mode} {
+    puts -nonewline "*** DEBUG HIER: "
+    eval puts $args
+  }
+}
+
+proc get_scope_hs {} {
+  set scope [set_instance]
+  set hs [set_hierarchy_separator]  
+  if {$scope != $hs} {
+    regsub ^\\$hs $scope "" scope
+    regsub \\$hs$ $scope "" scope
+    set scopehs $scope$hs
+  } else {
+    set scopehs ""
+  }
+  return $scopehs
+}
+
+proc eval_real_cmd {cmd xargs} {
+  rename $cmd $cmd.new
+  rename $cmd.orig $cmd
+  set ret [eval $cmd $xargs]
+  rename $cmd $cmd.orig
+  rename $cmd.new $cmd
+  return $ret
+}
+
+proc prefix_list {prefix lst} {
+  set ret {}
+  foreach e $lst {
+    lappend ret $prefix$e 
+  }
+  return $ret
+}
+
+proc create_power_domain {args} {
+  global cpf_pd_mapping cpf_pd_instances
+  global cpf_pd_boundary_ports cpf_pd_undefined
+  set scopehs [get_scope_hs]
+  set instances ""
+  set boundary_ports ""
+  set name ""
+  set default 0
+  set shutoff_condition ""
+  set new_args {}
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    if {$arg == "-instances"} {
+      incr i
+      set instances [lindex $args $i]
+      continue
+    } elseif {$arg == "-boundary_ports"} {
+      incr i
+      set boundary_ports [lindex $args $i]
+      continue
+    } elseif {$arg == "-default"} {
+      set default 1 
+    } elseif {$arg == "-name"} {
+      incr i
+      set name [lindex $args $i]
+      lappend new_args $arg
+      set arg $name
+    } elseif {$arg == "-shutoff_condition"} {
+      incr i
+      set shutoff_condition [lindex $args $i]
+      lappend new_args $arg
+      set arg $shutoff_condition
+    } 
+    lappend new_args $arg
+  }
+  
+  set name $scopehs$name
+  set scope [set_instance]
+  set hs [set_hierarchy_separator]  
+
+  debug_puts "hier_power_domain $name $scope $boundary_ports"
+  global cpf_pd_shutoff_condition
+  regsub -all "(\\w\[\\w$hs\\\[\\\]\\>\\<\]*)" $shutoff_condition {[subst_port {\1} $scopehs]} new_cond
+  set new_cond [eval format \"$new_cond\"]
+  regsub -all {\s+} $new_cond "" shutoff_condition
+  set cpf_pd_shutoff_condition($name) $shutoff_condition
+  debug_puts "cpf_pd_shutoff_condition($name) = $shutoff_condition"
+  global cpf_pd_master
+  
+  if {![info exists cpf_pd_mapping($name)]} { 
+    if {![info exists cpf_pd_master($name)]} {
+      debug_puts "PD = $name"
+      debug_puts "eval_real_cmd create_power_domain1 $args"
+      return [eval_real_cmd create_power_domain $args]
+    } else {
+      global cpf_pd_options cpf_pd_instances cpf_pd_boundary_ports 
+      set pd $name
+      set cpf_pd_options($pd) $args
+      check_cpf_pd_shutoff_condition $pd  
+      foreach i $instances {
+        lappend cpf_pd_instances($pd) $i
+      }
+      if {[info exists cpf_pd_instances($pd)]} {
+        lappend new_args -instances 
+        lappend new_args $cpf_pd_instances($pd)
+      }
+      foreach b $boundary_ports {
+        lappend cpf_pd_boundary_ports($pd) $b
+      }
+      if {[info exists cpf_pd_boundary_ports($pd)]} {
+        lappend new_args -boundary_ports
+        lappend new_args $cpf_pd_boundary_ports($pd)
+      }
+      unset cpf_pd_master($pd) 
+      unset cpf_pd_options($pd)
+      debug_puts "eval_real_cmd create_power_domain2 $new_args"
+      set ret [eval_real_cmd create_power_domain $new_args]
+      if {[array size cpf_pd_master]==0} {
+        commit_merged_power_domain 
+      }
+      return $ret 
+    }
+  }
+  set parent_pd $cpf_pd_mapping($name) 
+  foreach i $instances {
+    lappend cpf_pd_instances($parent_pd) $scopehs$i
+    lappend cpf_pd_instances($name) $scopehs$i
+  }
+  foreach p $boundary_ports {
+    # do not check for $scopehs=="" and passing all ports
+    lappend cpf_pd_boundary_ports($parent_pd) $scopehs$p 
+  }
+  
+  if {$scope != $hs} {
+    regsub ^\\$hs $scope "" scope
+    regsub \\$hs$ $scope "" scope
+  }
+  if {$default} {  
+    lappend cpf_pd_instances($parent_pd) $scope
+    lappend cpf_pd_instances($name) $scope
+  }
+
+  if {!$default && $instances == ""} {
+    set cpf_pd_instances($name) ""
+  }
+
+  if {[info exists cpf_pd_undefined($name)]} {
+  unset cpf_pd_undefined($name)
+  }
+  # May need to check consistency between each merged power domain 
+}
+
+proc update_power_domain {args} {
+  global cpf_pd_mapping 
+  set new_args {}
+  set cached 0
+  set scopehs [get_scope_hs]
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    lappend new_args $arg
+    if {$arg == "-name"} {
+      incr i
+      set pd [lindex $args $i]
+      if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+        set pd $cpf_pd_mapping($scopehs$pd)
+        set cached 1
+      }
+      lappend new_args $pd
+    }       
+  }
+  if {!$cached} {
+    debug_puts "eval_real_cmd update_power_domain $new_args"
+    return [eval_real_cmd update_power_domain $new_args]
+  } else {
+    puts "# Warning: \[CPF-Hier-7\] the following command is not executed due to power domain merge:\n# update_power_domain $args"
+  }
+}
+
+proc subst_port {p scopehs} {
+  global cpf_port_mapping
+  if {[info exists cpf_port_mapping($p)]} {
+     return $cpf_port_mapping($p)
+  }
+  return $scopehs$p
+}
+
+
+proc create_isolation_rule {args} {
+  global cpf_pd_mapping cpf_port_mapping
+  global cpf_pd_options cpf_pd_master
+  set new_args {}
+  if {![info exists cpf_pd_mapping]} {
+    return [eval_real_cmd create_isolation_rule $args]
+  }
+  set cached 1 ;# Every isolation rule has to be cached to maintain the order 
+  set scopehs [get_scope_hs]
+  set hs [set_hierarchy_separator]
+  set rule_name ""
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    lappend new_args $arg
+    if {$arg == "-from" || $arg == "-to"} {
+      incr i
+      set pd [lindex $args $i]
+      if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+        #set pd $cpf_pd_mapping($scopehs$pd)
+        set cached 1
+      }
+      lappend new_args $pd
+    } elseif {$arg == "-name"} {
+      incr i
+      set rule_name [lindex $args $i] 
+      lappend new_args $rule_name
+    }      
+  }
+  if {!$cached} {
+    return [eval_real_cmd create_isolation_rule $new_args]
+  } else { 
+    global cpf_pd_instances
+    set args $new_args
+    set new_args {}
+    set has_pins_option 0
+    set translated_to_pins 0
+    
+    for {set i 0} {$i<[llength $args]} {incr i} {
+      set arg [lindex $args $i]
+      if {$arg == "-pins"} {set has_pins_option 1}
+    }
+    for {set i 0} {$i<[llength $args]} {incr i} {
+      set arg [lindex $args $i]
+      
+      if {$arg == "-pins" || $arg == "-exclude"} {
+        incr i
+        lappend new_args $arg
+        lappend new_args [prefix_list $scopehs [lindex $args $i]]
+      } elseif {$arg == "-from" || $arg == "-to"} {
+        incr i
+        set pd [lindex $args $i]
+        if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+          if {!$has_pins_option} {
+            lappend new_args "-pins"
+            set pins {}
+            foreach inst $cpf_pd_instances($scopehs$pd) {
+              lappend pins $inst${hs}*
+            }
+            lappend new_args $pins
+            set has_pins_option 1 
+            set translated_to_pins 1
+          } elseif {$translated_to_pins} {
+            puts "# Warning: \[CPF-Hier-8\] isolation rule $rule_name has both -from and -to power domains to be mapped."
+            puts "# Warning: \[CPF-Hier-8\] the effective inter-domain scope cannot be exactly translated."
+          }
+          set pd $cpf_pd_mapping($scopehs$pd)
+        } else {
+          set pd $scopehs$pd
+        }
+        #if {![info exists cpf_pd_options($pd)]} {
+        #  set pd $scopehs$pd  ;# may need to check if it refers to the top-level PD
+        #}
+        lappend new_args $arg
+        lappend new_args $pd
+      } elseif {$arg == "-isolation_condition"} {
+        incr i
+        lappend new_args $arg
+        set cond [lindex $args $i]
+        regsub -all "(\\w\[\\w$hs\\\[\\\]\\>\\<\]*)" $cond {[subst_port {\1} $scopehs]} new_cond
+        set cond [eval format \"$new_cond\"]
+        lappend new_args $cond
+      } elseif {$arg == "-name"} {
+        incr i
+        lappend new_args $arg
+        lappend new_args $scopehs[lindex $args $i]
+      } else {
+        lappend new_args $arg
+      }
+    }
+    global cpf_isolation_rules 
+    lappend cpf_isolation_rules $new_args
+  }
+}
+
+# we have no clue as to which iso rules need
+# to be cached, and which we dont. Hence we
+# cache all rules and call them all at the
+# end during commit_merge_power_domain.
+
+proc update_isolation_rules {args} {
+  set scopehs [get_scope_hs]
+  global cpf_pd_mapping
+  if {![info exists cpf_pd_mapping]} {
+    return [eval_real_cmd update_isolation_rules $args]
+  }
+  global cpf_update_isolation_rules
+  set new_args {}
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    lappend new_args $arg
+    if {$arg == "-names"} {
+      incr i
+      lappend new_args [prefix_list $scopehs [lindex $args $i]]
+    }       
+  }
+  lappend cpf_update_isolation_rules $new_args
+  debug_puts "NEW update_iso rule $new_args"
+}
+
+proc create_level_shifter_rule {args} {
+  global cpf_pd_mapping
+  global cpf_pd_options 
+  set new_args {}
+  if {![info exists cpf_pd_mapping]} {
+    return [eval_real_cmd create_level_shifter_rule $args]
+  }
+  set cached 1 ;# Every level shifter rule has to be cached to maintain the order 
+  set scopehs [get_scope_hs]
+  set hs [set_hierarchy_separator]
+  set rule_name ""
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    lappend new_args $arg
+    if {$arg == "-from" || $arg == "-to"} {
+      incr i
+      set pd [lindex $args $i]
+      if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+        #set pd $cpf_pd_mapping($scopehs$pd)
+        set cached 1
+      }
+      lappend new_args $pd
+    } elseif {$arg == "-name"} {
+      incr i
+      set rule_name [lindex $args $i] 
+      lappend new_args $rule_name
+    }        
+  }
+  if {!$cached} {
+    return [eval_real_cmd create_level_shifter_rule $new_args]
+  } else {   
+    global cpf_pd_instances
+    set args $new_args
+    set new_args {}
+    set has_pins_option 0
+    set translated_to_pins 0
+    
+    for {set i 0} {$i<[llength $args]} {incr i} {
+      set arg [lindex $args $i]
+      if {$arg == "-pins"} {set has_pins_option 1}
+    }
+    for {set i 0} {$i<[llength $args]} {incr i} {
+      set arg [lindex $args $i]
+      
+      if {$arg == "-pins" || $arg == "-exclude"} {
+        incr i
+        lappend new_args $arg
+        lappend new_args [prefix_list $scopehs [lindex $args $i]]
+      } elseif {$arg == "-from" || $arg == "-to"} {
+        incr i
+        set pd [lindex $args $i]
+        if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+          if {!$has_pins_option} {
+            lappend new_args "-pins"
+            set pins {}
+            foreach inst $cpf_pd_instances($scopehs$pd) {
+              lappend pins $inst${hs}*
+            }
+            lappend new_args $pins
+            set has_pins_option 1 
+            set translated_to_pins 1
+          } elseif {$translated_to_pins} {
+            puts "# Warning: \[CPF-Hier-9\] level shifter rule $rule_name has both -from and -to power domains to be mapped."
+            puts "# Warning: \[CPF-Hier-9\] the effective inter-domain scope cannot be exactly translated."
+          }
+          set pd $cpf_pd_mapping($scopehs$pd)
+        } else {
+          set pd $scopehs$pd
+        }
+        #if {![info exists cpf_pd_options($pd)]} {
+        #  set pd $scopehs$pd  ;# may need to check if it refers to the top-level PD
+        #}
+        lappend new_args $arg
+        lappend new_args $pd
+      } elseif {$arg == "-name"} {
+        incr i
+        lappend new_args $arg
+        lappend new_args $scopehs[lindex $args $i]
+      } else { 
+        lappend new_args $arg
+      }
+    }
+    global cpf_level_shifter_rules 
+    lappend cpf_level_shifter_rules $new_args
+  }
+}
+
+# we have no clue as to which LS rules need
+# to be cached, and which we dont. Hence we
+# cache all rules and call them all at the
+# end during commit_merge_power_domain.
+
+proc update_level_shifter_rules {args} {
+  set scopehs [get_scope_hs]
+  global cpf_pd_mapping
+  if {![info exists cpf_pd_mapping]} {
+    return [eval_real_cmd update_level_shifter_rules $args]
+  }
+  global cpf_update_level_shifter_rules
+  set new_args {}
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    lappend new_args $arg
+    if {$arg == "-names"} {
+      incr i
+      lappend new_args [prefix_list $scopehs [lindex $args $i]]
+    }       
+  }
+  lappend cpf_update_level_shifter_rules $new_args
+  debug_puts "NEW update_shifter rule $new_args"
+}
+
+proc create_power_switch_rule {args} {
+  global cpf_pd_mapping
+  global cpf_pd_options 
+  set new_args {}
+  if {![info exists cpf_pd_mapping]} {
+    return [eval_real_cmd create_power_switch_rule $args]
+  }
+  set cached 1 ;# Every level power_switch rule has to be cached to maintain the order 
+  set scopehs [get_scope_hs]
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    lappend new_args $arg
+    if {$arg == "-domain"} {
+      incr i
+      set pd [lindex $args $i]
+      if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+        #set pd $cpf_pd_mapping($scopehs$pd)
+        set cached 1
+      }
+      lappend new_args $pd
+    }       
+  }
+  if {!$cached} {
+    return [eval_real_cmd create_power_switch_rule $new_args]
+  } else {   
+    set args $new_args
+    set new_args {}
+    for {set i 0} {$i<[llength $args]} {incr i} {
+      set arg [lindex $args $i]
+      lappend new_args $arg
+      if {$arg == "-domain"} {
+        incr i
+        set pd [lindex $args $i]
+        if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+          set pd $cpf_pd_mapping($scopehs$pd)
+        } else {
+          set pd $scopehs$pd
+        }
+        #if {![info exists cpf_pd_options($pd)]} {
+        #  set pd $scopehs$pd  ;# may need to check if it refers to the top-level PD
+        #}
+        lappend new_args $pd
+      } elseif {$arg == "-name"} {
+        incr i
+        lappend new_args $scopehs[lindex $args $i]
+      } elseif {$arg == "-external_power_net" || $arg == "-external_ground_net"} {
+        incr i
+        lappend new_args $scopehs[lindex $args $i]
+      }     
+    }
+    global cpf_power_switch_rules 
+    lappend cpf_power_switch_rules $new_args
+  }
+}
+
+proc update_power_switch_rule {args} {
+  set scopehs [get_scope_hs]
+  global cpf_pd_mapping
+  if {![info exists cpf_pd_mapping]} {
+    return [eval_real_cmd update_power_switch_rule $args]
+  }
+  global cpf_update_power_switch_rules
+  set new_args {}
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    lappend new_args $arg
+    if {$arg == "-name"} {
+      incr i
+      lappend new_args [prefix_list $scopehs [lindex $args $i]]
+    } elseif {[string match -enable_condition_? $arg] ||
+              $arg == "-acknowledge_receiver" || $arg == "-gate_bias_net"} {
+      incr i
+      lappend new_args $scopehs[lindex $args $i]
+    }       
+  }
+  lappend cpf_update_power_switch_rules $new_args
+  debug_puts "NEW update_power_switch rule $new_args"
+}
+
+proc set_design {args} {
+  set new_args {}
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    lappend new_args $arg
+    if {$arg == "-domains"} {
+      incr i
+      #  Declare [lindex $args $i] as the only domains that can be mapped.
+      continue
+    }       
+    lappend new_args $arg
+  } 
+  return [eval_real_cmd set_design $args]
+}
+
+proc create_global_connection {args} {
+  global cpf_pd_mapping cpf_pd_instances
+  set new_args {}
+  set cached 0
+  set scopehs [get_scope_hs]
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    if {$arg == "-domain"} {
+      incr i
+      set pd [lindex $args $i]
+      if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+        lappend new_args "-instances"
+        #set arg $cpf_pd_instances($scopehs$pd)
+        set arg {}
+        foreach inst $cpf_pd_instances($scopehs$pd) {
+          if {"${inst}/" == $scopehs} {
+            set inst "*"
+          } else {
+            regsub -- "^$scopehs" $inst {} inst
+          }
+          lappend arg $inst
+        }
+        set cached 1
+      } else {
+        lappend new_args "-domain"
+        set arg $pd
+      }
+    }       
+    lappend new_args $arg
+  }
+  if {!$cached} {
+    return [eval_real_cmd create_global_connection $new_args]
+  } else {
+    puts "# Warning: \[CPF-Hier-7\] the following command is not executed due to power domain merge:\n# create_global_connection $args"
+  }
+}
+
+proc create_state_retention_rule {args} {
+  global cpf_pd_mapping cpf_pd_instances
+  set new_args {}
+  set scopehs [get_scope_hs]
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    if {$arg == "-domain"} {
+      incr i
+      set pd [lindex $args $i]
+      if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+        lappend new_args "-instances"
+        #set arg $cpf_pd_instances($scopehs$pd)
+        set arg {}
+        foreach inst $cpf_pd_instances($scopehs$pd) {
+          if {"${inst}/" == $scopehs} {
+            set inst "*"
+          } else {
+            regsub -- "^$scopehs" $inst {} inst
+          }
+          lappend arg $inst
+        }
+      } else {
+        lappend new_args "-domain"
+        set arg $pd
+      }
+    }       
+    lappend new_args $arg
+  }
+  return [eval_real_cmd create_state_retention_rule $new_args]
+}
+
+# we have no clue as to which SRPG rules need
+# to be cached, and which we dont. Hence we
+# cache all rules and call them all at the
+# end during commit_merge_power_domain.
+
+# Since create_state_retention_rules is done on the fly. There is no need to cache.
+#proc update_state_retention_rules {args} {
+#  global cpf_update_state_retention_rules
+#  lappend cpf_update_state_retention_rules $args
+#}
+
+proc set_instance {args} {
+  if {[llength $args]==0} {
+    return [eval_real_cmd set_instance $args]
+  }
+  global cpf_pd_mapping cpf_port_mapping
+  set new_args {}
+  set domain_mapping ""
+  set inst ""
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    if {$arg == "-port_mapping"} {
+      lappend new_args $arg
+      incr i
+      array set cpf_port_mapping {}
+      set pms [lindex $args $i]
+      foreach pm $pms {
+        set cpf_port_mapping([lindex $pm 0]) [lindex $pm 1]
+      }
+      lappend new_args $pms
+    } elseif {$arg == "-domain_mapping"} {
+      incr i
+      set domain_mapping [lindex $args $i]
+    } elseif {[string range $arg 0 0] == "-"} {
+      lappend new_args $arg
+      incr i
+      lappend new_args [lindex $args $i]
+    } else {
+      set inst $arg
+      lappend new_args $arg
+    }      
+  }
+  if {$domain_mapping != ""} {
+    global cpf_pd_mapping cpf_pd_master cpf_pd_undefined
+    set scopehs [get_scope_hs]
+    set hs [set_hierarchy_separator]
+    foreach dm $domain_mapping {
+      set src $scopehs[lindex $dm 1]
+      # handle multilevel set_instance
+      while {[info exists cpf_pd_mapping($src)]} {
+        set src $cpf_pd_mapping($src)
+      } 
+      set cpf_pd_master($src) 1
+      set cpf_pd_mapping($scopehs$inst$hs[lindex $dm 0]) $src
+      set cpf_pd_undefined($scopehs$inst$hs[lindex $dm 0]) 1
+    }
+  }
+  return [eval_real_cmd set_instance $new_args]
+}
+
+if {$support_power_mode_merge} {
+proc create_power_mode {args} {
+  global cpf_pd_mapping cpf_power_mode
+  set scopehs [get_scope_hs]
+  set hs [set_hierarchy_separator]
+  set instances ""
+  set name ""
+  set default 0
+  set group_modes ""
+  set new_args {}
+  set domain_conds {}
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    if {$arg == "-domain_conditions"} {
+      incr i
+      set domain_conds [lindex $args $i]
+      continue
+    } elseif {$arg == "-group_modes"} {
+      incr i
+      set group_modes [lindex $args $i] 
+      continue
+    } elseif {$arg == "-default"} {
+      set default 1 
+    } elseif {$arg == "-name"} {
+      incr i
+      lappend new_args $arg
+      set name [lindex $args $i]
+      set arg $name
+    }
+    lappend new_args $arg
+  }
+  set name $scopehs$name
+  set real_domain_conds {}
+  foreach dc $domain_conds {
+    regexp {^(\S+?)@(\S+)$} $dc dummy pd cond
+    if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+      lappend real_domain_conds $cpf_pd_mapping($scopehs$pd)@$cond
+    } else {
+      lappend real_domain_conds $scopehs$pd@$cond
+    }
+  }
+  foreach gm $group_modes {
+    regexp {^(\S+?)@(\S+)$} $gm dummy inst mode
+    if {![info exists cpf_power_mode($scopehs$inst$hs$mode)]} {
+      puts "# Error: \[CPF-Hier-7\] cannot find power control group@mode: $scopehs$inst@$mode"
+      continue
+    }
+    foreach pm $cpf_power_mode($scopehs$inst$hs$mode) {
+      if {[check_append_new_domain_cond $pm real_domain_conds]} {
+        puts "# Error: \[CPF-Hier-1\] power mode \"$name\" detects inconsistency:"
+        puts "#        \[CPF-Hier-1\] domain condition $pm in group@mode: $gm vs."
+        puts "#        \[CPF-Hier-1\] [find_domain_condition_from_group_modes $group_modes $pm]"            
+      }
+    }
+  }
+  debug_puts "scopehs==$scopehs, C_p_mode $args"
+  if {$scopehs==""} {
+    lappend new_args "-domain_conditions"
+    lappend new_args $real_domain_conds
+    return [eval_real_cmd create_power_mode $new_args]
+  } else {
+    set cpf_power_mode($name) $real_domain_conds
+  }
+}
+
+proc find_domain_condition_from_group_modes {group_modes target} {
+  global cpf_power_mode
+  set scopehs [get_scope_hs]
+  set hs [set_hierarchy_separator]
+  regexp {^(\S+?)@(\S+)$} $target dummy domain mode
+  foreach gm $group_modes {
+    regexp {^(\S+?)@(\S+)$} $gm dummy inst mode
+    if {![info exists cpf_power_mode($scopehs$inst$hs$mode)]} {
+      continue
+    }
+    foreach pm $cpf_power_mode($scopehs$inst$hs$mode) {  
+      regexp {^(\S+?)@(\S+)$} $pm dummy pd cond
+      if {$pd==$domain} { 
+        return "domain condition $pm in group@mode: $gm"
+      }
+    }
+  }
+  return "No other info found"
+}
+
+proc check_append_new_domain_cond {new_mode vname} { 
+  upvar $vname lst
+  regexp {^(\S+?)@(\S+)$} $new_mode dummy new_pd new_cond
+  foreach m $lst {
+    regexp {^(\S+?)@(\S+)$} $m dummy pd cond
+    if {$pd==$new_pd} {
+      if {$cond==$new_cond} {
+        return 0
+      } else {
+        return 1
+      }
+    }
+  }
+  lappend lst $new_mode
+  return 0
+}
+
+proc create_hierarchical_power_mode {args} {
+  set new_args {}
+  set scopehs [get_scope_hs]
+  global cpf_power_mode
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    lappend new_args $arg
+    if {$arg == "-domain_conditions"} {
+      incr i
+      set domain_conds [lindex $args $i]
+      set real_domain_conds {}
+      foreach dc $domain_conds {
+        if {[regexp {^(\S+?)@(\S+)$} $dc dummy pd cond]} {
+          if {[info exists cpf_pd_mapping($scopehs$pd)]} {
+            set pd $cpf_pd_mapping($scopehs$pd)
+          }   
+          if {[check_append_new_domain_cond $pd@$cond real_domain_conds]} {
+            puts "# Error: \[CPF-Hier-2\] create_power_mode detects inconsistency in $dc"
+            puts "#        \[CPF-Hier-2\] Power domain $pd has inconsistent condition"           
+          }
+        } else {
+          foreach pm $cpf_power_mode($dc) {
+            if {[check_append_new_domain_cond $pm real_domain_conds]} {
+              puts "# Error: \[CPF-Hier-3\]: create_power_mode detects inconsistency in hierarchical mode $dc"
+              puts "#        \[CPF-Hier-3\]: Domain condition $pm has inconsistent setting"            
+            }
+          }
+        }
+      }
+      lappend new_args $real_domain_conds   
+    }
+  }
+  return [eval_real_cmd create_power_mode $new_args]
+}
+
+} ; # end of create_power_mode
+
+proc merge_power_domain {args} {
+  global cpf_pd_mapping cpf_pd_instances cpf_pd_options
+  global cpf_pd_boundary_ports cpf_pd_undefined
+  set instances {}
+  set boundary_ports {}
+  set name {}
+  set new_args {}
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    if {$arg == "-domains"} {
+      incr i
+      set domains [lindex $args $i]
+    } elseif {$arg == "-name"} {
+      incr i
+      set name [lindex $args $i]
+      lappend new_args "-name"
+      lappend new_args $name
+    } elseif {$arg == "-instances"} {
+      incr i
+      set instances [lindex $args $i]
+    } elseif {$arg == "-boundary_ports"} {
+      incr i
+      set boundary_ports [lindex $args $i]
+    } else {
+      lappend new_args $arg
+    }
+  }
+  foreach pd $domains {
+    set cpf_pd_mapping($pd) $name
+    set cpf_pd_undefined($pd) $name
+  }
+  set cpf_pd_instances($name) $instances
+  set cpf_pd_options($name) $new_args
+  set cpf_pd_boundary_ports($name) $boundary_ports
+}
+
+proc check_cpf_pd_shutoff_condition {pd} {
+  global cpf_pd_options
+  set args $cpf_pd_options($pd)
+  set shutoff_condition ""
+  for {set i 0} {$i<[llength $args]} {incr i} {
+    set arg [lindex $args $i]
+    if {$arg == "-shutoff_condition"} {
+      incr i
+      set shutoff_condition [lindex $args $i]
+      break
+    } 
+  }
+  regsub -all {\s+} $shutoff_condition "" shutoff_condition
+  global cpf_pd_mapping cpf_pd_shutoff_condition
+  foreach d [array names cpf_pd_mapping] {
+    if {$cpf_pd_mapping($d) == $pd} {   
+      if {![info exists cpf_pd_shutoff_condition($d)]} {
+        puts "# Error: \[CPF-Hier-4\] cannot find power domain $d"
+      } elseif {$cpf_pd_shutoff_condition($d) != $shutoff_condition} {
+          if {$cpf_pd_shutoff_condition($d) == "" } {
+              puts "# Warning \[CPF-Hier-10\] Lower level always on power domain $d is mapped to a upper level switchable power domain $pd"
+          } else {
+              puts "# Warning \[CPF-Hier-5\] merged power domain $d has a different shutoff condition $cpf_pd_shutoff_condition($d) vs. $shutoff_condition"
+          }
+      }
+    }
+  }
+}
+
+proc commit_merged_power_domain {} {
+  global cpf_pd_options cpf_pd_instances cpf_pd_boundary_ports
+  global cpf_pd_undefined
+
+  rename create_power_domain create_power_domain.new
+  rename create_power_domain.orig create_power_domain
+  foreach pd [array names cpf_pd_options] {
+    check_cpf_pd_shutoff_condition $pd
+    debug_puts "CPD $cpf_pd_options($pd) -instances {$cpf_pd_instances($pd)} -boundary_ports {$cpf_pd_boundary_ports($pd)}"
+    if {$cpf_pd_boundary_ports($pd)==""} {
+      eval create_power_domain $cpf_pd_options($pd) -instances {$cpf_pd_instances($pd)} 
+    } elseif {$cpf_pd_instances($pd)==""} {
+      eval create_power_domain $cpf_pd_options($pd) -boundary_ports {$cpf_pd_boundary_ports($pd)}
+    } else {
+      eval create_power_domain $cpf_pd_options($pd) -instances {$cpf_pd_instances($pd)}  -boundary_ports {$cpf_pd_boundary_ports($pd)}
+    }
+  }
+  rename create_power_domain create_power_domain.orig
+  rename create_power_domain.new create_power_domain
+  foreach pd [array names cpf_pd_undefined] {
+    puts "# Error: \[CPF-Hier-6\] power domain $pd is not defined!"
+  }
+
+  global cpf_isolation_rules
+  rename create_isolation_rule create_isolation_rule.new
+  rename create_isolation_rule.orig create_isolation_rule
+  foreach r $cpf_isolation_rules {
+    debug_puts "create_isolation_rule $r"
+    eval create_isolation_rule $r
+  }
+  rename create_isolation_rule create_isolation_rule.orig
+  rename create_isolation_rule.new create_isolation_rule
+
+  global cpf_update_isolation_rules
+  rename update_isolation_rules update_isolation_rules.new
+  rename update_isolation_rules.orig update_isolation_rules
+  foreach r $cpf_update_isolation_rules {
+    debug_puts "update_isolation_rules $r"
+    eval update_isolation_rules $r
+  }
+  rename update_isolation_rules update_isolation_rules.orig
+  rename update_isolation_rules.new update_isolation_rules
+
+  global cpf_level_shifter_rules
+  rename create_level_shifter_rule create_level_shifter_rule.new
+  rename create_level_shifter_rule.orig create_level_shifter_rule
+  foreach r $cpf_level_shifter_rules {
+    debug_puts "create_level_shifter_rule $r"
+    eval create_level_shifter_rule $r
+  }
+  rename create_level_shifter_rule create_level_shifter_rule.orig
+  rename create_level_shifter_rule.new create_level_shifter_rule
+  
+  global cpf_update_level_shifter_rules
+  rename update_level_shifter_rules update_level_shifter_rules.new
+  rename update_level_shifter_rules.orig update_level_shifter_rules
+  foreach r $cpf_update_level_shifter_rules {
+    debug_puts "update_level_shifter_rules $r"
+    eval update_level_shifter_rules $r
+  }
+  rename update_level_shifter_rules update_level_shifter_rules.orig
+  rename update_level_shifter_rules.new update_level_shifter_rules
+
+  global cpf_power_switch_rules
+  rename create_power_switch_rule create_power_switch_rule.new
+  rename create_power_switch_rule.orig create_power_switch_rule
+  foreach r $cpf_power_switch_rules {
+    debug_puts "create_power_switch_rule $r"
+    eval create_power_switch_rule $r
+  }
+  rename create_power_switch_rule create_power_switch_rule.orig
+  rename create_power_switch_rule.new create_power_switch_rule
+
+  global cpf_update_power_switch_rules
+  rename update_power_switch_rule update_power_switch_rule.new
+  rename update_power_switch_rule.orig update_power_switch_rule
+  foreach r $cpf_update_power_switch_rules {
+    debug_puts "update_power_switch_rule $r"
+    eval update_power_switch_rule $r
+  }
+  rename update_power_switch_rule update_power_switch_rule.orig
+  rename update_power_switch_rule.new update_power_switch_rule
+
+  reset_rules_hash
+}
+
+}; # define the whole contents => end of if {[merge_power_domain]}
+}
+set ::CPF::hsc {/}
+set ::CPF::inline_macro_models {1}
+set ::CPF::inst_list ""
+set ::CPF::internal_pgnet { VDD_ring VDD_column}
+set ::CPF::isBackslashInNamesHidden {0}
+set ::CPF::isoEnPinNotAlwaysOn {0}
+set ::CPF::isoEnableNets {isolate_N0}
+set ::CPF::isoEnableNets_inFromDomain ""
+set ::CPF::isoLSNeededInitialized {1}
+array set ::CPF::iso_cell {0,-cells AND2X8 0,-ground VSS 0,-enable B 0,-valid_location to 0,-power VDD 0,-non_dedicated 1}
+array set ::CPF::iso_rule {ISO_RULE,-location to ISO_RULE,-name ISO_RULE ISO_RULE,-prefix ISO_RULE ISO_RULE,-isolation_output low ISO_RULE,-cells AND2X8 ISO_RULE,-to PD_AO ISO_RULE,-num 0 ISO_RULE,-line 133 ISO_RULE,-isolation_condition isolate ISO_RULE,-from {PD_column PD_ring PD_external}}
+set ::CPF::isolation_libcells ""
+set ::CPF::isoshifter_pgconn {{::MSV::modifyPowerDomainMember PD_AO -cells AND2X8 -power { (VDD_AO:VDD) } -ground { (VSS:VSS) }}}
+set ::CPF::keepGNC {0}
+set ::CPF::keepPDsPhyData {1}
+set ::CPF::keepRowsData {0}
+set ::CPF::level_shifter_libcells ""
+set ::CPF::lib_map ""
+array set ::CPF::library_set {LS_bc,-name LS_bc LS_bc,-libraries {/grid/tfo/EVAL_KITS/SOURCE/libs/gsclib090_v3.3/timing/fast.lib_ecsm  /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/pll/libs/pll.lib  /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/bufao.lib  /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/pso_header.lib  /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/pso_ring.lib} LS_wc,-name LS_wc LS_wc,-libraries {/grid/tfo/EVAL_KITS/SOURCE/libs/gsclib090_v3.3/timing/slow.lib_ecsm  /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/pll/libs/pll.lib  /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/bufao.lib  /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/pso_header.lib  /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/pso_ring.lib}}
+set ::CPF::line_number {182}
+set ::CPF::lint_error {0}
+set ::CPF::load_errcnt {0}
+set ::CPF::matchExistingDelayCorner {0}
+set ::CPF::movedInsts ""
+set ::CPF::movedInsts2 ""
+array set ::CPF::multi_level_vars {kit_path {$env(KIT_PATH) } bc {[subst { $pdk_path/gsclib090_v3.3/timing/fast.lib_ecsm                   $kit_path/super_filter/pll/libs/pll.lib                   $kit_path/super_filter/lp_cells/libs/bufao.lib                   $kit_path/super_filter/lp_cells/libs/pso_header.lib                   $kit_path/super_filter/lp_cells/libs/pso_ring.lib } ] } wc {[subst { $pdk_path/gsclib090_v3.3/timing/slow.lib_ecsm                   $kit_path/super_filter/pll/libs/pll.lib                   $kit_path/super_filter/lp_cells/libs/bufao.lib                   $kit_path/super_filter/lp_cells/libs/pso_header.lib                   $kit_path/super_filter/lp_cells/libs/pso_ring.lib } ] } pdk_path {$env(PDK_PATH) }}
+set ::CPF::nmfFile ""
+set ::CPF::nmfLoaded {0}
+set ::CPF::noCpfPowerNetByInstPin {1}
+set ::CPF::noLibraryLoading {1}
+set ::CPF::noTopEnb {1}
+array set ::CPF::nominal_condition {NC_wc,-name NC_wc NC_off,-name NC_off NC_wc,-voltage 0.9 NC_off,-voltage 0.0 NC_wc,-library_set LS_wc}
+set ::CPF::numImplicitCPFRules {0}
+set ::CPF::num_always_cell {1}
+set ::CPF::num_always_driver {0}
+set ::CPF::num_bias_net {0}
+set ::CPF::num_clamp_cell {0}
+set ::CPF::num_commands {48}
+set ::CPF::num_cpf_commands {43}
+set ::CPF::num_cpf_inputs {48}
+set ::CPF::num_cpf_iso_cell {1}
+set ::CPF::num_cpf_shifter_cell {0}
+set ::CPF::num_eq_ctrlpins {0}
+set ::CPF::num_globalAO_cell {1}
+set ::CPF::num_global_cell {0}
+set ::CPF::num_gnd_nets {1}
+set ::CPF::num_iso_cell {1}
+set ::CPF::num_iso_rule {1}
+set ::CPF::num_macro_models {0}
+set ::CPF::num_open_source {0}
+set ::CPF::num_pad_cell {0}
+set ::CPF::num_pad_rule {0}
+set ::CPF::num_pg_conn {0}
+set ::CPF::num_power_clamp_pin {0}
+set ::CPF::num_power_domain {4}
+set ::CPF::num_pso_cell {2}
+set ::CPF::num_pso_rule {2}
+set ::CPF::num_pwr_nets {4}
+set ::CPF::num_related_power_pins {0}
+set ::CPF::num_retention_cell {0}
+set ::CPF::num_retention_rule {0}
+set ::CPF::num_secondary_domain {0}
+set ::CPF::num_shifter_cell {0}
+set ::CPF::num_shifter_rule {0}
+set ::CPF::num_switch_act {0}
+array set ::CPF::op_corner {OC_bc,-name OC_bc OC_off,opcond_lib slow OC_bc,-voltage 1.1 OC_wc,opcond OC_wc_virtual OC_bc,opcond_lib fast OC_off,-temperature 0 OC_wc,-process 1 OC_bc,-temperature 0 OC_off,-library_set LS_wc OC_wc,-voltage 0.9 OC_bc,-library_set LS_bc OC_wc,opcond_lib slow OC_wc,-temperature 125 OC_off,opcond OC_off_virtual OC_wc,-library_set LS_wc OC_off,-process 1 OC_bc,opcond OC_bc_virtual OC_wc,-name OC_wc OC_off,-name OC_off OC_bc,-process 1 OC_off,-voltage 0.0}
+set ::CPF::par_mapping_list ""
+array set ::CPF::pd_attr {PD_external,-always_on false PD_ring,-always_on false PD_column,-always_on false}
+array set ::CPF::pd_binding {PD_external,tl {0x2aaab318e240 0x2aaab7472af0 0x2aaab7472bc8 0x2aaab7472d40 0x2aaab7472eb8} PD_column,tl {0x2aaab318e240 0x2aaab7472af0 0x2aaab7472bc8 0x2aaab7472d40 0x2aaab7472eb8} PD_column,LS_wc 1 PD_AO,cell {{AND2X8 1} {DLY3X4 1} {CLKINVX1 1} {BUFX12 1} {BUFX3 1} {DLY4X4 1} {CLKINVX2 1} {INVXL 1} {CLKBUFX20 1} {BUFX4 1} {CLKINVX12 1} {CLKINVX3 1} {CLKINVX4 1} {BUFX6 1} {BUFX16 1} {CLKINVX6 1} {BUFX8 1} {CLKINVX16 1} {INVX1 1} {CLKINVX8 1} {INVX2 1} {BUFX20 1} {INVX12 1} {INVX3 1} {CLKINVX20 1} {INVX4 1} {CLKBUFX2 1} {HEADER_SWITCH 1} {CLKBUFX3 1} {CLKBUFX12 1} {DLY1X1 1} {INVX6 1} {CLKBUFX4 1} {DLY2X1 1} {INVX16 1} {DLY3X1 1} {INVX8 1} {BUFAO 1} {CLKBUFX6 1} {DLY1X4 1} {DLY4X1 1} {CLKBUFX16 1} {DLY2X4 1} {INVX20 1} {BUFX2 1} {CLKBUFX8 1}} PD_ring,tl {0x2aaab318e240 0x2aaab7472af0 0x2aaab7472bc8 0x2aaab7472d40 0x2aaab7472eb8} PD_ring,LS_wc 1 PD_external,LS_wc 1 PD_external,cell {{DLY3X4 1} {CLKINVX1 1} {BUFX12 1} {BUFX3 1} {DLY4X4 1} {CLKINVX2 1} {INVXL 1} {CLKBUFX20 1} {BUFX4 1} {CLKINVX12 1} {CLKINVX3 1} {CLKINVX4 1} {BUFX6 1} {BUFX16 1} {CLKINVX6 1} {BUFX8 1} {CLKINVX16 1} {INVX1 1} {CLKINVX8 1} {INVX2 1} {BUFX20 1} {INVX12 1} {INVX3 1} {CLKINVX20 1} {INVX4 1} {CLKBUFX2 1} {HEADER_SWITCH 1} {CLKBUFX3 1} {CLKBUFX12 1} {DLY1X1 1} {INVX6 1} {CLKBUFX4 1} {DLY2X1 1} {INVX16 1} {DLY3X1 1} {INVX8 1} {BUFAO 1} {CLKBUFX6 1} {DLY1X4 1} {DLY4X1 1} {CLKBUFX16 1} {DLY2X4 1} {INVX20 1} {BUFX2 1} {CLKBUFX8 1}} PD_column,cell {{DLY3X4 1} {CLKINVX1 1} {BUFX12 1} {BUFX3 1} {DLY4X4 1} {CLKINVX2 1} {INVXL 1} {CLKBUFX20 1} {BUFX4 1} {CLKINVX12 1} {CLKINVX3 1} {CLKINVX4 1} {BUFX6 1} {BUFX16 1} {CLKINVX6 1} {BUFX8 1} {CLKINVX16 1} {INVX1 1} {CLKINVX8 1} {INVX2 1} {BUFX20 1} {INVX12 1} {INVX3 1} {CLKINVX20 1} {INVX4 1} {CLKBUFX2 1} {HEADER_SWITCH 1} {CLKBUFX3 1} {CLKBUFX12 1} {DLY1X1 1} {INVX6 1} {CLKBUFX4 1} {DLY2X1 1} {INVX16 1} {DLY3X1 1} {INVX8 1} {BUFAO 1} {CLKBUFX6 1} {DLY1X4 1} {DLY4X1 1} {CLKBUFX16 1} {DLY2X4 1} {INVX20 1} {BUFX2 1} {CLKBUFX8 1}} PD_AO,tl {0x2aaab318e240 0x2aaab7472af0 0x2aaab7472bc8 0x2aaab7472d40 0x2aaab7472eb8} PD_AO,LS_wc 1 PD_ring,cell {{DLY3X4 1} {CLKINVX1 1} {BUFX12 1} {BUFX3 1} {DLY4X4 1} {CLKINVX2 1} {INVXL 1} {CLKBUFX20 1} {BUFX4 1} {CLKINVX12 1} {CLKINVX3 1} {CLKINVX4 1} {BUFX6 1} {BUFX16 1} {CLKINVX6 1} {BUFX8 1} {CLKINVX16 1} {INVX1 1} {CLKINVX8 1} {INVX2 1} {BUFX20 1} {INVX12 1} {INVX3 1} {CLKINVX20 1} {INVX4 1} {CLKBUFX2 1} {HEADER_SWITCH 1} {CLKBUFX3 1} {CLKBUFX12 1} {DLY1X1 1} {INVX6 1} {CLKBUFX4 1} {DLY2X1 1} {INVX16 1} {DLY3X1 1} {INVX8 1} {BUFAO 1} {CLKBUFX6 1} {DLY1X4 1} {DLY4X1 1} {CLKBUFX16 1} {DLY2X4 1} {INVX20 1} {BUFX2 1} {CLKBUFX8 1}}}
+array set ::CPF::pd_intnets {PD_column,ground VSS PD_ring,power VDD_ring PD_AO,power VDD_AO PD_external,ground VSS PD_column,power VDD_column PD_ring,ground VSS PD_AO,ground VSS PD_external,power VDD_external}
+set ::CPF::pd_list {PD_external PD_ring PD_column PD_AO}
+array set ::CPF::pd_pgconn {PD_AO,power {  (VDD_AO:VDD)} PD_column,ground {  (VSS:VSS)} PD_ring,power { (VDD_AO: GVDD TVDD)  (VDD_ring:VDD)} PD_external,ground {  (VSS:VSS)} PD_AO,ground {  (VSS:VSS)} PD_column,power { (VDD_AO: GVDD TVDD)  (VDD_column:VDD)} PD_ring,ground {  (VSS:VSS)} PD_external,power {  (VDD_external:VDD)}}
+array set ::CPF::pd_pgspec {}
+array set ::CPF::pd_psorulespec {PD_column,PSO_RULE2,gconn (VSS:VSS) PD_ring,PSO_RULE1,gconn (VSS:VSS) PD_column,PSO_RULE2,acknet {} PD_column,PSO_RULE2,prefix PSO_COLUMN_ PD_ring,PSO_RULE1,cell RING_SWITCH PD_column,PSO_RULE2,ennet shutdown_N0 PD_ring,PSO_RULE1,ennet shutdown_N0 PD_column,PSO_RULE2,pconn {(VDD_column:VDD) (VDD_AO:TVDD)} PD_ring,PSO_RULE1,pconn {(VDD_ring:VDD) (VDD_AO:TVDD)} PD_ring,PSO_RULE1,prefix PSO_RING_ PD_ring,PSO_RULE1,acknet {} PD_column,PSO_RULE2,cell HEADER_SWITCH}
+array set ::CPF::pd_psospec {PD_ring,ennet shutdown_N0 PD_column,acknet {} PD_column,prefix PSO_COLUMN_ PD_column,pconn {(VDD_column:VDD) (VDD_AO:TVDD)} PD_ring,acknet {} PD_ring,prefix PSO_RING_ PD_ring,pconn {(VDD_ring:VDD) (VDD_AO:TVDD)} PD_column,gconn (VSS:VSS) PD_ring,gconn (VSS:VSS) PD_column,cell HEADER_SWITCH PD_ring,cell RING_SWITCH PD_column,ennet shutdown_N0}
+array set ::CPF::pgCmd {PD_column {  -power { (VDD_AO:GVDD) (VDD_AO:TVDD) (VDD_column:VDD) } -ground { (VSS:VSS) }} PD_external {  -power { (VDD_external:VDD) } -ground { (VSS:VSS) }} PD_AO { -power { (VDD_AO:VDD) } -ground { (VSS:VSS) }} PD_ring {  -power { (VDD_AO:GVDD) (VDD_AO:TVDD) (VDD_ring:VDD) } -ground { (VSS:VSS) }}}
+array set ::CPF::power_domain {PD_external,-internal_ground_net VSS PD_column,all_libset {LS_bc LS_wc} PD_column,all_opcorner {OC_bc OC_off OC_wc} PD_external,-internal_power_net VDD_external PD_ring,-secondary_domains PD_AO PD_external,-instances external PD_column,-shutoff_condition shutdown PD_ring,all_opcorner {OC_bc OC_off OC_wc} PD_external,-name PD_external PD_column,instForIoPin / PD_column,-instances column PD_ring,instForIoPin / PD_AO,all_opcorner {OC_bc OC_wc} PD_ring,all_nom {NC_wc NC_off} PD_column,nom_cond NC_wc PD_external,all_opcorner {OC_bc OC_off OC_wc} PD_AO,instForIoPin / PD_ring,-internal_power_net VDD_ring PD_column,-name PD_column PD_ring,nom_cond NC_wc PD_external,instForIoPin / PD_AO,-default 1 PD_AO,all_nom {NC_wc NC_wc} PD_AO,-internal_power_net VDD_AO PD_AO,nom_cond NC_wc PD_external,hasHInst 1 PD_column,all_nom {NC_wc NC_off} PD_column,-internal_power_net VDD_column PD_ring,all_libset {LS_bc LS_wc} PD_column,-secondary_domains PD_AO PD_external,all_nom {NC_wc NC_off} PD_ring,-name PD_ring PD_ring,-shutoff_condition shutdown PD_AO,all_libset {LS_bc LS_wc} PD_ring,-instances ring PD_AO,-name PD_AO PD_column,hasHInst 1 0 PD_AO 1 PD_external PD_ring,hasHInst 1 2 PD_ring 3 PD_column PD_column,-internal_ground_net VSS PD_ring,-internal_ground_net VSS PD_AO,hasHInst 1 PD_AO,-internal_ground_net VSS PD_external,all_libset {LS_bc LS_wc} PD_external,nom_cond NC_wc}
+array set ::CPF::power_mode {PM_off,-sdc_files ../sdc/base.sdc PM_off,-name PM_off PM_off,-domain_conditions {PD_AO@NC_wc PD_external@NC_off PD_ring@NC_off PD_column@NC_off} PM_on,-sdc_files ../sdc/base.sdc PM_on,-name PM_on PM_on,-domain_conditions {PD_AO@NC_wc PD_external@NC_wc PD_ring@NC_wc PD_column@NC_wc} PM_on,-default 1}
+set ::CPF::power_switch_libcells ""
+set ::CPF::power_unit {nW}
+array set ::CPF::pso_cell {0,-power_switchable VDD 0,-stage_1_enable NSLEEPIN 1,-power_switchable VDD 1,-stage_1_enable NSLEEPIN 1,-cells RING_SWITCH 1,-power TVDD 0,-type header 0,-cells HEADER_SWITCH 1,-type header 0,-stage_1_output NSLEEPOUT 0,-power TVDD 1,-stage_1_output NSLEEPOUT}
+array set ::CPF::pso_rule {PSO_RULE1,-external_power_net VDD_AO PSO_RULE1,-enable_condition_1 !shutdown PSO_RULE2,-enable_condition_1 !shutdown PSO_RULE1,-prefix PSO_RING_ PSO_RULE2,-external_power_net VDD_AO PSO_RULE2,-prefix PSO_COLUMN_ PSO_RULE1,-cells RING_SWITCH PSO_RULE1,-domain PD_ring PSO_RULE1,-line 144 PSO_RULE1,-name PSO_RULE1 PSO_RULE2,-domain PD_column PSO_RULE2,-line 148 PSO_RULE2,-name PSO_RULE2 PSO_RULE2,-cells HEADER_SWITCH}
+set ::CPF::ptnCpfCellsFirst {1}
+array set ::CPF::pwr_nets {2,-internal 1 1,-nets VDD_ring 1,-voltage 1.0 2,-nets VDD_column 2,-voltage 1.0 3,-nets VDD_AO 3,-voltage 1.0 1,-internal 1 0,-nets VDD_external 0,-voltage 1.0}
+set ::CPF::recording_cpf {0}
+set ::CPF::redundantBiasNets ""
+set ::CPF::register_naming {_reg%s}
+set ::CPF::replacePDAssign {1}
+set ::CPF::resizeOnlyInsts ""
+set ::CPF::retention_libcells ""
+set ::CPF::scope_list { / }
+array set ::CPF::scopes {/,-merge_default 0 /,design super_filter /,parent {} /,hsc / /,default_domain PD_AO}
+set ::CPF::setRulePinsConstraint {0}
+set ::CPF::setupMmmcOnly {0}
+set ::CPF::shifterUseCpfPGSpec {0}
+set ::CPF::singlePD {0}
+set ::CPF::skipGNCTraceForAOB {0}
+set ::CPF::sorted_iso_rules {ISO_RULE}
+set ::CPF::sorted_shifter_rules ""
+set ::CPF::srpgEnableNets ""
+set ::CPF::startCpuTime {10.580000}
+set ::CPF::startRealTime {37.000000}
+set ::CPF::start_lineno {182}
+set ::CPF::time_scale {1000000000.0}
+set ::CPF::time_unit {ns}
+set ::CPF::tracingHead ""
+set ::CPF::useFlatTopCPF {1}
+set ::CPF::useHierScript {0}
+set ::CPF::useMacroTopCPF {0}
+set ::CPF::usePowerDomainMinGapZero {0}
+set ::CPF::useViewDefLibSet {0}
+set ::CPF::use_slave_interp {0}
+set ::CPF::use_viewdef_data {0}
+array set ::CPF::voltageRange {PD_external,low 0.9 PD_AO,low 0.9 PD_ring,low 0.9 PD_column,high 0.9 PD_external,high 0.9 PD_AO,high 0.9 PD_ring,high 0.9 PD_column,low 0.9}
+set ::CPF::warnMissingCPFRules {1}

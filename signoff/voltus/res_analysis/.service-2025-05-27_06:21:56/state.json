@@ -1,0 +1,21 @@
+{
+  "launcher": {
+    "pid": 774
+  },
+  "monitor": {
+    "enabled": true
+  },
+  "design_service": {
+    "multimsg_url": "tcp://10.210.176.86:46500",
+    "websocket_url": "http://10.210.176.86:36378"
+  },
+  "logging_service": {
+    "log_svc_url": "udp://10.210.176.86:42214"
+  },
+  "hub_url": "tcp://10.210.176.86:43473",
+  "logging_dir": "./soa_launch-250527-062158.103",
+  "datasvc": {
+    "master_url": "tcp://10.210.176.86:44324",
+    "local_url": "tcp://127.0.0.1:39365"
+  }
+}

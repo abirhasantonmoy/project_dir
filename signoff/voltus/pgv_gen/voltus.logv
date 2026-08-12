@@ -1,0 +1,47 @@
+[07/14 16:39:47      0s] 
+[07/14 16:39:47      0s] Cadence Voltus(TM) IC Power Integrity Solution.
+[07/14 16:39:47      0s] Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+[07/14 16:39:47      0s] 
+[07/14 16:39:47      0s] Version:	v23.14-s089_1, built Fri Mar 7 10:32:07 PST 2025
+[07/14 16:39:47      0s] Options:	
+[07/14 16:39:47      0s] Date:		Tue Jul 14 16:39:47 2026
+[07/14 16:39:47      0s] Host:		uvti_training (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (18cores*72cpus*Intel(R) Xeon(R) Gold 6254 CPU @ 3.10GHz 25344KB)
+[07/14 16:39:47      0s] OS:		Red Hat Enterprise Linux Server 7.9 (Maipo)
+[07/14 16:39:47      0s] 
+[07/14 16:39:47      0s] License:
+[07/14 16:39:47      0s] 		[16:39:47.402929] Configured Lic search path (23.02-s006): 5280@uvti_training
+
+[07/14 16:39:47      0s] 		vtsxl	Voltus Power Integrity Solution XL	23.1	checkout succeeded
+[07/14 16:39:47      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[07/14 16:40:02     15s] Memory management switch to non-aggressive memory release mode.
+[07/14 16:40:02     15s] 
+[07/14 16:40:02     15s] OS Mmap count monitoring thread starts. Limit of OS Mmap count is 65530
+[07/14 16:40:02     15s] 
+[07/14 16:40:03     16s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Voltus IC Power Integrity Solution v23.14-s089_1 (64bit) 03/07/2025 10:32 (Linux 3.10.0-693.el7.x86_64)
+[07/14 16:40:05     18s] @(#)CDS: NanoRoute 23.14-s089_1 NR250219-0822/23_14-UB (database version 18.20.661) {superthreading v2.20}
+[07/14 16:40:05     18s] @(#)CDS: AAE 23.14-s021 (64bit) 03/07/2025 (Linux 3.10.0-693.el7.x86_64)
+[07/14 16:40:05     18s] @(#)CDS: CTE 23.14-s037_1 () Mar  5 2025 19:25:03 ( )
+[07/14 16:40:05     18s] @(#)CDS: SYNTECH 23.14-s011_1 () Mar  4 2025 21:57:26 ( )
+[07/14 16:40:05     18s] @(#)CDS: CPE v23.14-s083
+[07/14 16:40:05     18s] @(#)CDS: OA 22.61-p020 Fri Nov  1 12:14:48 2024
+[07/14 16:40:05     18s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
+[07/14 16:40:05     18s] @(#)CDS: RCDB 11.15.0
+[07/14 16:40:05     18s] @(#)CDS: STYLUS 23.16-e002_1 (01/09/2025 16:47 PST)
+[07/14 16:40:05     18s] Change the soft stacksize limit to 0.2%RAM (1030 mbytes). Set global soft_stack_size_limit to change the value.
+[07/14 16:40:05     18s] **INFO: (TMPDIR-1001): The environment variable TMPDIR is not set.
+Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_255513_194952af-88b6-46df-a842-42ffacf28565_J27kTN'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_255513_194952af-88b6-46df-a842-42ffacf28565_J27kTN'.
+[07/14 16:40:06     19s] <CMD> ::stop_gui -keepDgui
+[07/14 16:40:06     19s] Has not load the powerDB, will keep enalbed
+[07/14 16:40:06     19s] Has not load the powerDB, will keep enalbed
+[07/14 16:40:06     19s] Turn off visibility of signal net in Voltus by default.
+[07/14 16:40:06     19s] <CMD> setLayerPreference net -isVisible 0
+[07/14 16:40:06     19s] <CMD> setLayerPreference clock -isVisible 0
+[07/14 16:41:39     25s] <CMD> exit
+[07/14 16:41:39     25s] 
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Tue Jul 14 16:41:39 2026
+  Total CPU time:     0:00:26
+  Total real time:    0:01:54
+  Peak memory (main): 1517.15MB
+

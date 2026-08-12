@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      bwareham
+HostName                       sjfnl725
+ProcessIdentifier              17054
+ProcessCreationTime_UTC        1396447645
+ProcessCreationTime_Readable   Wed Apr  2 07:07:25 2014 PDT
+AppIdentifier                  /grid/tfo/tools/IC616_6.16.022/tools/dfII/bin/32bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       
+FilePathUsedToEditLock         /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/pll/physical/pll/pll/constraint/prop.cfg
+TimeEditLocked                 Wed Apr  2 07:08:00 2014 PDT

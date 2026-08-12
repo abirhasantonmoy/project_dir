@@ -1,0 +1,331 @@
+********************************************************************************
+db2gds 22.13-s008 64 bit (Wed Dec 7 16:06:21 PST 2022)
+Build Ref No.: 044 Release Candidate (12-07-2022) [2213_pgs]
+
+Copyright 2022 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+Build O/S:       Linux x86_64 3.10.0-693.el7.x86_64
+Executed on:     uvti_training (Linux x86_64 3.10.0-1160.119.1.el7.x86_64)
+Process Id:      293902
+Starting Time:   Sat Aug  8 18:03:01 2026 (Sat Aug  8 12:03:01 2026 GMT)
+With parameters: picosoc_288428 picosoc.fill.gds.gz picosoc -lmap lmapfCUSlH -suffix _FILL -gdslib drc.db -gds_scale 1000 
+********************************************************************************
+
+Library name: picosoc_288428
+GDSII file name: picosoc.fill.gds.gz
+Cells to be written out: picosoc
+Source Library: picosoc_288428
+Layer mapping file(GDS <- DMC): lmapfCUSlH
+    72 (dt:99) <- 0
+    71 (dt:99) <- 1
+    70 (dt:99) <- 2
+    69 (dt:99) <- 3
+    68 (dt:99) <- 4
+    67 (dt:99) <- 5
+    65 (dt:99) <- 6
+    66 (dt:99) <- 7
+    65 (dt:99) <- 8
+    65 (dt:99) <- 9
+    65 (dt:99) <- 10
+Cell name case: PRESERVE
+Option: add suffix "_FILL"
+
+
+                Object Statistics of Cells                            
+Cell Name         Box  Polygon     Path   Label Instance Array    Total
+----------------------------------------------------------------------
+picosoc_FILL  1534495        0        0       0 80977   1099   1616571
+sky130_sram_4kbyte_1rw1r_32x1024_8_FILL        1        0        0       0    49      0        50
+picosoc_VIA2_FILL        0        0        0       0     0      0         0
+poly_diff_25_FILL        1        0        0       0     0      0         1
+poly_diff_10_FILL        1        0        0       0     0      0         1
+poly_diff_3_FILL        1        0        0       0     0      0         1
+sky130_sram_2kbyte_1rw1r_32x512_8_FILL        0        0        0       0    49      0        49
+CLKBUFX2_FILL        0        0        0       0     0      0         0
+INVX8_HS_FILL        0        0        0       0     0      0         0
+BUFX4_FILL          0        0        0       0     0      0         0
+BUFX2_HS_FILL        0        0        0       0     0      0         0
+BUFX2_FILL          0        0        0       0     0      0         0
+BUFX8_HS_FILL        0        0        0       0     0      0         0
+CLKBUFX4_FILL        0        0        0       0     0      0         0
+BUFX16_HS_FILL        0        0        0       0     0      0         0
+CLKINVX4_FILL        0        0        0       0     0      0         0
+BUFX4_HS_FILL        0        0        0       0     0      0         0
+INVX4_FILL          0        0        0       0     0      0         0
+INVX16_HS_FILL        0        0        0       0     0      0         0
+CLKINVX8_FILL        0        0        0       0     0      0         0
+CLKINVX2_FILL        0        0        0       0     0      0         0
+BUFX8_FILL          0        0        0       0     0      0         0
+INVX4_HS_FILL        0        0        0       0     0      0         0
+CLKBUFX8_HS_FILL        0        0        0       0     0      0         0
+INVX16_FILL         0        0        0       0     0      0         0
+CLKINVX1_FILL        0        0        0       0     0      0         0
+CLKBUFX4_HS_FILL        0        0        0       0     0      0         0
+CLKBUFX2_LP_FILL        0        0        0       0     0      0         0
+INVX2_FILL          0        0        0       0     0      0         0
+AND2X1_FILL         0        0        0       0     0      0         0
+AND2X2_HS_FILL        0        0        0       0     0      0         0
+CLKAND2X2_FILL        0        0        0       0     0      0         0
+NAND2X1_FILL        0        0        0       0     0      0         0
+INVX8_FILL          0        0        0       0     0      0         0
+INVX1_HS_FILL        0        0        0       0     0      0         0
+INVX2_HS_FILL        0        0        0       0     0      0         0
+CLKBUFX2_HS_FILL        0        0        0       0     0      0         0
+OAI21X1_HS_FILL        0        0        0       0     0      0         0
+NAND3X1_FILL        0        0        0       0     0      0         0
+AOI21X1_HS_FILL        0        0        0       0     0      0         0
+NOR2X1_FILL         0        0        0       0     0      0         0
+NOR2X1_HS_FILL        0        0        0       0     0      0         0
+AOI22X1_HS_FILL        0        0        0       0     0      0         0
+AOI22X1_FILL        0        0        0       0     0      0         0
+NOR3X1_FILL         0        0        0       0     0      0         0
+AOI21X1_FILL        0        0        0       0     0      0         0
+AOI22X2_FILL        0        0        0       0     6      0         6
+AND2X2_FILL         0        0        0       0     0      0         0
+OAI211X1_FILL        0        0        0       0     0      0         0
+CLKXOR2X1_FILL        0        0        0       0     0      0         0
+OAI21X1_FILL        0        0        0       0     0      0         0
+XNOR2X1_FILL        0        0        0       0     0      0         0
+OR2X1_FILL          0        0        0       0     1      0         1
+OAI22X1_HS_FILL        0        0        0       0     0      0         0
+AOI222X1_HS_FILL        0        0        0       0     0      0         0
+AOI21X2_FILL        0        0        0       0     0      0         0
+NOR2X2_FILL         0        0        0       0     0      0         0
+NAND4X1_FILL        0        0        0       0     0      0         0
+OR3X2_FILL          0        0        0       0     2      0         2
+OR3X1_FILL          0        0        0       0     2      0         2
+OAI221X1_FILL        0        0        0       0     0      0         0
+OAI222X1_FILL        0        0        0       0     0      0         0
+NOR3X2_FILL         0        0        0       0     0      0         0
+NOR3X1_HS_FILL        0        0        0       0     0      0         0
+OAI22X1_FILL        0        0        0       0     0      0         0
+OAI222X1_HS_FILL        0        0        0       0     0      0         0
+AOI221X1_FILL        0        0        0       0     0      0         0
+AOI221X1_HS_FILL        0        0        0       0     0      0         0
+AOI222X1_FILL        0        0        0       0     0      0         0
+OAI21X2_FILL        0        0        0       0     0      0         0
+NOR4X1_HS_FILL        0        0        0       0     0      0         0
+NOR4X1_FILL         0        0        0       0     0      0         0
+NOR4X2_FILL         0        0        0       0     0      0         0
+OR4X1_FILL          0        0        0       0     2      0         2
+MX4X1_FILL          0        0        0       0     0      0         0
+MX4X4_LP_FILL        0        0        0       0     0      0         0
+MX2X1_FILL          0        0        0       0     0      0         0
+OR2X2_FILL          0        0        0       0     1      0         1
+SDFFX1_FILL         0        0        0       0     0      0         0
+DFFX1_FILL          0        0        0       0     0      0         0
+AND3X2_FILL         0        0        0       0     0      0         0
+ADDFX1_FILL         0        0        0       0     0      0         0
+OR4X2_FILL          0        0        0       0     2      0         2
+AND4X2_FILL         0        0        0       0     0      0         0
+ADDHX1_FILL         0        0        0       0     0      0         0
+FILL2_FILL          0        0        0       0     0      0         0
+FILL1_FILL          0        0        0       0     0      0         0
+FILL16_FILL         0        0        0       0     0      0         0
+FILL32_FILL         0        0        0       0     0      0         0
+FILL4_FILL          0        0        0       0     0      0         0
+FILL8_FILL          0        0        0       0     0      0         0
+picosoc_VIA0_FILL        0        0        0       0     0      0         0
+picosoc_VIA1_FILL        0        0        0       0     0      0         0
+CLKINVX2_HS_FILL        0        0        0       0     0      0         0
+ANTENNA_FILL        0        0        0       0     0      0         0
+BUFX16_FILL         0        0        0       0     0      0         0
+NAND2X4_HS_FILL        0        0        0       0     0      0         0
+NAND2X2_HS_FILL        0        0        0       0     0      0         0
+CLKAND2X2_HS_FILL        0        0        0       0     0      0         0
+CLKINVX1_HS_FILL        0        0        0       0     0      0         0
+AOI22X2_HS_FILL        0        0        0       0     0      0         0
+NAND2X2_FILL        0        0        0       0     3      0         3
+NOR2X4_FILL         0        0        0       0     0      0         0
+AOI211X1_HS_FILL        0        0        0       0     0      0         0
+AOI211X1_FILL        0        0        0       0     0      0         0
+MX4X4_FILL          0        0        0       0     0      0         0
+OR2X2_HS_FILL        0        0        0       0     0      0         0
+INVX1_FILL          0        0        0       0     0      0         0
+CLKMX2X2_FILL        0        0        0       0     0      0         0
+NAND3X1_HS_FILL        0        0        0       0     0      0         0
+NAND3X4_HS_FILL        0        0        0       0     0      0         0
+BUFX4_LP_FILL        0        0        0       0     0      0         0
+NAND3X2_HS_FILL        0        0        0       0     0      0         0
+NAND2X1_HS_FILL        0        0        0       0     0      0         0
+NAND2X4_FILL        0        0        0       0     0      0         0
+AOI222X2_HS_FILL        0        0        0       0     0      0         0
+DFFX1_HS_FILL        0        0        0       0     0      0         0
+DFFRX4_HS_FILL        0        0        0       0     0      0         0
+DFFRX1_HS_FILL        0        0        0       0     0      0         0
+ADDFX1_HS_FILL        0        0        0       0     0      0         0
+CLKINVX4_HS_FILL        0        0        0       0     0      0         0
+OAI211X2_HS_FILL        0        0        0       0     0      0         0
+NOR2X2_HS_FILL        0        0        0       0     0      0         0
+OAI211X2_FILL        0        0        0       0     0      0         0
+NAND4X1_HS_FILL        0        0        0       0     0      0         0
+DFFX4_FILL          0        0        0       0     0      0         0
+MX2X4_HS_FILL        0        0        0       0     0      0         0
+AOI21X2_HS_FILL        0        0        0       0     0      0         0
+OAI21X2_HS_FILL        0        0        0       0     0      0         0
+OAI211X1_HS_FILL        0        0        0       0     0      0         0
+CLKINVX8_HS_FILL        0        0        0       0     0      0         0
+DFFX4_HS_FILL        0        0        0       0     0      0         0
+OAI22X2_FILL        0        0        0       0     0      0         0
+NOR3X4_HS_FILL        0        0        0       0     0      0         0
+BUFX2_LP_FILL        0        0        0       0     0      0         0
+AND2X1_HS_FILL        0        0        0       0     0      0         0
+NAND4X2_HS_FILL        0        0        0       0     0      0         0
+NOR2X4_HS_FILL        0        0        0       0     0      0         0
+NOR3X2_HS_FILL        0        0        0       0     0      0         0
+OR2X1_HS_FILL        0        0        0       0     0      0         0
+AND3X2_HS_FILL        0        0        0       0     0      0         0
+OAI221X2_HS_FILL        0        0        0       0     0      0         0
+DFFRX1_FILL         0        0        0       0     0      0         0
+DFFRX4_FILL         0        0        0       0     0      0         0
+OAI221X1_HS_FILL        0        0        0       0     0      0         0
+CLKBUFX8_LP_FILL        0        0        0       0     0      0         0
+CLKBUFX8_FILL        0        0        0       0     0      0         0
+AOI221X2_FILL        0        0        0       0     0      0         0
+AOI221X2_HS_FILL        0        0        0       0     0      0         0
+MX2X4_FILL          0        0        0       0     0      0         0
+SDFFX1_HS_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_column_decoder_FILL        0        0        0       0     6      0         6
+sky130_sram_4kbyte_1rw1r_32x1024_8_port_address_0_FILL        0        0        0       0     3      0         3
+sky130_sram_4kbyte_1rw1r_32x1024_8_port_address_FILL        0        0        0       0     3      0         3
+sky130_sram_4kbyte_1rw1r_32x1024_8_port_data_0_FILL        0        0        0       0   258      0       258
+sky130_sram_4kbyte_1rw1r_32x1024_8_port_data_FILL        0        0        0       0   294      0       294
+sky130_sram_4kbyte_1rw1r_32x1024_8_replica_bitcell_array_FILL        0        0        0       0 34062      0     34062
+sky130_sram_4kbyte_1rw1r_32x1024_8_col_addr_dff_FILL        0        0        0       0     2      0         2
+sky130_sram_4kbyte_1rw1r_32x1024_8_row_addr_dff_FILL        0        0        0       0     8      0         8
+sky130_sram_4kbyte_1rw1r_32x1024_8_control_logic_r_FILL        0        0        0       0    14      0        14
+sky130_sram_4kbyte_1rw1r_32x1024_8_control_logic_rw_FILL        0        0        0       0    17      0        17
+sky130_fd_bd_sram__openram_dff_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_column_decoder_FILL        0        0        0       0     6      0         6
+sky130_sram_2kbyte_1rw1r_32x512_8_port_address_0_FILL        0        0        0       0     3      0         3
+sky130_sram_2kbyte_1rw1r_32x512_8_port_address_FILL        0        0        0       0     3      0         3
+sky130_sram_2kbyte_1rw1r_32x512_8_port_data_0_FILL        0        0        0       0   258      0       258
+sky130_sram_2kbyte_1rw1r_32x512_8_port_data_FILL        0        0        0       0   294      0       294
+sky130_sram_2kbyte_1rw1r_32x512_8_replica_bitcell_array_FILL        0        0        0       0 17166      0     17166
+sky130_sram_2kbyte_1rw1r_32x512_8_col_addr_dff_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_row_addr_dff_FILL        0        0        0       0     7      0         7
+sky130_sram_2kbyte_1rw1r_32x512_8_control_logic_r_FILL        0        0        0       0    13      0        13
+sky130_sram_2kbyte_1rw1r_32x512_8_control_logic_rw_FILL        0        0        0       0    16      0        16
+L1M1_C_CDNS_7587282621022_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pand2_0_FILL        0        0        0       0     2      0         2
+sky130_sram_4kbyte_1rw1r_32x1024_8_pinv_1_FILL        0        0        0       0     2      0         2
+sky130_sram_4kbyte_1rw1r_32x1024_8_and2_dec_0_FILL        0        0        0       0     2      0         2
+sky130_sram_4kbyte_1rw1r_32x1024_8_wordline_driver_array_FILL        0        0        0       0   256      0       256
+sky130_sram_4kbyte_1rw1r_32x1024_8_hierarchical_decoder_FILL        0        0        0       0   264      0       264
+sky130_sram_4kbyte_1rw1r_32x1024_8_precharge_1_FILL        0        0        0       0     3      0         3
+sky130_sram_4kbyte_1rw1r_32x1024_8_sense_amp_array_FILL        0        0        0       0    32      0        32
+sky130_sram_4kbyte_1rw1r_32x1024_8_column_mux_0_FILL        0        0        0       0     2      0         2
+sky130_fd_bd_sram__openram_write_driver_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pand2_FILL        0        0        0       0     6      0         6
+sky130_sram_4kbyte_1rw1r_32x1024_8_precharge_0_FILL        0        0        0       0     3      0         3
+sky130_sram_4kbyte_1rw1r_32x1024_8_column_mux_FILL        0        0        0       0     2      0         2
+sky130_fd_bd_sram__openram_dp_cell_cap_row_FILL        0        0        0       0     0      0         0
+sky130_fd_bd_sram__openram_dp_cell_dummy_FILL        0        0        0       0     0      0         0
+sky130_fd_bd_sram__openram_dp_cell_replica_FILL        0        0        0       0     0      0         0
+sky130_fd_bd_sram__openram_dp_cell_cap_col_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_dummy_array_FILL        0        0        0       0   128      0       128
+sky130_fd_bd_sram__openram_dp_cell_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pinv_0_FILL        0        0        0       0     2      0         2
+sky130_sram_4kbyte_1rw1r_32x1024_8_pinv_9_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pinv_8_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pinv_7_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_dff_buf_0_FILL        0        0        0       0     3      0         3
+sky130_sram_4kbyte_1rw1r_32x1024_8_pdriver_6_FILL        0        0        0       0     4      0         4
+sky130_sram_4kbyte_1rw1r_32x1024_8_pnand2_1_FILL        0        0        0       0     4      0         4
+sky130_sram_4kbyte_1rw1r_32x1024_8_delay_chain_FILL        0        0        0       0    45      0        45
+sky130_sram_4kbyte_1rw1r_32x1024_8_pand3_0_FILL        0        0        0       0     1      0         1
+sky130_sram_4kbyte_1rw1r_32x1024_8_pdriver_3_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pand2_1_FILL        0        0        0       0     1      0         1
+sky130_sram_4kbyte_1rw1r_32x1024_8_pnand3_FILL        0        0        0       0     5      0         5
+sky130_sram_2kbyte_1rw1r_32x512_8_pand2_0_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_pinv_1_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_and2_dec_0_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_wordline_driver_array_FILL        0        0        0       0   128      0       128
+sky130_sram_2kbyte_1rw1r_32x512_8_hierarchical_decoder_FILL        0        0        0       0   131      0       131
+sky130_sram_2kbyte_1rw1r_32x512_8_precharge_1_FILL        0        0        0       0     3      0         3
+sky130_sram_2kbyte_1rw1r_32x512_8_sense_amp_array_FILL        0        0        0       0    32      0        32
+sky130_sram_2kbyte_1rw1r_32x512_8_column_mux_0_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_pand2_FILL        0        0        0       0     6      0         6
+sky130_sram_2kbyte_1rw1r_32x512_8_precharge_0_FILL        0        0        0       0     3      0         3
+sky130_sram_2kbyte_1rw1r_32x512_8_column_mux_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_dummy_array_FILL        0        0        0       0   128      0       128
+sky130_sram_2kbyte_1rw1r_32x512_8_pinv_0_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m5_w2_000_sli_dli_da_p_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_pinv_7_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_dff_buf_0_FILL        0        0        0       0     3      0         3
+sky130_sram_2kbyte_1rw1r_32x512_8_pdriver_6_FILL        0        0        0       0     5      0         5
+sky130_sram_2kbyte_1rw1r_32x512_8_pnand2_1_FILL        0        0        0       0     4      0         4
+sky130_sram_2kbyte_1rw1r_32x512_8_delay_chain_FILL        0        0        0       0    45      0        45
+sky130_sram_2kbyte_1rw1r_32x512_8_pand3_0_FILL        0        0        0       0     1      0         1
+sky130_sram_2kbyte_1rw1r_32x512_8_pdriver_3_FILL        0        0        0       0     1      0         1
+sky130_sram_2kbyte_1rw1r_32x512_8_pand2_1_FILL        0        0        0       0     1      0         1
+sky130_sram_2kbyte_1rw1r_32x512_8_pnand3_FILL        0        0        0       0     5      0         5
+sky130_sram_4kbyte_1rw1r_32x1024_8_pnand2_0_FILL        0        0        0       0     4      0         4
+sky130_sram_4kbyte_1rw1r_32x1024_8_nmos_m1_w0_360_sli_dli_da_p_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pmos_m1_w1_120_sli_dli_da_p_FILL        0        0        0       0     0      0         0
+sky130_fd_bd_sram__openram_dp_nand2_dec_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pinv_dec_0_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_wordline_driver_FILL        0        0        0       0     2      0         2
+sky130_sram_4kbyte_1rw1r_32x1024_8_pinv_dec_FILL        0        0        0       0     2      0         2
+sky130_sram_4kbyte_1rw1r_32x1024_8_and2_dec_FILL        0        0        0       0     2      0         2
+sky130_sram_4kbyte_1rw1r_32x1024_8_hierarchical_predecode3x8_FILL        0        0        0       0    11      0        11
+sky130_sram_4kbyte_1rw1r_32x1024_8_and3_dec_FILL        0        0        0       0     2      0         2
+sky130_sram_4kbyte_1rw1r_32x1024_8_pmos_m1_w0_550_sli_dli_FILL        0        0        0       0     0      0         0
+sky130_fd_bd_sram__openram_sense_amp_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_nmos_m1_w2_880_sli_dli_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_nmos_m2_w0_740_sli_dli_da_p_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pmos_m2_w1_260_sli_dli_da_p_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_nmos_m1_w0_740_sactive_dli_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_nmos_m1_w0_740_sli_dactive_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pmos_m1_w1_120_sli_dli_FILL        0        0        0       0     0      0         0
+sky130_sram_4kbyte_1rw1r_32x1024_8_pinv_19_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_pnand2_0_FILL        0        0        0       0     4      0         4
+sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m1_w0_360_sli_dli_da_p_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m1_w1_120_sli_dli_da_p_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_pinv_dec_0_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_wordline_driver_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_hierarchical_predecode3x8_FILL        0        0        0       0    11      0        11
+sky130_sram_2kbyte_1rw1r_32x512_8_hierarchical_predecode2x4_FILL        0        0        0       0     6      0         6
+sky130_sram_2kbyte_1rw1r_32x512_8_and3_dec_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m1_w0_550_sli_dli_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m1_w2_880_sli_dli_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m2_w0_740_sli_dli_da_p_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m2_w1_260_sli_dli_da_p_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m1_w0_740_sactive_dli_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m1_w0_740_sli_dactive_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m1_w1_120_sli_dli_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_pinv_11_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_pinv_18_FILL        0        0        0       0     2      0         2
+sky130_fd_bd_sram__openram_dp_nand3_dec_FILL        0        0        0       0     0      0         0
+sky130_sram_2kbyte_1rw1r_32x512_8_pinv_dec_FILL        0        0        0       0     2      0         2
+sky130_sram_2kbyte_1rw1r_32x512_8_and2_dec_FILL        0        0        0       0     2      0         2
+----------------------------------------------------------------------
+
+Object Statistics of Layers
+Layer   Objects
+----------------
+  65      100918
+  66       10480
+  67      505582
+  68      299167
+  69      316195
+  70       51563
+  71      223347
+  72       27247
+----------------
+
+Object Summary
+------------------
+     Box   1534499
+ Polygon         0
+    Path         0
+   Label         0
+Instance    134860
+   Array      1099
+------------------
+   Total   1670458
+
+Total CPU Time          : 1(s)
+Total Real Time         : 1(s)
+Peak Memory Used        : 8(M)

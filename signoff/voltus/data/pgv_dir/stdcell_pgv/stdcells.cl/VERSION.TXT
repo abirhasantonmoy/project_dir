@@ -1,0 +1,10 @@
+* The organization, structure, and layout of this file are copyrights
+* and confidential and proprietary trade secrets of Cadence Design Systems,
+* subject to the terms and conditions of the license agreement in effect
+* between you and Cadence Design Systems, Inc.
+Library Name             : stdcells
+Library Major Version    : 4
+Application Name         : voltus_libgen
+Application Version      : voltus_libGen Version v15.11-s048_1 (06/05/2015 01:35:46)
+Date Created             : 2015-Jul-22 16:11:26 (2015-Jul-22 23:11:26 GMT)
+Date Modified            : 2015-Jul-22 16:16:03 (2015-Jul-22 23:16:03 GMT)

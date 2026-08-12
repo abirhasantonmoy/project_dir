@@ -1,0 +1,1410 @@
+08/08/2026 15:53:17 (770351-2677681088 pegasus): Initialization started (20.02-s004)...
+08/08/2026 15:53:17 (770351-2677681088): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 15:53:17 (770351-2677681088): Process ID 71037
+08/08/2026 15:53:17 (770351-2677681088): Creating a new job ...
+08/08/2026 15:53:17 (770351-2677681088): Validating server path: 
+08/08/2026 15:53:17 (770351-2677681088): Server path validation status: 0
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of sleep time value of 0.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:17 (770351-2677681088):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:17 (770351-2677681088):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:17 (770351-2677681088): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:17 (770351-2677681088): Creating a new job ...
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of sleep time value of 0.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:17 (770351-2677681088):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:17 (770351-2677681088):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:17 (770351-2677681088): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:17 (770351-2677681088): Creating a new job ...
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of sleep time value of 0.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:17 (770351-2677681088):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:17 (770351-2677681088):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:17 (770351-2677681088): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:17 (770351-2677681088): Creating a new job ...
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of sleep time value of 0.
+08/08/2026 15:53:17 (770351-2677681088):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:17 (770351-2677681088):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:17 (770351-2677681088):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:17 (770351-2677681088): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:17 (770351-2677681088): Initialization completed with status 0 (time 0).
+08/08/2026 15:53:18 (770351-2677681088): Exit started ....
+08/08/2026 15:53:18 (770351-2677681088): Exit completed with status 0 (time 0).
+08/08/2026 15:53:19 (870984-2187763712 Pegasus): Initialization started (21.01-p001)...
+08/08/2026 15:53:19 (870984-2187763712): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 15:53:19 (870984-2187763712): Process ID 71529
+08/08/2026 15:53:19 (870984-2187763712): Creating a new job ...
+08/08/2026 15:53:19 (870984-2187763712): Validating server path: 
+08/08/2026 15:53:19 (870984-2187763712): Server path validation status: 0
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of sleep time value of 0.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:19 (870984-2187763712):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:19 (870984-2187763712):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:19 (870984-2187763712): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:19 (870984-2187763712): Creating a new job ...
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of sleep time value of 0.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:19 (870984-2187763712):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:19 (870984-2187763712):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:19 (870984-2187763712): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:19 (870984-2187763712): Creating a new job ...
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of sleep time value of 0.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:19 (870984-2187763712):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:19 (870984-2187763712):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:19 (870984-2187763712): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:19 (870984-2187763712): Creating a new job ...
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of sleep time value of 0.
+08/08/2026 15:53:19 (870984-2187763712):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:19 (870984-2187763712):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:19 (870984-2187763712):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:19 (870984-2187763712): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:19 (870984-2187763712): Initialization completed with status 0 (time 0).
+08/08/2026 15:53:20 (870984-2187763712): Exit started ....
+08/08/2026 15:53:20 (870984-2187763712): Exit completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848 Pegasus): Initialization started (21.01-p001)...
+08/08/2026 15:53:21 (454923-1238478848): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 15:53:21 (454923-1238478848): Process ID 71679
+08/08/2026 15:53:21 (454923-1238478848): Creating a new job ...
+08/08/2026 15:53:21 (454923-1238478848): Validating server path: 
+08/08/2026 15:53:21 (454923-1238478848): Server path validation status: 0
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of sleep time value of 0.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:21 (454923-1238478848):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:21 (454923-1238478848):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:21 (454923-1238478848): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): Creating a new job ...
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of sleep time value of 0.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:21 (454923-1238478848):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:21 (454923-1238478848):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:21 (454923-1238478848): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): Creating a new job ...
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of sleep time value of 0.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:21 (454923-1238478848):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:21 (454923-1238478848):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:21 (454923-1238478848): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): Creating a new job ...
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of sleep time value of 0.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:21 (454923-1238478848):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:21 (454923-1238478848):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:21 (454923-1238478848): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): Initialization completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists started ....
+08/08/2026 15:53:21 (454923-1238478848): Check-out started ....
+08/08/2026 15:53:21 (454923-1238478848): Testing only for the validity of feature Pegasus_CPU_Accel 22.100...
+08/08/2026 15:53:21 (454923-1238478848): Validity test completed with status -5.
+08/08/2026 15:53:21 (454923-1238478848): Check-out completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists started ....
+08/08/2026 15:53:21 (454923-1238478848): Check-out started ....
+08/08/2026 15:53:21 (454923-1238478848): Testing only for the validity of feature Pegasus_core_1T_32 22.100...
+08/08/2026 15:53:21 (454923-1238478848): Validity test completed with status -5.
+08/08/2026 15:53:21 (454923-1238478848): Check-out completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists of Pegasus_core_1T_32 completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists started ....
+08/08/2026 15:53:21 (454923-1238478848): Check-out started ....
+08/08/2026 15:53:21 (454923-1238478848): Testing only for the validity of feature Pegasus_core_10T_32 22.100...
+08/08/2026 15:53:21 (454923-1238478848): Validity test completed with status -5.
+08/08/2026 15:53:21 (454923-1238478848): Check-out completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists of Pegasus_core_10T_32 completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists started ....
+08/08/2026 15:53:21 (454923-1238478848): Check-out started ....
+08/08/2026 15:53:21 (454923-1238478848): Testing only for the validity of feature Pegasus_core_40T_64 22.100...
+08/08/2026 15:53:21 (454923-1238478848): Validity test completed with status -5.
+08/08/2026 15:53:21 (454923-1238478848): Check-out completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists of Pegasus_core_40T_64 completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists started ....
+08/08/2026 15:53:21 (454923-1238478848): Check-out started ....
+08/08/2026 15:53:21 (454923-1238478848): Testing only for the validity of feature Pegasus_core_u4_128 22.100...
+08/08/2026 15:53:21 (454923-1238478848): Validity test completed with status -5.
+08/08/2026 15:53:21 (454923-1238478848): Check-out completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists of Pegasus_core_u4_128 completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists started ....
+08/08/2026 15:53:21 (454923-1238478848): Check-out started ....
+08/08/2026 15:53:21 (454923-1238478848): Testing only for the validity of feature Pegasus_DRC_SP 22.100...
+08/08/2026 15:53:21 (454923-1238478848): Validity test completed with status -5.
+08/08/2026 15:53:21 (454923-1238478848): Check-out completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): Check-out (Increment) started ....
+08/08/2026 15:53:21 (454923-1238478848): Checking out 1 license(s) for Pegasus_DRC 22.100...
+08/08/2026 15:53:21 (454923-1238478848):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 CF5C88A4A7D9BB71849B ')
+08/08/2026 15:53:21 (454923-1238478848): Check-out (Increment) completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists started ....
+08/08/2026 15:53:21 (454923-1238478848): Check-out started ....
+08/08/2026 15:53:21 (454923-1238478848): Testing only for the validity of feature Pegasus_mature_node 22.100...
+08/08/2026 15:53:21 (454923-1238478848): Validity test completed with status -5.
+08/08/2026 15:53:21 (454923-1238478848): Check-out completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists started ....
+08/08/2026 15:53:21 (454923-1238478848): Check-out started ....
+08/08/2026 15:53:21 (454923-1238478848): Testing only for the validity of feature Pegasus_16nm 22.100...
+08/08/2026 15:53:21 (454923-1238478848): Validity test completed with status 0.
+08/08/2026 15:53:21 (454923-1238478848): Check-out completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): Added Pegasus_16nm,22.100000 entry with status 0 to feature exists cache
+08/08/2026 15:53:21 (454923-1238478848): Check-out (Increment) started ....
+08/08/2026 15:53:21 (454923-1238478848): Creating a new job ...
+08/08/2026 15:53:21 (454923-1238478848): Validating server path: 5280@uvti_training
+08/08/2026 15:53:21 (454923-1238478848): Server path validation status: 0
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of sleep time value of 0.
+08/08/2026 15:53:21 (454923-1238478848):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:21 (454923-1238478848):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:21 (454923-1238478848):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:21 (454923-1238478848): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): Checking out 1 license(s) for Pegasus_16nm 22.100...
+08/08/2026 15:53:21 (454923-1238478848):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 3F7C18040A15F8E25634 ')
+08/08/2026 15:53:21 (454923-1238478848): Check-out (Increment) completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists started ....
+08/08/2026 15:53:21 (454923-1238478848): Check-out started ....
+08/08/2026 15:53:21 (454923-1238478848): Testing only for the validity of feature Pegasus_int 22.100...
+08/08/2026 15:53:21 (454923-1238478848): Validity test completed with status 0.
+08/08/2026 15:53:21 (454923-1238478848): Check-out completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): FeatureExists of Pegasus_int completed with status 0 (time 0).
+08/08/2026 15:53:21 (454923-1238478848): Added Pegasus_int,22.100000 entry with status 0 to feature exists cache
+08/08/2026 15:53:54 (454923-1238478848): Exit started ....
+08/08/2026 15:53:54 (454923-1238478848): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+08/08/2026 15:53:54 (454923-1238478848): Creating a new job ...
+08/08/2026 15:53:54 (454923-1238478848): Validating server path: 5280@uvti_training
+08/08/2026 15:53:54 (454923-1238478848): Server path validation status: 0
+08/08/2026 15:53:54 (454923-1238478848):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:53:54 (454923-1238478848):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:53:54 (454923-1238478848):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:53:54 (454923-1238478848):   Configuration of sleep time value of 0.
+08/08/2026 15:53:54 (454923-1238478848):   Configuration of display specification is ':30.0'.
+08/08/2026 15:53:54 (454923-1238478848):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:53:54 (454923-1238478848):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 15:53:54 (454923-1238478848): Job creation completed with status 0 (time 0).
+08/08/2026 15:53:54 (454923-1238478848): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+08/08/2026 15:53:54 (454923-1238478848): Exit completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840 cds_root): Initialization started (20.02-p001)...
+08/08/2026 15:55:07 (70953-1075451840): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 15:55:07 (70953-1075451840): Process ID 92812
+08/08/2026 15:55:07 (70953-1075451840): Creating a new job ...
+08/08/2026 15:55:07 (70953-1075451840): Validating server path: 
+08/08/2026 15:55:07 (70953-1075451840): Server path validation status: 0
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of sleep time value of 0.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:07 (70953-1075451840):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:07 (70953-1075451840):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:07 (70953-1075451840): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Creating a new job ...
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of sleep time value of 0.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:07 (70953-1075451840):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:07 (70953-1075451840):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:07 (70953-1075451840): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Creating a new job ...
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of sleep time value of 0.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:07 (70953-1075451840):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:07 (70953-1075451840):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:07 (70953-1075451840): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Creating a new job ...
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of sleep time value of 0.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:07 (70953-1075451840):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:07 (70953-1075451840):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:07 (70953-1075451840): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Initialization completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Check-out started ....
+08/08/2026 15:55:07 (70953-1075451840): Checking out 1 license(s) for Pegasus_DesignReview 22.100...
+08/08/2026 15:55:07 (70953-1075451840):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 1F7CA8F459FA73D2A2A0 ')
+08/08/2026 15:55:07 (70953-1075451840): Check-out completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Check-out started ....
+08/08/2026 15:55:07 (70953-1075451840): Creating a new job ...
+08/08/2026 15:55:07 (70953-1075451840): Validating server path: 5280@uvti_training
+08/08/2026 15:55:07 (70953-1075451840): Server path validation status: 0
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of sleep time value of 0.
+08/08/2026 15:55:07 (70953-1075451840):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:07 (70953-1075451840):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:07 (70953-1075451840):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:07 (70953-1075451840): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Checking out 1 license(s) for Pegasus_Quickview 22.100...
+08/08/2026 15:55:07 (70953-1075451840):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 AF4CC8C4E0046CA2376B ')
+08/08/2026 15:55:07 (70953-1075451840): Check-out completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:07 (70953-1075451840):   Checking feature Pegasus_DesignReview
+08/08/2026 15:55:07 (70953-1075451840):   Checking feature Pegasus_Quickview
+08/08/2026 15:55:07 (70953-1075451840):   Time spent in server Recheck was 0.
+08/08/2026 15:55:07 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:07 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:07 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:07 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:07 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:07 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:07 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:07 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:08 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:08 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:08 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:08 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:08 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:08 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:08 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:08 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:08 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:08 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:08 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:08 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:08 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:08 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:08 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:08 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:08 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:08 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:08 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:08 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:08 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:12 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:12 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:12 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:12 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:12 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:12 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:12 (70953-1075451840): Recheck started ....
+08/08/2026 15:55:12 (70953-1075451840):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:12 (70953-1075451840): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:12 (70953-1075451840): Check-in started ....
+08/08/2026 15:55:12 (70953-1075451840): Check-in of Pegasus_DesignReview completed with status 0 (time 0).
+08/08/2026 15:55:12 (70953-1075451840): Check-in started ....
+08/08/2026 15:55:12 (70953-1075451840): Creating a new job ...
+08/08/2026 15:55:12 (70953-1075451840): Validating server path: 5280@uvti_training
+08/08/2026 15:55:12 (70953-1075451840): Server path validation status: 0
+08/08/2026 15:55:12 (70953-1075451840):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:12 (70953-1075451840):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:12 (70953-1075451840):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:12 (70953-1075451840):   Configuration of sleep time value of 0.
+08/08/2026 15:55:12 (70953-1075451840):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:12 (70953-1075451840):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:12 (70953-1075451840):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:12 (70953-1075451840): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:12 (70953-1075451840): Check-in of Pegasus_Quickview completed with status 0 (time 0).
+08/08/2026 15:55:12 (70953-1075451840): Exit started ....
+08/08/2026 15:55:12 (70953-1075451840): Exit completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144 cds_root): Initialization started (20.02-p001)...
+08/08/2026 15:55:13 (856126-1566046144): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 15:55:13 (856126-1566046144): Process ID 93914
+08/08/2026 15:55:13 (856126-1566046144): Creating a new job ...
+08/08/2026 15:55:13 (856126-1566046144): Validating server path: 
+08/08/2026 15:55:13 (856126-1566046144): Server path validation status: 0
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of sleep time value of 0.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:13 (856126-1566046144):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:13 (856126-1566046144):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:13 (856126-1566046144): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Creating a new job ...
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of sleep time value of 0.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:13 (856126-1566046144):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:13 (856126-1566046144):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:13 (856126-1566046144): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Creating a new job ...
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of sleep time value of 0.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:13 (856126-1566046144):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:13 (856126-1566046144):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:13 (856126-1566046144): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Creating a new job ...
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of sleep time value of 0.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:13 (856126-1566046144):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:13 (856126-1566046144):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:13 (856126-1566046144): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Initialization completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Check-out started ....
+08/08/2026 15:55:13 (856126-1566046144): Checking out 1 license(s) for Pegasus_DesignReview 22.100...
+08/08/2026 15:55:13 (856126-1566046144):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 1F7CA8F459FA73D2A2A0 ')
+08/08/2026 15:55:13 (856126-1566046144): Check-out completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Check-out started ....
+08/08/2026 15:55:13 (856126-1566046144): Creating a new job ...
+08/08/2026 15:55:13 (856126-1566046144): Validating server path: 5280@uvti_training
+08/08/2026 15:55:13 (856126-1566046144): Server path validation status: 0
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of sleep time value of 0.
+08/08/2026 15:55:13 (856126-1566046144):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:13 (856126-1566046144):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:13 (856126-1566046144):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:13 (856126-1566046144): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Checking out 1 license(s) for Pegasus_Quickview 22.100...
+08/08/2026 15:55:13 (856126-1566046144):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 AF4CC8C4E0046CA2376B ')
+08/08/2026 15:55:13 (856126-1566046144): Check-out completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Checking feature Pegasus_DesignReview
+08/08/2026 15:55:13 (856126-1566046144):   Checking feature Pegasus_Quickview
+08/08/2026 15:55:13 (856126-1566046144):   Time spent in server Recheck was 0.
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:13 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:13 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:13 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:16 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:16 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:16 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:20 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:20 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:20 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:20 (856126-1566046144): Recheck started ....
+08/08/2026 15:55:20 (856126-1566046144):   Actual recheck skipped due to recheck interval...
+08/08/2026 15:55:20 (856126-1566046144): Re-check completed with status 0 (time 0).
+08/08/2026 15:55:20 (856126-1566046144): Check-in started ....
+08/08/2026 15:55:20 (856126-1566046144): Check-in of Pegasus_DesignReview completed with status 0 (time 0).
+08/08/2026 15:55:20 (856126-1566046144): Check-in started ....
+08/08/2026 15:55:20 (856126-1566046144): Creating a new job ...
+08/08/2026 15:55:20 (856126-1566046144): Validating server path: 5280@uvti_training
+08/08/2026 15:55:20 (856126-1566046144): Server path validation status: 0
+08/08/2026 15:55:20 (856126-1566046144):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 15:55:20 (856126-1566046144):   Configuration of recheck interval minimum is 290.
+08/08/2026 15:55:20 (856126-1566046144):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 15:55:20 (856126-1566046144):   Configuration of sleep time value of 0.
+08/08/2026 15:55:20 (856126-1566046144):   Configuration of display specification is ':30.0'.
+08/08/2026 15:55:20 (856126-1566046144):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 15:55:20 (856126-1566046144):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 15:55:20 (856126-1566046144): Job creation completed with status 0 (time 0).
+08/08/2026 15:55:20 (856126-1566046144): Check-in of Pegasus_Quickview completed with status 0 (time 0).
+08/08/2026 15:55:20 (856126-1566046144): Exit started ....
+08/08/2026 15:55:20 (856126-1566046144): Exit completed with status 0 (time 0).
+08/08/2026 16:20:56 (859905-2922695616 pegasus): Initialization started (20.02-s004)...
+08/08/2026 16:20:56 (859905-2922695616): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 16:20:56 (859905-2922695616): Process ID 92959
+08/08/2026 16:20:56 (859905-2922695616): Creating a new job ...
+08/08/2026 16:20:56 (859905-2922695616): Validating server path: 
+08/08/2026 16:20:56 (859905-2922695616): Server path validation status: 0
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of sleep time value of 0.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:56 (859905-2922695616):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:56 (859905-2922695616):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:56 (859905-2922695616): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:56 (859905-2922695616): Creating a new job ...
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of sleep time value of 0.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:56 (859905-2922695616):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:56 (859905-2922695616):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:56 (859905-2922695616): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:56 (859905-2922695616): Creating a new job ...
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of sleep time value of 0.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:56 (859905-2922695616):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:56 (859905-2922695616):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:56 (859905-2922695616): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:56 (859905-2922695616): Creating a new job ...
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of sleep time value of 0.
+08/08/2026 16:20:56 (859905-2922695616):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:56 (859905-2922695616):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:56 (859905-2922695616):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:56 (859905-2922695616): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:56 (859905-2922695616): Initialization completed with status 0 (time 0).
+08/08/2026 16:20:57 (859905-2922695616): Exit started ....
+08/08/2026 16:20:57 (859905-2922695616): Exit completed with status 0 (time 0).
+08/08/2026 16:20:58 (444200-1599680512 Pegasus): Initialization started (21.01-p001)...
+08/08/2026 16:20:58 (444200-1599680512): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 16:20:58 (444200-1599680512): Process ID 93465
+08/08/2026 16:20:58 (444200-1599680512): Creating a new job ...
+08/08/2026 16:20:58 (444200-1599680512): Validating server path: 
+08/08/2026 16:20:58 (444200-1599680512): Server path validation status: 0
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of sleep time value of 0.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:58 (444200-1599680512):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:58 (444200-1599680512):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:58 (444200-1599680512): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:58 (444200-1599680512): Creating a new job ...
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of sleep time value of 0.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:58 (444200-1599680512):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:58 (444200-1599680512):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:58 (444200-1599680512): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:58 (444200-1599680512): Creating a new job ...
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of sleep time value of 0.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:58 (444200-1599680512):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:58 (444200-1599680512):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:58 (444200-1599680512): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:58 (444200-1599680512): Creating a new job ...
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of sleep time value of 0.
+08/08/2026 16:20:58 (444200-1599680512):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:58 (444200-1599680512):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:58 (444200-1599680512):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:58 (444200-1599680512): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:58 (444200-1599680512): Initialization completed with status 0 (time 0).
+08/08/2026 16:20:59 (444200-1599680512): Exit started ....
+08/08/2026 16:20:59 (444200-1599680512): Exit completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440 Pegasus): Initialization started (21.01-p001)...
+08/08/2026 16:20:59 (994300-4174909440): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 16:20:59 (994300-4174909440): Process ID 93495
+08/08/2026 16:20:59 (994300-4174909440): Creating a new job ...
+08/08/2026 16:20:59 (994300-4174909440): Validating server path: 
+08/08/2026 16:20:59 (994300-4174909440): Server path validation status: 0
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of sleep time value of 0.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:59 (994300-4174909440):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:59 (994300-4174909440):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:59 (994300-4174909440): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): Creating a new job ...
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of sleep time value of 0.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:59 (994300-4174909440):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:59 (994300-4174909440):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:59 (994300-4174909440): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): Creating a new job ...
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of sleep time value of 0.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:59 (994300-4174909440):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:59 (994300-4174909440):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:59 (994300-4174909440): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): Creating a new job ...
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of sleep time value of 0.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:59 (994300-4174909440):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:59 (994300-4174909440):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:59 (994300-4174909440): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): Initialization completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists started ....
+08/08/2026 16:20:59 (994300-4174909440): Check-out started ....
+08/08/2026 16:20:59 (994300-4174909440): Testing only for the validity of feature Pegasus_CPU_Accel 22.100...
+08/08/2026 16:20:59 (994300-4174909440): Validity test completed with status -5.
+08/08/2026 16:20:59 (994300-4174909440): Check-out completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists started ....
+08/08/2026 16:20:59 (994300-4174909440): Check-out started ....
+08/08/2026 16:20:59 (994300-4174909440): Testing only for the validity of feature Pegasus_core_1T_32 22.100...
+08/08/2026 16:20:59 (994300-4174909440): Validity test completed with status -5.
+08/08/2026 16:20:59 (994300-4174909440): Check-out completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists of Pegasus_core_1T_32 completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists started ....
+08/08/2026 16:20:59 (994300-4174909440): Check-out started ....
+08/08/2026 16:20:59 (994300-4174909440): Testing only for the validity of feature Pegasus_core_10T_32 22.100...
+08/08/2026 16:20:59 (994300-4174909440): Validity test completed with status -5.
+08/08/2026 16:20:59 (994300-4174909440): Check-out completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists of Pegasus_core_10T_32 completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists started ....
+08/08/2026 16:20:59 (994300-4174909440): Check-out started ....
+08/08/2026 16:20:59 (994300-4174909440): Testing only for the validity of feature Pegasus_core_40T_64 22.100...
+08/08/2026 16:20:59 (994300-4174909440): Validity test completed with status -5.
+08/08/2026 16:20:59 (994300-4174909440): Check-out completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists of Pegasus_core_40T_64 completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists started ....
+08/08/2026 16:20:59 (994300-4174909440): Check-out started ....
+08/08/2026 16:20:59 (994300-4174909440): Testing only for the validity of feature Pegasus_core_u4_128 22.100...
+08/08/2026 16:20:59 (994300-4174909440): Validity test completed with status -5.
+08/08/2026 16:20:59 (994300-4174909440): Check-out completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists of Pegasus_core_u4_128 completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists started ....
+08/08/2026 16:20:59 (994300-4174909440): Check-out started ....
+08/08/2026 16:20:59 (994300-4174909440): Testing only for the validity of feature Pegasus_DRC_SP 22.100...
+08/08/2026 16:20:59 (994300-4174909440): Validity test completed with status -5.
+08/08/2026 16:20:59 (994300-4174909440): Check-out completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): Check-out (Increment) started ....
+08/08/2026 16:20:59 (994300-4174909440): Checking out 1 license(s) for Pegasus_DRC 22.100...
+08/08/2026 16:20:59 (994300-4174909440):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 CF5C88A4A7D9BB71849B ')
+08/08/2026 16:20:59 (994300-4174909440): Check-out (Increment) completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists started ....
+08/08/2026 16:20:59 (994300-4174909440): Check-out started ....
+08/08/2026 16:20:59 (994300-4174909440): Testing only for the validity of feature Pegasus_mature_node 22.100...
+08/08/2026 16:20:59 (994300-4174909440): Validity test completed with status -5.
+08/08/2026 16:20:59 (994300-4174909440): Check-out completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists started ....
+08/08/2026 16:20:59 (994300-4174909440): Check-out started ....
+08/08/2026 16:20:59 (994300-4174909440): Testing only for the validity of feature Pegasus_16nm 22.100...
+08/08/2026 16:20:59 (994300-4174909440): Validity test completed with status 0.
+08/08/2026 16:20:59 (994300-4174909440): Check-out completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): Added Pegasus_16nm,22.100000 entry with status 0 to feature exists cache
+08/08/2026 16:20:59 (994300-4174909440): Check-out (Increment) started ....
+08/08/2026 16:20:59 (994300-4174909440): Creating a new job ...
+08/08/2026 16:20:59 (994300-4174909440): Validating server path: 5280@uvti_training
+08/08/2026 16:20:59 (994300-4174909440): Server path validation status: 0
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of sleep time value of 0.
+08/08/2026 16:20:59 (994300-4174909440):   Configuration of display specification is ':30.0'.
+08/08/2026 16:20:59 (994300-4174909440):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:20:59 (994300-4174909440):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:20:59 (994300-4174909440): Job creation completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): Checking out 1 license(s) for Pegasus_16nm 22.100...
+08/08/2026 16:20:59 (994300-4174909440):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 3F7C18040A15F8E25634 ')
+08/08/2026 16:20:59 (994300-4174909440): Check-out (Increment) completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists started ....
+08/08/2026 16:20:59 (994300-4174909440): Check-out started ....
+08/08/2026 16:20:59 (994300-4174909440): Testing only for the validity of feature Pegasus_int 22.100...
+08/08/2026 16:20:59 (994300-4174909440): Validity test completed with status 0.
+08/08/2026 16:20:59 (994300-4174909440): Check-out completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): FeatureExists of Pegasus_int completed with status 0 (time 0).
+08/08/2026 16:20:59 (994300-4174909440): Added Pegasus_int,22.100000 entry with status 0 to feature exists cache
+08/08/2026 16:21:32 (994300-4174909440): Exit started ....
+08/08/2026 16:21:32 (994300-4174909440): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+08/08/2026 16:21:32 (994300-4174909440): Creating a new job ...
+08/08/2026 16:21:32 (994300-4174909440): Validating server path: 5280@uvti_training
+08/08/2026 16:21:32 (994300-4174909440): Server path validation status: 0
+08/08/2026 16:21:32 (994300-4174909440):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:21:32 (994300-4174909440):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:21:32 (994300-4174909440):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:21:32 (994300-4174909440):   Configuration of sleep time value of 0.
+08/08/2026 16:21:32 (994300-4174909440):   Configuration of display specification is ':30.0'.
+08/08/2026 16:21:32 (994300-4174909440):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:21:32 (994300-4174909440):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 16:21:32 (994300-4174909440): Job creation completed with status 0 (time 0).
+08/08/2026 16:21:32 (994300-4174909440): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+08/08/2026 16:21:32 (994300-4174909440): Exit completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496 cds_root): Initialization started (20.02-p001)...
+08/08/2026 16:22:08 (316484-2037442496): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 16:22:08 (316484-2037442496): Process ID 107982
+08/08/2026 16:22:08 (316484-2037442496): Creating a new job ...
+08/08/2026 16:22:08 (316484-2037442496): Validating server path: 
+08/08/2026 16:22:08 (316484-2037442496): Server path validation status: 0
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of sleep time value of 0.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:08 (316484-2037442496):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:08 (316484-2037442496):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:08 (316484-2037442496): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Creating a new job ...
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of sleep time value of 0.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:08 (316484-2037442496):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:08 (316484-2037442496):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:08 (316484-2037442496): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Creating a new job ...
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of sleep time value of 0.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:08 (316484-2037442496):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:08 (316484-2037442496):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:08 (316484-2037442496): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Creating a new job ...
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of sleep time value of 0.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:08 (316484-2037442496):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:08 (316484-2037442496):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:08 (316484-2037442496): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Initialization completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Check-out started ....
+08/08/2026 16:22:08 (316484-2037442496): Checking out 1 license(s) for Pegasus_DesignReview 22.100...
+08/08/2026 16:22:08 (316484-2037442496):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 1F7CA8F459FA73D2A2A0 ')
+08/08/2026 16:22:08 (316484-2037442496): Check-out completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Check-out started ....
+08/08/2026 16:22:08 (316484-2037442496): Creating a new job ...
+08/08/2026 16:22:08 (316484-2037442496): Validating server path: 5280@uvti_training
+08/08/2026 16:22:08 (316484-2037442496): Server path validation status: 0
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of sleep time value of 0.
+08/08/2026 16:22:08 (316484-2037442496):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:08 (316484-2037442496):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:08 (316484-2037442496):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:08 (316484-2037442496): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Checking out 1 license(s) for Pegasus_Quickview 22.100...
+08/08/2026 16:22:08 (316484-2037442496):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 AF4CC8C4E0046CA2376B ')
+08/08/2026 16:22:08 (316484-2037442496): Check-out completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:08 (316484-2037442496):   Checking feature Pegasus_DesignReview
+08/08/2026 16:22:08 (316484-2037442496):   Checking feature Pegasus_Quickview
+08/08/2026 16:22:08 (316484-2037442496):   Time spent in server Recheck was 0.
+08/08/2026 16:22:08 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:08 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:08 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:08 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:08 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:08 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:08 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:08 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:09 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:09 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:09 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:09 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:09 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:09 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:09 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:09 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:09 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:09 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:09 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:09 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:09 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:09 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:09 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:09 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:09 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:09 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:09 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:09 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:09 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:13 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:13 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:13 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:13 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:13 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:13 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:13 (316484-2037442496): Recheck started ....
+08/08/2026 16:22:13 (316484-2037442496):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:13 (316484-2037442496): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:13 (316484-2037442496): Check-in started ....
+08/08/2026 16:22:13 (316484-2037442496): Check-in of Pegasus_DesignReview completed with status 0 (time 0).
+08/08/2026 16:22:13 (316484-2037442496): Check-in started ....
+08/08/2026 16:22:13 (316484-2037442496): Creating a new job ...
+08/08/2026 16:22:13 (316484-2037442496): Validating server path: 5280@uvti_training
+08/08/2026 16:22:13 (316484-2037442496): Server path validation status: 0
+08/08/2026 16:22:13 (316484-2037442496):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:13 (316484-2037442496):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:13 (316484-2037442496):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:13 (316484-2037442496):   Configuration of sleep time value of 0.
+08/08/2026 16:22:13 (316484-2037442496):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:13 (316484-2037442496):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:13 (316484-2037442496):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:13 (316484-2037442496): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:13 (316484-2037442496): Check-in of Pegasus_Quickview completed with status 0 (time 0).
+08/08/2026 16:22:13 (316484-2037442496): Exit started ....
+08/08/2026 16:22:13 (316484-2037442496): Exit completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992 cds_root): Initialization started (20.02-p001)...
+08/08/2026 16:22:14 (619617-2436396992): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 16:22:14 (619617-2436396992): Process ID 110692
+08/08/2026 16:22:14 (619617-2436396992): Creating a new job ...
+08/08/2026 16:22:14 (619617-2436396992): Validating server path: 
+08/08/2026 16:22:14 (619617-2436396992): Server path validation status: 0
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of sleep time value of 0.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:14 (619617-2436396992):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:14 (619617-2436396992):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:14 (619617-2436396992): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Creating a new job ...
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of sleep time value of 0.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:14 (619617-2436396992):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:14 (619617-2436396992):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:14 (619617-2436396992): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Creating a new job ...
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of sleep time value of 0.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:14 (619617-2436396992):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:14 (619617-2436396992):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:14 (619617-2436396992): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Creating a new job ...
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of sleep time value of 0.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:14 (619617-2436396992):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:14 (619617-2436396992):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:14 (619617-2436396992): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Initialization completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Check-out started ....
+08/08/2026 16:22:14 (619617-2436396992): Checking out 1 license(s) for Pegasus_DesignReview 22.100...
+08/08/2026 16:22:14 (619617-2436396992):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 1F7CA8F459FA73D2A2A0 ')
+08/08/2026 16:22:14 (619617-2436396992): Check-out completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Check-out started ....
+08/08/2026 16:22:14 (619617-2436396992): Creating a new job ...
+08/08/2026 16:22:14 (619617-2436396992): Validating server path: 5280@uvti_training
+08/08/2026 16:22:14 (619617-2436396992): Server path validation status: 0
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of sleep time value of 0.
+08/08/2026 16:22:14 (619617-2436396992):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:14 (619617-2436396992):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:14 (619617-2436396992):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:14 (619617-2436396992): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Checking out 1 license(s) for Pegasus_Quickview 22.100...
+08/08/2026 16:22:14 (619617-2436396992):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 AF4CC8C4E0046CA2376B ')
+08/08/2026 16:22:14 (619617-2436396992): Check-out completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:14 (619617-2436396992):   Checking feature Pegasus_DesignReview
+08/08/2026 16:22:14 (619617-2436396992):   Checking feature Pegasus_Quickview
+08/08/2026 16:22:14 (619617-2436396992):   Time spent in server Recheck was 0.
+08/08/2026 16:22:14 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:14 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:14 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:14 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:14 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:14 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:14 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:14 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:14 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:14 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:15 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:15 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:15 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:15 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:15 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:15 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:15 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:15 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:15 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:15 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:15 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:15 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:15 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:15 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:15 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:15 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:15 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:15 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:17 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:17 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:17 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:21 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:21 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:21 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:21 (619617-2436396992): Recheck started ....
+08/08/2026 16:22:21 (619617-2436396992):   Actual recheck skipped due to recheck interval...
+08/08/2026 16:22:21 (619617-2436396992): Re-check completed with status 0 (time 0).
+08/08/2026 16:22:21 (619617-2436396992): Check-in started ....
+08/08/2026 16:22:21 (619617-2436396992): Check-in of Pegasus_DesignReview completed with status 0 (time 0).
+08/08/2026 16:22:21 (619617-2436396992): Check-in started ....
+08/08/2026 16:22:21 (619617-2436396992): Creating a new job ...
+08/08/2026 16:22:21 (619617-2436396992): Validating server path: 5280@uvti_training
+08/08/2026 16:22:21 (619617-2436396992): Server path validation status: 0
+08/08/2026 16:22:21 (619617-2436396992):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 16:22:21 (619617-2436396992):   Configuration of recheck interval minimum is 290.
+08/08/2026 16:22:21 (619617-2436396992):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 16:22:21 (619617-2436396992):   Configuration of sleep time value of 0.
+08/08/2026 16:22:21 (619617-2436396992):   Configuration of display specification is ':30.0'.
+08/08/2026 16:22:21 (619617-2436396992):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 16:22:21 (619617-2436396992):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 16:22:21 (619617-2436396992): Job creation completed with status 0 (time 0).
+08/08/2026 16:22:21 (619617-2436396992): Check-in of Pegasus_Quickview completed with status 0 (time 0).
+08/08/2026 16:22:21 (619617-2436396992): Exit started ....
+08/08/2026 16:22:21 (619617-2436396992): Exit completed with status 0 (time 0).
+08/08/2026 18:02:28 (716058-418544576 pegasus): Initialization started (20.02-s004)...
+08/08/2026 18:02:28 (716058-418544576): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 18:02:28 (716058-418544576): Process ID 288650
+08/08/2026 18:02:28 (716058-418544576): Creating a new job ...
+08/08/2026 18:02:28 (716058-418544576): Validating server path: 
+08/08/2026 18:02:28 (716058-418544576): Server path validation status: 0
+08/08/2026 18:02:28 (716058-418544576):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of sleep time value of 0.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:28 (716058-418544576):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:28 (716058-418544576):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:28 (716058-418544576): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:28 (716058-418544576): Creating a new job ...
+08/08/2026 18:02:28 (716058-418544576):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of sleep time value of 0.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:28 (716058-418544576):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:28 (716058-418544576):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:28 (716058-418544576): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:28 (716058-418544576): Creating a new job ...
+08/08/2026 18:02:28 (716058-418544576):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of sleep time value of 0.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:28 (716058-418544576):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:28 (716058-418544576):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:28 (716058-418544576): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:28 (716058-418544576): Creating a new job ...
+08/08/2026 18:02:28 (716058-418544576):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of sleep time value of 0.
+08/08/2026 18:02:28 (716058-418544576):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:28 (716058-418544576):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:28 (716058-418544576):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:28 (716058-418544576): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:28 (716058-418544576): Initialization completed with status 0 (time 0).
+08/08/2026 18:02:29 (716058-418544576): Exit started ....
+08/08/2026 18:02:29 (716058-418544576): Exit completed with status 0 (time 0).
+08/08/2026 18:02:30 (300422-574533632 Pegasus): Initialization started (21.01-p001)...
+08/08/2026 18:02:30 (300422-574533632): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 18:02:30 (300422-574533632): Process ID 289225
+08/08/2026 18:02:30 (300422-574533632): Creating a new job ...
+08/08/2026 18:02:30 (300422-574533632): Validating server path: 
+08/08/2026 18:02:30 (300422-574533632): Server path validation status: 0
+08/08/2026 18:02:30 (300422-574533632):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of sleep time value of 0.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:30 (300422-574533632):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:30 (300422-574533632):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:30 (300422-574533632): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:30 (300422-574533632): Creating a new job ...
+08/08/2026 18:02:30 (300422-574533632):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of sleep time value of 0.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:30 (300422-574533632):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:30 (300422-574533632):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:30 (300422-574533632): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:30 (300422-574533632): Creating a new job ...
+08/08/2026 18:02:30 (300422-574533632):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of sleep time value of 0.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:30 (300422-574533632):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:30 (300422-574533632):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:30 (300422-574533632): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:30 (300422-574533632): Creating a new job ...
+08/08/2026 18:02:30 (300422-574533632):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of sleep time value of 0.
+08/08/2026 18:02:30 (300422-574533632):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:30 (300422-574533632):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:30 (300422-574533632):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:30 (300422-574533632): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:30 (300422-574533632): Initialization completed with status 0 (time 0).
+08/08/2026 18:02:31 (300422-574533632): Exit started ....
+08/08/2026 18:02:31 (300422-574533632): Exit completed with status 0 (time 0).
+08/08/2026 18:02:31 (850644-2007277568 Pegasus): Initialization started (21.01-p001)...
+08/08/2026 18:02:31 (850644-2007277568): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 18:02:31 (850644-2007277568): Process ID 289377
+08/08/2026 18:02:31 (850644-2007277568): Creating a new job ...
+08/08/2026 18:02:31 (850644-2007277568): Validating server path: 
+08/08/2026 18:02:31 (850644-2007277568): Server path validation status: 0
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of sleep time value of 0.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:31 (850644-2007277568):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:31 (850644-2007277568):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:31 (850644-2007277568): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:31 (850644-2007277568): Creating a new job ...
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of sleep time value of 0.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:31 (850644-2007277568):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:31 (850644-2007277568):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:31 (850644-2007277568): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:31 (850644-2007277568): Creating a new job ...
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of sleep time value of 0.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:31 (850644-2007277568):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:31 (850644-2007277568):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:31 (850644-2007277568): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:31 (850644-2007277568): Creating a new job ...
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of sleep time value of 0.
+08/08/2026 18:02:31 (850644-2007277568):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:31 (850644-2007277568):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:31 (850644-2007277568):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:31 (850644-2007277568): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:31 (850644-2007277568): Initialization completed with status 0 (time 0).
+08/08/2026 18:02:31 (850644-2007277568): FeatureExists started ....
+08/08/2026 18:02:31 (850644-2007277568): Check-out started ....
+08/08/2026 18:02:31 (850644-2007277568): Testing only for the validity of feature Pegasus_CPU_Accel 22.100...
+08/08/2026 18:02:31 (850644-2007277568): Validity test completed with status -5.
+08/08/2026 18:02:31 (850644-2007277568): Check-out completed with status -5 (time 0).
+08/08/2026 18:02:31 (850644-2007277568): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+08/08/2026 18:02:31 (850644-2007277568): FeatureExists started ....
+08/08/2026 18:02:31 (850644-2007277568): Check-out started ....
+08/08/2026 18:02:31 (850644-2007277568): Testing only for the validity of feature Pegasus_core_1T_32 22.100...
+08/08/2026 18:02:32 (850644-2007277568): Validity test completed with status -5.
+08/08/2026 18:02:32 (850644-2007277568): Check-out completed with status -5 (time 1).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists of Pegasus_core_1T_32 completed with status -5 (time 1).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists started ....
+08/08/2026 18:02:32 (850644-2007277568): Check-out started ....
+08/08/2026 18:02:32 (850644-2007277568): Testing only for the validity of feature Pegasus_core_10T_32 22.100...
+08/08/2026 18:02:32 (850644-2007277568): Validity test completed with status -5.
+08/08/2026 18:02:32 (850644-2007277568): Check-out completed with status -5 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists of Pegasus_core_10T_32 completed with status -5 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists started ....
+08/08/2026 18:02:32 (850644-2007277568): Check-out started ....
+08/08/2026 18:02:32 (850644-2007277568): Testing only for the validity of feature Pegasus_core_40T_64 22.100...
+08/08/2026 18:02:32 (850644-2007277568): Validity test completed with status -5.
+08/08/2026 18:02:32 (850644-2007277568): Check-out completed with status -5 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists of Pegasus_core_40T_64 completed with status -5 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists started ....
+08/08/2026 18:02:32 (850644-2007277568): Check-out started ....
+08/08/2026 18:02:32 (850644-2007277568): Testing only for the validity of feature Pegasus_core_u4_128 22.100...
+08/08/2026 18:02:32 (850644-2007277568): Validity test completed with status -5.
+08/08/2026 18:02:32 (850644-2007277568): Check-out completed with status -5 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists of Pegasus_core_u4_128 completed with status -5 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists started ....
+08/08/2026 18:02:32 (850644-2007277568): Check-out started ....
+08/08/2026 18:02:32 (850644-2007277568): Testing only for the validity of feature Pegasus_DRC_SP 22.100...
+08/08/2026 18:02:32 (850644-2007277568): Validity test completed with status -5.
+08/08/2026 18:02:32 (850644-2007277568): Check-out completed with status -5 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): Check-out (Increment) started ....
+08/08/2026 18:02:32 (850644-2007277568): Checking out 1 license(s) for Pegasus_DRC 22.100...
+08/08/2026 18:02:32 (850644-2007277568):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 CF5C88A4A7D9BB71849B ')
+08/08/2026 18:02:32 (850644-2007277568): Check-out (Increment) completed with status 0 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists started ....
+08/08/2026 18:02:32 (850644-2007277568): Check-out started ....
+08/08/2026 18:02:32 (850644-2007277568): Testing only for the validity of feature Pegasus_mature_node 22.100...
+08/08/2026 18:02:32 (850644-2007277568): Validity test completed with status -5.
+08/08/2026 18:02:32 (850644-2007277568): Check-out completed with status -5 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists started ....
+08/08/2026 18:02:32 (850644-2007277568): Check-out started ....
+08/08/2026 18:02:32 (850644-2007277568): Testing only for the validity of feature Pegasus_16nm 22.100...
+08/08/2026 18:02:32 (850644-2007277568): Validity test completed with status 0.
+08/08/2026 18:02:32 (850644-2007277568): Check-out completed with status 0 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): Added Pegasus_16nm,22.100000 entry with status 0 to feature exists cache
+08/08/2026 18:02:32 (850644-2007277568): Check-out (Increment) started ....
+08/08/2026 18:02:32 (850644-2007277568): Creating a new job ...
+08/08/2026 18:02:32 (850644-2007277568): Validating server path: 5280@uvti_training
+08/08/2026 18:02:32 (850644-2007277568): Server path validation status: 0
+08/08/2026 18:02:32 (850644-2007277568):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:02:32 (850644-2007277568):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:02:32 (850644-2007277568):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:02:32 (850644-2007277568):   Configuration of sleep time value of 0.
+08/08/2026 18:02:32 (850644-2007277568):   Configuration of display specification is ':30.0'.
+08/08/2026 18:02:32 (850644-2007277568):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:02:32 (850644-2007277568):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:02:32 (850644-2007277568): Job creation completed with status 0 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): Checking out 1 license(s) for Pegasus_16nm 22.100...
+08/08/2026 18:02:32 (850644-2007277568):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 3F7C18040A15F8E25634 ')
+08/08/2026 18:02:32 (850644-2007277568): Check-out (Increment) completed with status 0 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists started ....
+08/08/2026 18:02:32 (850644-2007277568): Check-out started ....
+08/08/2026 18:02:32 (850644-2007277568): Testing only for the validity of feature Pegasus_int 22.100...
+08/08/2026 18:02:32 (850644-2007277568): Validity test completed with status 0.
+08/08/2026 18:02:32 (850644-2007277568): Check-out completed with status 0 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): FeatureExists of Pegasus_int completed with status 0 (time 0).
+08/08/2026 18:02:32 (850644-2007277568): Added Pegasus_int,22.100000 entry with status 0 to feature exists cache
+08/08/2026 18:03:03 (850644-2007277568): Exit started ....
+08/08/2026 18:03:03 (850644-2007277568): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+08/08/2026 18:03:03 (850644-2007277568): Creating a new job ...
+08/08/2026 18:03:03 (850644-2007277568): Validating server path: 5280@uvti_training
+08/08/2026 18:03:03 (850644-2007277568): Server path validation status: 0
+08/08/2026 18:03:03 (850644-2007277568):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:03 (850644-2007277568):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:03 (850644-2007277568):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:03 (850644-2007277568):   Configuration of sleep time value of 0.
+08/08/2026 18:03:03 (850644-2007277568):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:03 (850644-2007277568):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:03 (850644-2007277568):   (System spec would have been pnr_trainee_07@uvti_training(none) )
+08/08/2026 18:03:03 (850644-2007277568): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:03 (850644-2007277568): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+08/08/2026 18:03:03 (850644-2007277568): Exit completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952 cds_root): Initialization started (20.02-p001)...
+08/08/2026 18:03:23 (847194-2325333952): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 18:03:23 (847194-2325333952): Process ID 296725
+08/08/2026 18:03:23 (847194-2325333952): Creating a new job ...
+08/08/2026 18:03:23 (847194-2325333952): Validating server path: 
+08/08/2026 18:03:23 (847194-2325333952): Server path validation status: 0
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of sleep time value of 0.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:23 (847194-2325333952):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:23 (847194-2325333952):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:23 (847194-2325333952): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Creating a new job ...
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of sleep time value of 0.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:23 (847194-2325333952):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:23 (847194-2325333952):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:23 (847194-2325333952): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Creating a new job ...
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of sleep time value of 0.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:23 (847194-2325333952):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:23 (847194-2325333952):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:23 (847194-2325333952): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Creating a new job ...
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of sleep time value of 0.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:23 (847194-2325333952):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:23 (847194-2325333952):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:23 (847194-2325333952): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Initialization completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Check-out started ....
+08/08/2026 18:03:23 (847194-2325333952): Checking out 1 license(s) for Pegasus_DesignReview 22.100...
+08/08/2026 18:03:23 (847194-2325333952):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 1F7CA8F459FA73D2A2A0 ')
+08/08/2026 18:03:23 (847194-2325333952): Check-out completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Check-out started ....
+08/08/2026 18:03:23 (847194-2325333952): Creating a new job ...
+08/08/2026 18:03:23 (847194-2325333952): Validating server path: 5280@uvti_training
+08/08/2026 18:03:23 (847194-2325333952): Server path validation status: 0
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of sleep time value of 0.
+08/08/2026 18:03:23 (847194-2325333952):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:23 (847194-2325333952):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:23 (847194-2325333952):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:23 (847194-2325333952): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Checking out 1 license(s) for Pegasus_Quickview 22.100...
+08/08/2026 18:03:23 (847194-2325333952):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 AF4CC8C4E0046CA2376B ')
+08/08/2026 18:03:23 (847194-2325333952): Check-out completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:23 (847194-2325333952):   Checking feature Pegasus_DesignReview
+08/08/2026 18:03:23 (847194-2325333952):   Checking feature Pegasus_Quickview
+08/08/2026 18:03:23 (847194-2325333952):   Time spent in server Recheck was 0.
+08/08/2026 18:03:23 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:23 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:23 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:23 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:23 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:23 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:23 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:23 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:24 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:24 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:24 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:24 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:24 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:24 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:24 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:24 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:24 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:24 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:24 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:24 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:24 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:24 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:24 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:24 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:24 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:24 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:24 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:24 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:24 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:28 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:28 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:28 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:28 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:28 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:28 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:28 (847194-2325333952): Recheck started ....
+08/08/2026 18:03:28 (847194-2325333952):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:28 (847194-2325333952): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:28 (847194-2325333952): Check-in started ....
+08/08/2026 18:03:28 (847194-2325333952): Check-in of Pegasus_DesignReview completed with status 0 (time 0).
+08/08/2026 18:03:28 (847194-2325333952): Check-in started ....
+08/08/2026 18:03:28 (847194-2325333952): Creating a new job ...
+08/08/2026 18:03:28 (847194-2325333952): Validating server path: 5280@uvti_training
+08/08/2026 18:03:28 (847194-2325333952): Server path validation status: 0
+08/08/2026 18:03:28 (847194-2325333952):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:28 (847194-2325333952):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:28 (847194-2325333952):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:28 (847194-2325333952):   Configuration of sleep time value of 0.
+08/08/2026 18:03:28 (847194-2325333952):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:28 (847194-2325333952):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:28 (847194-2325333952):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:28 (847194-2325333952): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:28 (847194-2325333952): Check-in of Pegasus_Quickview completed with status 0 (time 0).
+08/08/2026 18:03:28 (847194-2325333952): Exit started ....
+08/08/2026 18:03:28 (847194-2325333952): Exit completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648 cds_root): Initialization started (20.02-p001)...
+08/08/2026 18:03:29 (148860-3241715648): FLEXnet version 11.16.4.0 build 252457
+08/08/2026 18:03:29 (148860-3241715648): Process ID 297968
+08/08/2026 18:03:29 (148860-3241715648): Creating a new job ...
+08/08/2026 18:03:29 (148860-3241715648): Validating server path: 
+08/08/2026 18:03:29 (148860-3241715648): Server path validation status: 0
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of sleep time value of 0.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:29 (148860-3241715648):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:29 (148860-3241715648):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:29 (148860-3241715648): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Creating a new job ...
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of sleep time value of 0.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:29 (148860-3241715648):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:29 (148860-3241715648):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:29 (148860-3241715648): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Creating a new job ...
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of sleep time value of 0.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:29 (148860-3241715648):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:29 (148860-3241715648):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:29 (148860-3241715648): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Creating a new job ...
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of sleep time value of 0.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:29 (148860-3241715648):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:29 (148860-3241715648):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:29 (148860-3241715648): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Initialization completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Check-out started ....
+08/08/2026 18:03:29 (148860-3241715648): Checking out 1 license(s) for Pegasus_DesignReview 22.100...
+08/08/2026 18:03:29 (148860-3241715648):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 1F7CA8F459FA73D2A2A0 ')
+08/08/2026 18:03:29 (148860-3241715648): Check-out completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Check-out started ....
+08/08/2026 18:03:29 (148860-3241715648): Creating a new job ...
+08/08/2026 18:03:29 (148860-3241715648): Validating server path: 5280@uvti_training
+08/08/2026 18:03:29 (148860-3241715648): Server path validation status: 0
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of sleep time value of 0.
+08/08/2026 18:03:29 (148860-3241715648):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:29 (148860-3241715648):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:29 (148860-3241715648):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:29 (148860-3241715648): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Checking out 1 license(s) for Pegasus_Quickview 22.100...
+08/08/2026 18:03:29 (148860-3241715648):   (Checked out from file '5280@uvti_training',
+             line '25.1 05-may-2027 15 AF4CC8C4E0046CA2376B ')
+08/08/2026 18:03:29 (148860-3241715648): Check-out completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:29 (148860-3241715648):   Checking feature Pegasus_DesignReview
+08/08/2026 18:03:29 (148860-3241715648):   Checking feature Pegasus_Quickview
+08/08/2026 18:03:29 (148860-3241715648):   Time spent in server Recheck was 0.
+08/08/2026 18:03:29 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:29 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:29 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:29 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:29 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:29 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:29 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:29 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:29 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:29 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:30 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:30 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:30 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:30 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:30 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:30 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:30 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:30 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:30 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:30 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:30 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:30 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:30 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:30 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:30 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:30 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:30 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:30 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:32 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:32 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:32 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:36 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:36 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:36 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:36 (148860-3241715648): Recheck started ....
+08/08/2026 18:03:36 (148860-3241715648):   Actual recheck skipped due to recheck interval...
+08/08/2026 18:03:36 (148860-3241715648): Re-check completed with status 0 (time 0).
+08/08/2026 18:03:36 (148860-3241715648): Check-in started ....
+08/08/2026 18:03:36 (148860-3241715648): Check-in of Pegasus_DesignReview completed with status 0 (time 0).
+08/08/2026 18:03:36 (148860-3241715648): Check-in started ....
+08/08/2026 18:03:36 (148860-3241715648): Creating a new job ...
+08/08/2026 18:03:36 (148860-3241715648): Validating server path: 5280@uvti_training
+08/08/2026 18:03:36 (148860-3241715648): Server path validation status: 0
+08/08/2026 18:03:36 (148860-3241715648):   Configuration of license path is '5280@uvti_training'.
+08/08/2026 18:03:36 (148860-3241715648):   Configuration of recheck interval minimum is 290.
+08/08/2026 18:03:36 (148860-3241715648):   Configuration of 2000000000 maximum retry calls.
+08/08/2026 18:03:36 (148860-3241715648):   Configuration of sleep time value of 0.
+08/08/2026 18:03:36 (148860-3241715648):   Configuration of display specification is ':30.0'.
+08/08/2026 18:03:36 (148860-3241715648):   Licenses will be checked out using pnr_trainee_07@uvti_training(:30.0).
+08/08/2026 18:03:36 (148860-3241715648):   (System spec would have been pnr_trainee_07@uvti_training(/dev/pts/162) )
+08/08/2026 18:03:36 (148860-3241715648): Job creation completed with status 0 (time 0).
+08/08/2026 18:03:36 (148860-3241715648): Check-in of Pegasus_Quickview completed with status 0 (time 0).
+08/08/2026 18:03:36 (148860-3241715648): Exit started ....
+08/08/2026 18:03:36 (148860-3241715648): Exit completed with status 0 (time 0).

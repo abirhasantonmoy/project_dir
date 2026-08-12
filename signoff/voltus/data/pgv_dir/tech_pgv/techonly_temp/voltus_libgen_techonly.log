@@ -1,0 +1,55 @@
+
+*** Command file: /tmp/tempus_tmpdir_9085_reH3GE/voltus_libgen_9085.cmd ***
+input_type pr_techonly
+setvar output_directory_path tech_pgv
+setvar generate_port_powerview true
+setvar library_name techonly
+setvar tech_file /grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/qrc/gpdk090_9l.tch
+include /grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/voltus/lefdef.layermap
+generic_power_names 0.9 {VDD}
+generic_power_names 0.9 {VDDG}
+generic_power_names 0.9 {TVDD}
+generic_ground_names 0.0 {VSS}
+cell_decap_area {*} 0.01
+port_power_gate cell RING_SWITCH supply TVDD switched VDD ron 750 idsat 0.5 ileak 4.0e-8
+port_power_gate cell HEADER_SWITCH supply TVDD switched VDD ron 750 idsat 0.5 ileak 4.0e-8
+filler_cell_list { FILL8  FILL64  FILL4  FILL32  FILL2  FILL16  FILL1}
+decap_cell_list {DECAP8 DECAP64 DECAP4 DECAP32 DECAP2 DECAP16 DECAP1}
+cell_list {*}
+detailed_powerview_cell_list {*}
+cell_decap_file /grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/voltus/decap.cmd
+setvar default_frequency 200e+06
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/gsclib090_tech.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/buf_ao.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/decap.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/gsclib090_macro.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pso_header.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pso_ring.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pll.lef}
+
+***End of command file.***
+Started PGV Library Generator at 16:11:11 07/22/2015
+
+** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+	Mode: TECH 
+	Capacitance: area_cap 
+	Current Distribution: estimation 
+	Grid Port Definition: LEF 
+	Grid Current Sinks: LEF pin 
+	Power Gate: yes
+
+** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/gsclib090_tech.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/buf_ao.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/decap.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/gsclib090_macro.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pso_header.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pso_ring.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pll.lef
+
+** INFO:  (VOLTUS_LGEN-3606): 
+Power Grid View Generation Statistics:
+        # Total number of cells: 503 
+        # TECH view created: 503 (100%)
+Finished PGV Library Generator at 16:11:24 07/22/2015 (cpu=0:00:04, real=0:00:13, peak mem=340.36MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:10, real=0:00:20, mem=340.36MB)

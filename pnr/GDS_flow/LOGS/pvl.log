@@ -1,0 +1,2447 @@
+
+########################################################################
+Get environment info ...
+########################################################################
+ENV VAR: TCL_LIBRARY = /tools/cadence/PEGASUS221/share/lib/tcltk/08.64/tcl8.6
+ENV VAR: TCLX_LIBRARY = /tools/cadence/PEGASUS221/share/lib/tclx/08.40
+ENV VAR: TCLLIBPATH = /tools/cadence/PEGASUS221/share/lib/itcl/3.4.1 /tools/cadence/PEGASUS221/share/lib/tclxml/3.2 /tools/cadence/PEGASUS221/share/lib/tcllib/1.18 /tools/cadence/PEGASUS221/tools.lnx86/pegasus/bin/64bit/../../../../share/lib/itcl/3.4.1 /tools/cadence/PEGASUS221/tools.lnx86/pegasus/bin/64bit/../../../../share/lib/tclxml/3.2 /tools/cadence/PEGASUS221/tools.lnx86/pegasus/bin/64bit/../../../../share/lib/tcllib/1.18
+ENV VAR: PEGASUS_PVL_LIBRARY = /tools/cadence/PEGASUS221/tools.lnx86/pegasus/bin/64bit/../../../Pegasus/bin/64bit/etc/pvl/tcl
+ENV VAR: PEGASUS_TVL_LIBRARY = /tools/cadence/PEGASUS221/tools.lnx86/pegasus/bin/64bit/../../../Pegasus/bin/64bit/etc/preproc/tcl
+ENV VAR: PEGASUS_LVS_DEVICE_DFM_LIBRARY = /tools/cadence/PEGASUS221/tools.lnx86/pegasus/bin/64bit/../../../Pegasus/bin/64bit/etc/lvs_device_dfm/tcl
+
+Available Resource: 36 processors
+
+########################################################################
+Parsing Control File ./fill_CTL.pvl ...
+########################################################################
+TEXT_DEPTH -primary;
+VIRTUAL_CONNECT -colon no;
+VIRTUAL_CONNECT -semicolon_as_colon yes;
+VIRTUAL_CONNECT -report no;
+VIRTUAL_CONNECT -depth -primary;
+REPORT_SUMMARY -drc "fill.sum" -replace;
+MAX_RESULTS -drc -all;
+KEEP_LAYERS -none;
+ABORT_ON_LAYOUT_ERROR yes;
+LAYOUT_FORMAT gdsii;
+LAYOUT_PATH "../outputs/picosoc.gds";
+RESULTS_DB -drc "picosoc.fill.gds.gz" -gdsii "_FILL";
+OUTPUT -drc diff_fillgen -gdsii 65 99 picosoc.fill.gds.gz;
+OUTPUT -drc poly_fillgen -gdsii 66 99 picosoc.fill.gds.gz;
+OUTPUT -drc LI_fillgen -gdsii 67 99 picosoc.fill.gds.gz;
+OUTPUT -drc m1_fillgen -gdsii 68 99 picosoc.fill.gds.gz;
+OUTPUT -drc m2_fillgen -gdsii 69 99 picosoc.fill.gds.gz;
+OUTPUT -drc m3_fillgen -gdsii 70 99 picosoc.fill.gds.gz;
+OUTPUT -drc m4_fillgen -gdsii 71 99 picosoc.fill.gds.gz;
+OUTPUT -drc m5_fillgen -gdsii 72 99 picosoc.fill.gds.gz;
+OUTPUT -drc diff_poly_fillgen_3 -gdsii 65 99 -aref poly_diff_3 3 2.5 picosoc.fill.gds.gz;
+OUTPUT -drc diff_poly_fillgen_10 -gdsii 65 99 -aref poly_diff_10 10 2.5 picosoc.fill.gds.gz;
+OUTPUT -drc diff_poly_fillgen_25 -gdsii 65 99 -aref poly_diff_25 25 2.5 picosoc.fill.gds.gz;
+
+########################################################################
+Parsing Rule File /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl ...
+########################################################################
+GRID 5;
+LAYER_DEF diff_dg 1001;
+LAYER_MAP 65 -datatype 20 1001;
+LAYER_DEF diff_txt 1002;
+LAYER_MAP 65 -texttype 20 1002;
+LAYER_DEF tap_dg 1003;
+LAYER_MAP 65 -datatype 44 1003;
+LAYER_DEF nwell 1004;
+LAYER_MAP 64 -datatype 20 1004;
+LAYER_DEF dnwell 1005;
+LAYER_MAP 64 -datatype 18 1005;
+LAYER_DEF pwbm 1006;
+LAYER_MAP 19 -datatype 44 1006;
+LAYER_DEF pwde 1007;
+LAYER_MAP 124 -datatype 20 1007;
+LAYER_DEF hvtr 1008;
+LAYER_MAP 18 -datatype 20 1008;
+LAYER_DEF hvtp 1009;
+LAYER_MAP 78 -datatype 44 1009;
+LAYER_DEF ldntm 1010;
+LAYER_MAP 11 -datatype 44 1010;
+LAYER_DEF hvi 1011;
+LAYER_MAP 75 -datatype 20 1011;
+LAYER_DEF tunm 1012;
+LAYER_MAP 80 -datatype 20 1012;
+LAYER_DEF lvtn 1013;
+LAYER_MAP 125 -datatype 44 1013;
+LAYER_DEF poly_dg 1014;
+LAYER_MAP 66 -datatype 20 1014;
+LAYER_DEF poly_txt 1015;
+LAYER_MAP 66 -texttype 20 1015;
+LAYER_DEF hvntm 1016;
+LAYER_MAP 125 -datatype 20 1016;
+LAYER_DEF nsdm 1017;
+LAYER_MAP 93 -datatype 44 1017;
+LAYER_DEF psdm 1018;
+LAYER_MAP 94 -datatype 20 1018;
+LAYER_DEF rpm 1019;
+LAYER_MAP 86 -datatype 20 1019;
+LAYER_DEF urpm 1020;
+LAYER_MAP 79 -datatype 20 1020;
+LAYER_DEF npc 1021;
+LAYER_MAP 95 -datatype 20 1021;
+LAYER_DEF licon 1022;
+LAYER_MAP 66 -datatype 44 1022;
+LAYER_DEF li1_dg 1023;
+LAYER_MAP 67 -datatype 20 1023;
+LAYER_DEF li1_text 1024;
+LAYER_MAP 67 -texttype 20 1024;
+LAYER_DEF mcon 1025;
+LAYER_MAP 67 -datatype 44 1025;
+LAYER_DEF m1_dg 1026;
+LAYER_MAP 68 -datatype 20 1026;
+LAYER_DEF m1_text 1027;
+LAYER_MAP 68 -texttype 20 1027;
+LAYER_DEF via1 1028;
+LAYER_MAP 68 -datatype 44 1028;
+LAYER_DEF m2_dg 1029;
+LAYER_MAP 69 -datatype 20 1029;
+LAYER_DEF m2_text 1030;
+LAYER_MAP 69 -texttype 20 1030;
+LAYER_DEF via2 1031;
+LAYER_MAP 69 -datatype 44 1031;
+LAYER_DEF m3_dg 1032;
+LAYER_MAP 70 -datatype 20 1032;
+LAYER_DEF m3_text 1033;
+LAYER_MAP 70 -texttype 20 1033;
+LAYER_DEF via3 1034;
+LAYER_MAP 70 -datatype 44 1034;
+LAYER_DEF m4_dg 1035;
+LAYER_MAP 71 -datatype 20 1035;
+LAYER_DEF m4_text 1036;
+LAYER_MAP 71 -texttype 20 1036;
+LAYER_DEF via4 1037;
+LAYER_MAP 71 -datatype 44 1037;
+LAYER_DEF m5_dg 1038;
+LAYER_MAP 72 -datatype 20 1038;
+LAYER_DEF m5_text 1039;
+LAYER_MAP 72 -texttype 20 1039;
+LAYER_DEF pad 1040;
+LAYER_MAP 76 -datatype 20 1040;
+LAYER_DEF pad_text 1041;
+LAYER_MAP 76 -texttype 20 1041;
+LAYER_DEF nsm 1042;
+LAYER_MAP 61 -datatype 20 1042;
+LAYER_DEF capm 1043;
+LAYER_MAP 89 -datatype 44 1043;
+LAYER_DEF cap2m 1044;
+LAYER_MAP 97 -datatype 44 1044;
+LAYER_DEF vhvi 1045;
+LAYER_MAP 74 -datatype 21 1045;
+LAYER_DEF uhvi 1046;
+LAYER_MAP 74 -datatype 22 1046;
+LAYER_DEF npn 1047;
+LAYER_MAP 82 -datatype 20 1047;
+LAYER_DEF inductor 1048;
+LAYER_MAP 82 -datatype 24 1048;
+LAYER_DEF capacitor_in 1049;
+LAYER_MAP 82 -datatype 64 1049;
+LAYER_DEF pnp 1050;
+LAYER_MAP 82 -datatype 44 1050;
+LAYER_DEF LVS_prune 1051;
+LAYER_MAP 84 -datatype 44 1051;
+LAYER_DEF ncm 1052;
+LAYER_MAP 92 -datatype 44 1052;
+LAYER_DEF padCenter 1053;
+LAYER_MAP 81 -datatype 20 1053;
+LAYER_DEF target 1054;
+LAYER_MAP 76 -datatype 44 1054;
+LAYER_DEF SEALID 1055;
+LAYER_MAP 81 -datatype 1 1055;
+LAYER_DEF areaid.ce 1056;
+LAYER_MAP 81 -datatype 2 1056;
+LAYER_DEF areaid.fe 1057;
+LAYER_MAP 81 -datatype 3 1057;
+LAYER_DEF areaid.sc 1058;
+LAYER_MAP 81 -datatype 4 1058;
+LAYER_DEF areaid.sf 1059;
+LAYER_MAP 81 -datatype 6 1059;
+LAYER_DEF areaid.sr 1061;
+LAYER_MAP 81 -datatype 8 1061;
+LAYER_DEF areaid.mt 1062;
+LAYER_MAP 81 -datatype 10 1062;
+LAYER_DEF areaid.dt 1063;
+LAYER_MAP 81 -datatype 11 1063;
+LAYER_DEF areaid.ft 1064;
+LAYER_MAP 81 -datatype 12 1064;
+LAYER_DEF areaid.ww 1065;
+LAYER_MAP 81 -datatype 13 1065;
+LAYER_DEF areaid.ld 1066;
+LAYER_MAP 81 -datatype 14 1066;
+LAYER_DEF areaid.ns 1067;
+LAYER_MAP 81 -datatype 15 1067;
+LAYER_DEF areaid.ij 1068;
+LAYER_MAP 81 -datatype 17 1068;
+LAYER_DEF areaid.zr 1069;
+LAYER_MAP 81 -datatype 18 1069;
+LAYER_DEF areaid.ed 1070;
+LAYER_MAP 81 -datatype 19 1070;
+LAYER_DEF areaid.de 1071;
+LAYER_MAP 81 -datatype 23 1071;
+LAYER_DEF areaid.rd 1072;
+LAYER_MAP 81 -datatype 24 1072;
+LAYER_DEF areaid.dn 1073;
+LAYER_MAP 81 -datatype 50 1073;
+LAYER_DEF localSub 1076;
+LAYER_MAP 81 -datatype 53 1076;
+LAYER_DEF areaid.op 1077;
+LAYER_MAP 81 -datatype 54 1077;
+LAYER_DEF areaid.en 1078;
+LAYER_MAP 81 -datatype 57 1078;
+LAYER_DEF areaid.en20 1079;
+LAYER_MAP 81 -datatype 58 1079;
+LAYER_DEF areaid.le 1080;
+LAYER_MAP 81 -datatype 60 1080;
+LAYER_DEF areaid.hl 1081;
+LAYER_MAP 81 -datatype 63 1081;
+LAYER_DEF lv_net 1299;
+LAYER_MAP 81 -datatype 66 1299;
+LAYER_DEF areaid.sd 1082;
+LAYER_MAP 81 -datatype 70 1082;
+LAYER_DEF areaid.po 1083;
+LAYER_MAP 81 -datatype 81 1083;
+LAYER_DEF areaid.it 1084;
+LAYER_MAP 81 -datatype 84 1084;
+LAYER_DEF areaid.et 1085;
+LAYER_MAP 81 -datatype 101 1085;
+LAYER_DEF areaid.lvt 1086;
+LAYER_MAP 81 -datatype 108 1086;
+LAYER_DEF areaid.re 1087;
+LAYER_MAP 81 -datatype 125 1087;
+LAYER_DEF fom 1088;
+LAYER_MAP 22 -datatype 23 1088;
+LAYER_DEF poly_gate 1089;
+LAYER_MAP 66 -datatype 9 1089;
+LAYER_DEF poly_model 1090;
+LAYER_MAP 66 -texttype 83 1090;
+LAYER_DEF poly_res 1091;
+LAYER_MAP 66 -datatype 13 1091;
+LAYER_DEF diff_res 1092;
+LAYER_MAP 65 -datatype 13 1092;
+LAYER_DEF pwell_res 1093;
+LAYER_MAP 64 -datatype 13 1093;
+LAYER_DEF li1_res 1094;
+LAYER_MAP 67 -datatype 13 1094;
+LAYER_DEF diff_hv 1095;
+LAYER_MAP 65 -datatype 8 1095;
+LAYER_DEF m4_fuse 1096;
+LAYER_MAP 71 -datatype 17 1096;
+LAYER_DEF inductor_trm1 1097;
+LAYER_MAP 82 -datatype 26 1097;
+LAYER_DEF inductor_trm2 1098;
+LAYER_MAP 82 -datatype 27 1098;
+LAYER_DEF inductor_trm3 1099;
+LAYER_MAP 82 -datatype 28 1099;
+LAYER_DEF li_block 1100;
+LAYER_MAP 67 -datatype 10 1100;
+LAYER_DEF m1_block 1101;
+LAYER_MAP 68 -datatype 10 1101;
+LAYER_DEF m2_block 1102;
+LAYER_MAP 69 -datatype 10 1102;
+LAYER_DEF m3_block 1103;
+LAYER_MAP 70 -datatype 10 1103;
+LAYER_DEF m4_block 1104;
+LAYER_MAP 71 -datatype 10 1104;
+LAYER_DEF m5_block 1105;
+LAYER_MAP 72 -datatype 10 1105;
+LAYER_DEF prBndry 1106;
+LAYER_MAP 235 -datatype 4 1106;
+LAYER_DEF diff_bnd 1107;
+LAYER_MAP 65 -datatype 4 1107;
+LAYER_DEF tap_bnd 1108;
+LAYER_MAP 65 -datatype 60 1108;
+LAYER_DEF mcon_bnd 1109;
+LAYER_MAP 67 -datatype 60 1109;
+LAYER_DEF poly_bnd 1110;
+LAYER_MAP 66 -datatype 4 1110;
+LAYER_DEF via1_bnd 1111;
+LAYER_MAP 68 -datatype 60 1111;
+LAYER_DEF via2_bnd 1112;
+LAYER_MAP 69 -datatype 60 1112;
+LAYER_DEF via3_bnd 1113;
+LAYER_MAP 70 -datatype 60 1113;
+LAYER_DEF via4_bnd 1114;
+LAYER_MAP 71 -datatype 60 1114;
+LAYER_DEF li1_label 1115;
+LAYER_MAP 67 -texttype 5 1115;
+LAYER_DEF m1_label 1116;
+LAYER_MAP 68 -texttype 5 1116;
+LAYER_DEF m2_label 1117;
+LAYER_MAP 69 -texttype 5 1117;
+LAYER_DEF m3_label 1118;
+LAYER_MAP 70 -texttype 5 1118;
+LAYER_DEF m4_label 1119;
+LAYER_MAP 71 -texttype 5 1119;
+LAYER_DEF m5_label 1120;
+LAYER_MAP 72 -texttype 5 1120;
+LAYER_DEF poly_label 1121;
+LAYER_MAP 66 -texttype 5 1121;
+LAYER_DEF diff_label 1122;
+LAYER_MAP 65 -texttype 6 1122;
+LAYER_DEF pwell_in 1123;
+LAYER_MAP 64 -datatype 59 1123;
+LAYER_DEF pwell_label 1124;
+LAYER_MAP 64 -texttype 59 1124;
+LAYER_DEF pwelliso_label 1125;
+LAYER_MAP 44 -datatype 5 1125;
+LAYER_DEF pad_label 1126;
+LAYER_MAP 76 -texttype 5 1126;
+LAYER_DEF tap_label 1127;
+LAYER_MAP 65 -texttype 5 1127;
+LAYER_DEF nwell_label 1128;
+LAYER_MAP 64 -texttype 5 1128;
+LAYER_DEF inductor_label 1129;
+LAYER_MAP 82 -texttype 25 1129;
+LAYER_DEF text 1130;
+LAYER_MAP 83 -texttype 44 1130;
+LAYER_DEF li1_net 1131;
+LAYER_MAP 67 -texttype 23 1131;
+LAYER_DEF m1_net 1132;
+LAYER_MAP 68 -texttype 23 1132;
+LAYER_DEF m2_net 1133;
+LAYER_MAP 69 -texttype 23 1133;
+LAYER_DEF m3_net 1134;
+LAYER_MAP 70 -texttype 23 1134;
+LAYER_DEF m4_net 1135;
+LAYER_MAP 71 -texttype 23 1135;
+LAYER_DEF m5_net 1136;
+LAYER_MAP 72 -texttype 23 1136;
+LAYER_DEF poly_net 1137;
+LAYER_MAP 66 -texttype 23 1137;
+LAYER_DEF diff_net 1138;
+LAYER_MAP 65 -texttype 23 1138;
+LAYER_DEF li1_pin 1139;
+LAYER_MAP 67 -texttype 0 1139;
+LAYER_MAP 67 -datatype 16 1139;
+LAYER_MAP 67 -texttype 16 1139;
+LAYER_DEF m1_pin 1141;
+LAYER_MAP 68 -texttype 0 1141;
+LAYER_MAP 68 -datatype 16 1141;
+LAYER_MAP 68 -texttype 16 1141;
+LAYER_DEF m2_pin 1143;
+LAYER_MAP 69 -texttype 0 1143;
+LAYER_MAP 69 -datatype 16 1143;
+LAYER_MAP 69 -texttype 16 1143;
+LAYER_DEF m3_pin 1145;
+LAYER_MAP 70 -texttype 0 1145;
+LAYER_MAP 70 -datatype 16 1145;
+LAYER_MAP 70 -texttype 16 1145;
+LAYER_DEF m4_pin 1147;
+LAYER_MAP 71 -texttype 0 1147;
+LAYER_MAP 71 -datatype 16 1147;
+LAYER_MAP 71 -texttype 16 1147;
+LAYER_DEF m5_pin 1149;
+LAYER_MAP 72 -texttype 0 1149;
+LAYER_MAP 72 -datatype 16 1149;
+LAYER_MAP 72 -texttype 16 1149;
+LAYER_DEF poly_pin 1152;
+LAYER_MAP 66 -texttype 0 1152;
+LAYER_MAP 66 -texttype 16 1152;
+LAYER_DEF diff_pin 1153;
+LAYER_MAP 65 -texttype 16 1153;
+LAYER_DEF nwell_pin 1154;
+LAYER_MAP 64 -datatype 16 1154;
+LAYER_MAP 64 -texttype 0 1154;
+LAYER_DEF pad_pin 1155;
+LAYER_MAP 76 -texttype 0 1155;
+LAYER_MAP 76 -datatype 16 1155;
+LAYER_MAP 76 -texttype 16 1155;
+LAYER_DEF pwell_pin 1157;
+LAYER_MAP 122 -datatype 16 1157;
+LAYER_MAP 122 -texttype 16 1157;
+LAYER_MAP 122 -texttype 0 1157;
+LAYER_DEF pwelliso 1159;
+LAYER_MAP 44 -datatype 16 1159;
+LAYER_MAP 44 -texttype 16 1159;
+LAYER_DEF diff_cut 1171;
+LAYER_MAP 65 -datatype 14 1171;
+LAYER_DEF poly_cut 1172;
+LAYER_MAP 66 -datatype 14 1172;
+LAYER_DEF li1_cut 1173;
+LAYER_MAP 67 -datatype 14 1173;
+LAYER_DEF m1_cut 1174;
+LAYER_MAP 68 -datatype 14 1174;
+LAYER_DEF m2_cut 1175;
+LAYER_MAP 69 -datatype 14 1175;
+LAYER_DEF m3_cut 1176;
+LAYER_MAP 70 -datatype 14 1176;
+LAYER_DEF m4_cut 1177;
+LAYER_MAP 71 -datatype 14 1177;
+LAYER_DEF m5_cut 1178;
+LAYER_MAP 72 -datatype 14 1178;
+LAYER_DEF pwell_cut 1179;
+LAYER_MAP 64 -datatype 14 1179;
+LAYER_DEF m5_probe 1180;
+LAYER_MAP 72 -datatype 25 1180;
+LAYER_DEF m4_probe 1181;
+LAYER_MAP 71 -datatype 25 1181;
+LAYER_DEF m3_probe 1182;
+LAYER_MAP 70 -datatype 25 1182;
+LAYER_DEF m2_probe 1183;
+LAYER_MAP 69 -datatype 25 1183;
+LAYER_DEF m1_probe 1184;
+LAYER_MAP 68 -datatype 25 1184;
+LAYER_DEF li1_probe 1185;
+LAYER_MAP 67 -datatype 25 1185;
+LAYER_DEF poly_probe 1186;
+LAYER_MAP 66 -datatype 25 1186;
+LAYER_DEF poly_short 1187;
+LAYER_MAP 66 -datatype 15 1187;
+LAYER_DEF li1_short 1188;
+LAYER_MAP 67 -datatype 15 1188;
+LAYER_DEF m1_short 1189;
+LAYER_MAP 68 -datatype 15 1189;
+LAYER_DEF m2_short 1190;
+LAYER_MAP 69 -datatype 15 1190;
+LAYER_DEF m3_short 1191;
+LAYER_MAP 70 -datatype 15 1191;
+LAYER_DEF m4_short 1192;
+LAYER_MAP 71 -datatype 15 1192;
+LAYER_DEF m5_short 1193;
+LAYER_MAP 72 -datatype 15 1193;
+LAYER_DEF cncm_mk 1194;
+LAYER_MAP 17 -datatype 0 1194;
+LAYER_DEF crpm_mk 1195;
+LAYER_MAP 96 -datatype 0 1195;
+LAYER_DEF cpdm_mk 1196;
+LAYER_MAP 37 -datatype 0 1196;
+LAYER_DEF cnsm_mk 1197;
+LAYER_MAP 22 -datatype 0 1197;
+LAYER_DEF cmm5_mk 1198;
+LAYER_MAP 59 -datatype 0 1198;
+LAYER_DEF cviam4_mk 1199;
+LAYER_MAP 58 -datatype 0 1199;
+LAYER_DEF cmm4_mk 1200;
+LAYER_MAP 51 -datatype 0 1200;
+LAYER_DEF cviam3_mk 1201;
+LAYER_MAP 50 -datatype 0 1201;
+LAYER_DEF cmm3_mk 1202;
+LAYER_MAP 34 -datatype 0 1202;
+LAYER_DEF cviam2_mk 1203;
+LAYER_MAP 44 -datatype 0 1203;
+LAYER_DEF cmm2_mk 1204;
+LAYER_MAP 41 -datatype 0 1204;
+LAYER_DEF cviam1_mk 1205;
+LAYER_MAP 40 -datatype 0 1205;
+LAYER_DEF cmm1_mk 1206;
+LAYER_MAP 36 -datatype 0 1206;
+LAYER_DEF ctm1_mk 1207;
+LAYER_MAP 35 -datatype 0 1207;
+LAYER_DEF cli1m_mk 1208;
+LAYER_MAP 56 -datatype 0 1208;
+LAYER_DEF clicm1_mk 1209;
+LAYER_MAP 43 -datatype 0 1209;
+LAYER_DEF cpsdm_mk 1210;
+LAYER_MAP 32 -datatype 0 1210;
+LAYER_DEF cnsdm_mk 1211;
+LAYER_MAP 30 -datatype 0 1211;
+LAYER_DEF cldntm_mk 1212;
+LAYER_MAP 11 -datatype 0 1212;
+LAYER_DEF cnpc_mk 1213;
+LAYER_MAP 49 -datatype 0 1213;
+LAYER_DEF chvntm_mk 1214;
+LAYER_MAP 39 -datatype 0 1214;
+LAYER_DEF cntm_mk 1215;
+LAYER_MAP 27 -datatype 0 1215;
+LAYER_DEF cp1m_mk 1216;
+LAYER_MAP 28 -datatype 0 1216;
+LAYER_DEF clvom_mk 1217;
+LAYER_MAP 46 -datatype 0 1217;
+LAYER_DEF conom_mk 1218;
+LAYER_MAP 88 -datatype 0 1218;
+LAYER_DEF ctunm_mk 1219;
+LAYER_MAP 20 -datatype 0 1219;
+LAYER_DEF chvtrm_mk 1220;
+LAYER_MAP 98 -datatype 0 1220;
+LAYER_DEF chvtpm_mk 1221;
+LAYER_MAP 97 -datatype 0 1221;
+LAYER_DEF clvtnm_mk 1222;
+LAYER_MAP 25 -datatype 0 1222;
+LAYER_DEF cnwm_mk 1223;
+LAYER_MAP 21 -datatype 0 1223;
+LAYER_DEF cdnm_mk 1224;
+LAYER_MAP 48 -datatype 0 1224;
+LAYER_DEF cfom_mk 1225;
+LAYER_MAP 23 -datatype 0 1225;
+LAYER_DEF cfom 1226;
+LAYER_MAP 22 -datatype 20 1226;
+LAYER_DEF clvtnm 1227;
+LAYER_MAP 25 -datatype 44 1227;
+LAYER_DEF chvtpm 1228;
+LAYER_MAP 88 -datatype 44 1228;
+LAYER_DEF conom 1229;
+LAYER_MAP 87 -datatype 44 1229;
+LAYER_DEF clvom 1230;
+LAYER_MAP 45 -datatype 20 1230;
+LAYER_DEF cntm 1231;
+LAYER_MAP 26 -datatype 20 1231;
+LAYER_DEF chvntm 1232;
+LAYER_MAP 38 -datatype 20 1232;
+LAYER_DEF cnpc 1233;
+LAYER_MAP 44 -datatype 20 1233;
+LAYER_DEF cnsdm 1234;
+LAYER_MAP 29 -datatype 20 1234;
+LAYER_DEF cpsdm 1235;
+LAYER_MAP 31 -datatype 20 1235;
+LAYER_DEF cli1m 1236;
+LAYER_MAP 115 -datatype 44 1236;
+LAYER_DEF cviam3 1237;
+LAYER_MAP 112 -datatype 20 1237;
+LAYER_DEF cviam4 1238;
+LAYER_MAP 117 -datatype 20 1238;
+LAYER_DEF cncm 1239;
+LAYER_MAP 96 -datatype 44 1239;
+LAYER_DEF cntm_mk_add 1240;
+LAYER_MAP 26 -datatype 21 1240;
+LAYER_DEF clvtnm_mk_add 1241;
+LAYER_MAP 25 -datatype 43 1241;
+LAYER_DEF chvtpm_mk_add 1242;
+LAYER_MAP 97 -datatype 43 1242;
+LAYER_DEF cli1m_mk_add 1243;
+LAYER_MAP 115 -datatype 43 1243;
+LAYER_DEF clicm1_mk_add 1244;
+LAYER_MAP 106 -datatype 43 1244;
+LAYER_DEF cpsdm_mk_add 1245;
+LAYER_MAP 31 -datatype 21 1245;
+LAYER_DEF cnsdm_mk_add 1246;
+LAYER_MAP 29 -datatype 21 1246;
+LAYER_DEF cp1m_mk_add 1247;
+LAYER_MAP 33 -datatype 43 1247;
+LAYER_DEF cfom_mk_add 1248;
+LAYER_MAP 22 -datatype 21 1248;
+LAYER_DEF cntm_mk_drop 1249;
+LAYER_MAP 26 -datatype 22 1249;
+LAYER_DEF clvtnm_mk_drop 1250;
+LAYER_MAP 25 -datatype 42 1250;
+LAYER_DEF chvtpm_mk_drop 1251;
+LAYER_MAP 97 -datatype 42 1251;
+LAYER_DEF cli1m_mk_drop 1252;
+LAYER_MAP 115 -datatype 42 1252;
+LAYER_DEF clicm1_mk_drop 1253;
+LAYER_MAP 106 -datatype 42 1253;
+LAYER_DEF cpsdm_mk_drop 1254;
+LAYER_MAP 31 -datatype 22 1254;
+LAYER_DEF cnsdm_mk_drop 1255;
+LAYER_MAP 29 -datatype 22 1255;
+LAYER_DEF cp1m_mk_drop 1256;
+LAYER_MAP 33 -datatype 42 1256;
+LAYER_DEF cfom_mk_drop 1257;
+LAYER_MAP 22 -datatype 22 1257;
+LAYER_DEF cmm4_waffle_drop 1258;
+LAYER_MAP 112 -datatype 4 1258;
+LAYER_DEF cmm3_waffle_drop 1259;
+LAYER_MAP 107 -datatype 24 1259;
+LAYER_DEF cmm2_waffle_drop 1260;
+LAYER_MAP 105 -datatype 52 1260;
+LAYER_DEF cmm1_waffle_drop 1261;
+LAYER_MAP 62 -datatype 24 1261;
+LAYER_DEF cp1m_waffle_drop 1262;
+LAYER_MAP 33 -datatype 24 1262;
+LAYER_DEF cfom_waffle_drop 1263;
+LAYER_MAP 22 -datatype 24 1263;
+LAYER_DEF cmm5_waffle_drop 1264;
+LAYER_MAP 117 -datatype 4 1264;
+LAYER_DEF m1_res 1291;
+LAYER_MAP 68 -datatype 13 1291;
+LAYER_DEF m2_res 1292;
+LAYER_MAP 69 -datatype 13 1292;
+LAYER_DEF m3_res 1293;
+LAYER_MAP 70 -datatype 13 1293;
+LAYER_DEF m4_res 1294;
+LAYER_MAP 71 -datatype 13 1294;
+LAYER_DEF m5_res 1295;
+LAYER_MAP 72 -datatype 13 1295;
+LAYER_DEF diff_fill 1281;
+LAYER_MAP 65 -datatype 99 1281;
+LAYER_DEF poly_fill 1282;
+LAYER_MAP 66 -datatype 99 1282;
+LAYER_DEF li_fill 1283;
+LAYER_MAP 67 -datatype 99 1283;
+LAYER_DEF m1_fill 1284;
+LAYER_MAP 68 -datatype 99 1284;
+LAYER_DEF m2_fill 1285;
+LAYER_MAP 69 -datatype 99 1285;
+LAYER_DEF m3_fill 1286;
+LAYER_MAP 70 -datatype 99 1286;
+LAYER_DEF m4_fill 1287;
+LAYER_MAP 71 -datatype 99 1287;
+LAYER_DEF m5_fill 1288;
+LAYER_MAP 72 -datatype 99 1288;
+OR diff_dg diff_fill -outputlayer diff;
+OR poly_dg poly_fill -outputlayer poly;
+OR li1_dg li_fill -outputlayer li1;
+OR m1_dg m1_fill -outputlayer m1;
+OR m2_dg m2_fill -outputlayer m2;
+OR m3_dg m3_fill -outputlayer m3;
+OR m4_dg m4_fill -outputlayer m4;
+OR m5_dg m5_fill -outputlayer m5;
+LAYER_DEF diff_fill_block 1311;
+LAYER_MAP 65 -datatype 98 1311;
+LAYER_DEF poly_fill_block 1312;
+LAYER_MAP 66 -datatype 98 1312;
+LAYER_DEF li_fill_block 1313;
+LAYER_MAP 67 -datatype 98 1313;
+LAYER_DEF m1_fill_block 1301;
+LAYER_MAP 68 -datatype 98 1301;
+LAYER_DEF m2_fill_block 1302;
+LAYER_MAP 69 -datatype 98 1302;
+LAYER_DEF m3_fill_block 1303;
+LAYER_MAP 70 -datatype 98 1303;
+LAYER_DEF m4_fill_block 1304;
+LAYER_MAP 71 -datatype 98 1304;
+LAYER_DEF m5_fill_block 1305;
+LAYER_MAP 72 -datatype 98 1305;
+LAYER_DEF fillWindow 1305;
+LAYER_MAP 81 -datatype 13 1305;
+EXTENT_DRAWN -original -outputlayer ALL;
+NOT ALL SEALID -outputlayer ALL_not_sealid;
+HOLES SEALID -outputlayer sealid_hole;
+SELECT -enclose -not ALL sealid_hole -outputlayer ALL_outside_sealid;
+OR sealid_hole ALL_outside_sealid -outputlayer fill_area;
+SIZE -by 1 SEALID -outputlayer KO_all_1;
+EDGE_EXPAND -inside_by 0.5 -corner_fill areaid.ft -outputlayer KO_all_2;
+SIZE -by 0.005 licon -outputlayer licon_KO;
+SIZE -by 0.005 mcon -outputlayer mcon_KO;
+OR hvi vhvi uhvi -outputlayer HV_all;
+DENSITY poly -lt 0.08 -window 700 -inside_of layer fill_area -outputlayer poly_fill_regions;
+OR diff_dg tap_dg poly_dg poly_fill_block -outputlayer _EPTMPL262163;
+SIZE -by 1 _EPTMPL262163 -outputlayer poly_KO_1;
+SIZE -by 0.3 diff_fill -outputlayer poly_KO_2;
+SIZE -by 0.36 poly_fill -outputlayer poly_KO_3;
+OR KO_all_1 KO_all_2 poly_KO_1 poly_KO_2 poly_KO_3 -outputlayer poly_KO;
+OR diff_dg tap_dg diff_fill_block poly_dg -outputlayer _EPTMPL262168;
+SIZE -by 0.5 _EPTMPL262168 -outputlayer diff_KO_1;
+SIZE -by 0.3 poly_fill -outputlayer diff_KO_2;
+SIZE -by 0.4 diff_fill -outputlayer diff_KO_3;
+OR nsdm psdm -outputlayer _EPTMPL262172;
+SIZE -by 0.13 _EPTMPL262172 -outputlayer diff_KO_4;
+AND nwell HV_all -outputlayer hvnwell;
+NOT nwell hvnwell -outputlayer lvnwell;
+EDGE_EXPAND -outside_by 0.34 -corner_fill nwell -outputlayer lvnwell_outside;
+EDGE_EXPAND -outside_by 0.43 -corner_fill hvnwell -outputlayer hvnwell_outside;
+OR lvnwell_outside hvnwell_outside -outputlayer nwell_outside;
+EDGE_EXPAND -inside_by 0.18 -corner_fill nwell -outputlayer lvnwell_inside;
+EDGE_EXPAND -inside_by 0.43 -corner_fill hvnwell -outputlayer hvnwell_inside;
+OR lvnwell_inside hvnwell_inside -outputlayer nwell_inside;
+OR hvnwell_inside lvnwell_inside nwell_outside -outputlayer diff_KO_5;
+EDGE_EXPAND -outside_by 0.2 -corner_fill HV_all -outputlayer HV_all_outside;
+EDGE_EXPAND -inside_by 0.2 -corner_fill HV_all -outputlayer HV_all_inside;
+OR HV_all_outside HV_all_inside -outputlayer diff_KO_6;
+OR KO_all_1 KO_all_2 diff_KO_1 diff_KO_2 diff_KO_3 diff_KO_4 diff_KO_5 diff_KO_6 licon_KO -outputlayer diff_KO;
+OR diff_KO poly_KO -outputlayer _EPTMPL262187;
+NOT fill_area _EPTMPL262187 -outputlayer diff_poly_fill_area;
+RECT_GEN -width 25 -length 2.5 -spacing 0.4 -offset 0 -inside_of layer diff_poly_fill_area -maintain_spacing -outputlayer diff_poly_fillgen_25i;
+SIZE -by 0.4 diff_poly_fillgen_25i -outputlayer GEN_DIFF_$0_KO;
+NOT diff_poly_fill_area GEN_DIFF_$0_KO -outputlayer diff_poly_fill_area_25;
+SELECT -cut -not diff_poly_fillgen_25i hvi -outputlayer diff_poly_fillgen_25;
+RECT_GEN -width 10 -length 2.5 -spacing 0.4 -offset 0 -inside_of layer diff_poly_fill_area_25 -maintain_spacing -outputlayer diff_poly_fillgen_10i;
+SIZE -by 0.4 diff_poly_fillgen_10i -outputlayer GEN_DIFF_$1_KO;
+NOT diff_poly_fill_area_25 GEN_DIFF_$1_KO -outputlayer diff_poly_fill_area_10;
+SELECT -cut -not diff_poly_fillgen_10i hvi -outputlayer diff_poly_fillgen_10;
+RECT_GEN -width 3 -length 2.5 -spacing 0.4 -offset 0 -inside_of layer diff_poly_fill_area_10 -maintain_spacing -outputlayer diff_poly_fillgen_3i;
+SIZE -by 0.4 diff_poly_fillgen_3i -outputlayer GEN_DIFF_$2_KO;
+NOT diff_poly_fill_area_10 GEN_DIFF_$2_KO -outputlayer diff_poly_fill_area_3;
+SELECT -cut -not diff_poly_fillgen_3i hvi -outputlayer diff_poly_fillgen_3;
+OR diff_poly_fillgen_3 diff_poly_fillgen_10 diff_poly_fillgen_25 -outputlayer diff_poly_fillgen;
+
+RULE diff_poly_fillgen_3 {
+    COPY diff_poly_fillgen_3 ; // -outputlayer _EPTMPL262202
+}
+
+RULE diff_poly_fillgen_10 {
+    COPY diff_poly_fillgen_10 ; // -outputlayer _EPTMPL262203
+}
+
+RULE diff_poly_fillgen_25 {
+    COPY diff_poly_fillgen_25 ; // -outputlayer _EPTMPL262204
+}
+EDGE_EXPAND -inside_by 0.13 -corner_fill nsdm -outputlayer nsdm_p13;
+EDGE_EXPAND -inside_by 0.13 -corner_fill psdm -outputlayer psdm_p13;
+OR nsdm psdm -outputlayer _EPTMPL262207;
+EDGE_EXPAND -outside_by 0.4 -corner_fill _EPTMPL262207 -outputlayer nsdm_psdm_p4;
+OR nsdm_psdm_p4 nsdm_p13 psdm_p13 -outputlayer diff_KO_4_pass2;
+SIZE -by 0.4 diff_poly_fillgen -outputlayer pass2_KO;
+OR KO_all_1 KO_all_2 diff_KO_1 diff_KO_2 diff_KO_3 diff_KO_4_pass2 diff_KO_5 diff_KO_6 licon_KO -outputlayer diff_KO_pass2;
+OR pass2_KO diff_KO_pass2 -outputlayer _EPTMPL262212;
+NOT fill_area _EPTMPL262212 -outputlayer diff_fill_area_pass2;
+SIZE -by 0.36 diff_fillgen -outputlayer _EPTMPL262214;
+OR poly_KO _EPTMPL262214 -outputlayer poly_KO_pass2;
+OR pass2_KO poly_KO_pass2 -outputlayer _EPTMPL262216;
+NOT fill_area _EPTMPL262216 -outputlayer poly_fill_area_pass2;
+RECT_GEN -width 0.72 -length 0.72 -spacing 0.36 -offset 0 -inside_of layer poly_fill_area_pass2 -maintain_spacing -outputlayer poly_fillgen_72;
+SIZE -by 0.36 poly_fillgen_72 -outputlayer GEN_POLY_$0_KO;
+NOT poly_fill_area_pass2 GEN_POLY_$0_KO -outputlayer poly_fill_area_pass3;
+RECT_GEN -width 0.48 -length 0.48 -spacing 0.36 -offset 0 -inside_of layer poly_fill_area_pass3 -maintain_spacing -outputlayer poly_fillgen_48;
+SIZE -by 0.36 poly_fillgen_48 -outputlayer GEN_POLY_$1_KO;
+NOT poly_fill_area_pass3 GEN_POLY_$1_KO -outputlayer poly_fill_area_pass4;
+RECT_GEN -width 0.48 -length 0.48 -spacing 0.36 -offset 0 -inside_of layer poly_fill_area_pass4 -maintain_spacing -outputlayer poly_fillgen_48_2;
+SIZE -by 0.36 poly_fillgen_48_2 -outputlayer GEN_POLY_$2_KO;
+NOT poly_fill_area_pass4 GEN_POLY_$2_KO -outputlayer poly_fill_area_pass5;
+SIZE -by 0.24 poly_fill_area_pass5 -underover -outputlayer poly_fill_underover;
+BBOX poly_fill_underover -centers 0.02 -outputlayer poly_bbox_c02;
+SIZE -by 0.23 poly_bbox_c02 -inside_of poly_fill_underover -outputlayer poly_fill_maybe;
+RECT_CHK poly_fill_maybe -ge 0.48 -by -ge 0.48 -outputlayer poly_fill_bbox;
+OR poly_fillgen_72 poly_fillgen_48 poly_fillgen_48_2 poly_fill_bbox -outputlayer poly_fillgen_0;
+SELECT -with_neighbor -not poly_fillgen_0 -ge 1 -space -lt 0.36 -outputlayer poly_fillgen;
+
+RULE poly_fillgen {
+    COPY poly_fillgen ; // -outputlayer _EPTMPL262233
+}
+SIZE -by 0.5 poly_dg -outputlayer polyd;
+SIZE -by 0.3 poly_fill -outputlayer polyg;
+SIZE -by 0.34 nwell -outputlayer nws;
+SIZE -by 0.4 diff_fill -outputlayer difff;
+OR diff_dg tap_dg -outputlayer _EPTMPL262238;
+SIZE -by 0.5 _EPTMPL262238 -outputlayer diffg;
+OR polyd polyg nws difff diffg -outputlayer diff_size_1;
+EDGE_EXPAND -inside_by 1 nsdm -outputlayer nsdm_edge_0;
+EDGE_EXPAND -inside_by 1 psdm -outputlayer psdm_edge_0;
+SIZE -by 0.495 -underover nsdm_edge_0 -outputlayer nsdm_edge;
+SIZE -by 0.495 -underover psdm_edge_0 -outputlayer psdm_edge;
+NOT nsdm_edge diff_size_1 -outputlayer diff_region_1i;
+SIZE -by 0.25 -underover diff_region_1i -outputlayer diff_region_1;
+SIZE -by 0.155 m1_dg -outputlayer m1_dg_si;
+NOT diff_region_1i m1_dg_si -outputlayer diff_fillgen_alt1_i;
+SELECT -inside diff_fillgen_alt1_i nsdm -outputlayer diff_fillgen_alt1_i2;
+RECT_CHK diff_fillgen_alt1_i2 -ge 0.5 -by -ge 0.5 -outputlayer diff_fillgen_alt1;
+EDGE_EXPAND -inside_by 0.18 -corner_fill nwell -outputlayer nwe1;
+EDGE_EXPAND -outside_by 0.34 -corner_fill nwell -outputlayer nwe2;
+AND nwell hvi -outputlayer _EPTMPL262253;
+EDGE_EXPAND -inside_by 0.43 -corner_fill _EPTMPL262253 -outputlayer nwe3;
+OR polyd polyg nwe1 nwe2 nwe3 difff diffg -outputlayer diff_size_2;
+NOT psdm_edge diff_size_2 -outputlayer diff_region_2i;
+SIZE -by 0.25 -underover diff_region_2i -outputlayer diff_region_2;
+NOT diff_region_2i m1_dg_si -outputlayer diff_fillgen_alt2_i;
+SELECT -inside diff_fillgen_alt2_i psdm -outputlayer diff_fillgen_alt2_i2;
+NOT diff_fillgen_alt2_i2 nsdm_out13 -outputlayer diff_fillgen_alt2_i3;
+RECT_CHK diff_fillgen_alt2_i3 -ge 0.5 -by -ge 0.5 -outputlayer diff_fillgen_alt2;
+OR diff_fillgen_alt1 diff_fillgen_alt2 -outputlayer _EPTMPL262262;
+SIZE -by 0.4 _EPTMPL262262 -outputlayer diff_alt_KO;
+EDGE_EXPAND -outside_by 0.13 -corner_fill nsdm -outputlayer nsdm_out13;
+EDGE_EXPAND -outside_by 0.13 -corner_fill psdm -outputlayer psdm_out13;
+OR diff_alt_KO nsdm_out13 psdm_out13 -outputlayer _EPTMPL262266;
+NOT diff_fill_area_pass2 _EPTMPL262266 -outputlayer diff_region_3rd_pass;
+RECT_GEN -width 25 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass -maintain_spacing -outputlayer diff_fillgen_alt3_1a;
+SIZE -by 0.4 diff_fillgen_alt3_1a -outputlayer GEN_DIFF_$3_KO;
+NOT diff_region_3rd_pass GEN_DIFF_$3_KO -outputlayer diff_region_3rd_pass_2a;
+RECT_GEN -width 15 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2a -maintain_spacing -outputlayer diff_fillgen_alt3_1b;
+SIZE -by 0.4 diff_fillgen_alt3_1b -outputlayer GEN_DIFF_$4_KO;
+NOT diff_region_3rd_pass_2a GEN_DIFF_$4_KO -outputlayer diff_region_3rd_pass_2b;
+RECT_GEN -width 5 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2b -maintain_spacing -outputlayer diff_fillgen_alt3_1c;
+SIZE -by 0.4 diff_fillgen_alt3_1c -outputlayer GEN_DIFF_$5_KO;
+NOT diff_region_3rd_pass_2b GEN_DIFF_$5_KO -outputlayer diff_region_3rd_pass_2c;
+RECT_GEN -width 2.5 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2c -maintain_spacing -outputlayer diff_fillgen_alt3_1d;
+SIZE -by 0.4 diff_fillgen_alt3_1d -outputlayer GEN_DIFF_$6_KO;
+NOT diff_region_3rd_pass_2c GEN_DIFF_$6_KO -outputlayer diff_region_3rd_pass_2d;
+RECT_GEN -width 1.5 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2d -maintain_spacing -outputlayer diff_fillgen_alt3_1e;
+SIZE -by 0.4 diff_fillgen_alt3_1e -outputlayer GEN_DIFF_$7_KO;
+NOT diff_region_3rd_pass_2d GEN_DIFF_$7_KO -outputlayer diff_region_3rd_pass_2e;
+RECT_GEN -width 1 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2e -maintain_spacing -outputlayer diff_fillgen_alt3_1f;
+SIZE -by 0.4 diff_fillgen_alt3_1f -outputlayer GEN_DIFF_$8_KO;
+NOT diff_region_3rd_pass_2e GEN_DIFF_$8_KO -outputlayer diff_region_3rd_pass_2f;
+RECT_GEN -width 0.75 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2f -maintain_spacing -outputlayer diff_fillgen_alt3_1g;
+SIZE -by 0.4 diff_fillgen_alt3_1g -outputlayer GEN_DIFF_$9_KO;
+NOT diff_region_3rd_pass_2f GEN_DIFF_$9_KO -outputlayer diff_region_3rd_pass_2g;
+RECT_GEN -width 0.5 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2g -maintain_spacing -outputlayer diff_fillgen_alt3_1h;
+SIZE -by 0.4 diff_fillgen_alt3_1h -outputlayer GEN_DIFF_$10_KO;
+NOT diff_region_3rd_pass_2g GEN_DIFF_$10_KO -outputlayer diff_region_3rd_pass_2h;
+OR diff_fillgen_alt3_1a diff_fillgen_alt3_1b diff_fillgen_alt3_1c diff_fillgen_alt3_1d diff_fillgen_alt3_1e diff_fillgen_alt3_1f diff_fillgen_alt3_1g diff_fillgen_alt3_1h -outputlayer diff_fillgen_alt3_1;
+RECT_GEN -width 25 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2h -maintain_spacing -outputlayer diff_fillgen_alt3_2a;
+SIZE -by 0.4 diff_fillgen_alt3_2a -outputlayer GEN_DIFF_$11_KO;
+NOT diff_region_3rd_pass_2h GEN_DIFF_$11_KO -outputlayer diff_region_3rd_pass_3a;
+RECT_GEN -width 15 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3a -maintain_spacing -outputlayer diff_fillgen_alt3_2b;
+SIZE -by 0.4 diff_fillgen_alt3_2b -outputlayer GEN_DIFF_$12_KO;
+NOT diff_region_3rd_pass_3a GEN_DIFF_$12_KO -outputlayer diff_region_3rd_pass_3b;
+RECT_GEN -width 5 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3b -maintain_spacing -outputlayer diff_fillgen_alt3_2c;
+SIZE -by 0.4 diff_fillgen_alt3_2c -outputlayer GEN_DIFF_$13_KO;
+NOT diff_region_3rd_pass_3b GEN_DIFF_$13_KO -outputlayer diff_region_3rd_pass_3c;
+RECT_GEN -width 2.5 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3c -maintain_spacing -outputlayer diff_fillgen_alt3_2d;
+SIZE -by 0.4 diff_fillgen_alt3_2d -outputlayer GEN_DIFF_$14_KO;
+NOT diff_region_3rd_pass_3c GEN_DIFF_$14_KO -outputlayer diff_region_3rd_pass_3d;
+RECT_GEN -width 1.5 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3d -maintain_spacing -outputlayer diff_fillgen_alt3_2e;
+SIZE -by 0.4 diff_fillgen_alt3_2e -outputlayer GEN_DIFF_$15_KO;
+NOT diff_region_3rd_pass_3d GEN_DIFF_$15_KO -outputlayer diff_region_3rd_pass_3e;
+RECT_GEN -width 1 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3e -maintain_spacing -outputlayer diff_fillgen_alt3_2f;
+SIZE -by 0.4 diff_fillgen_alt3_2f -outputlayer GEN_DIFF_$16_KO;
+NOT diff_region_3rd_pass_3e GEN_DIFF_$16_KO -outputlayer diff_region_3rd_pass_3f;
+RECT_GEN -width 0.75 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3f -maintain_spacing -outputlayer diff_fillgen_alt3_2g;
+SIZE -by 0.4 diff_fillgen_alt3_2g -outputlayer GEN_DIFF_$17_KO;
+NOT diff_region_3rd_pass_3f GEN_DIFF_$17_KO -outputlayer diff_region_3rd_pass_3g;
+RECT_GEN -width 0.5 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3g -maintain_spacing -outputlayer diff_fillgen_alt3_2h;
+SIZE -by 0.4 diff_fillgen_alt3_2h -outputlayer GEN_DIFF_$18_KO;
+NOT diff_region_3rd_pass_3g GEN_DIFF_$18_KO -outputlayer diff_region_3rd_pass_3h;
+OR diff_fillgen_alt3_2a diff_fillgen_alt3_2b diff_fillgen_alt3_2c diff_fillgen_alt3_2d diff_fillgen_alt3_2e diff_fillgen_alt3_2f diff_fillgen_alt3_2g diff_fillgen_alt3_2h -outputlayer diff_fillgen_alt3_2;
+RECT_GEN -width 25 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3h -maintain_spacing -outputlayer diff_fillgen_alt3_3a;
+SIZE -by 0.4 diff_fillgen_alt3_3a -outputlayer GEN_DIFF_$19_KO;
+NOT diff_region_3rd_pass_3h GEN_DIFF_$19_KO -outputlayer diff_region_3rd_pass_4a;
+RECT_GEN -width 15 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4a -maintain_spacing -outputlayer diff_fillgen_alt3_3b;
+SIZE -by 0.4 diff_fillgen_alt3_3b -outputlayer GEN_DIFF_$20_KO;
+NOT diff_region_3rd_pass_4a GEN_DIFF_$20_KO -outputlayer diff_region_3rd_pass_4b;
+RECT_GEN -width 5 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4b -maintain_spacing -outputlayer diff_fillgen_alt3_3c;
+SIZE -by 0.4 diff_fillgen_alt3_3c -outputlayer GEN_DIFF_$21_KO;
+NOT diff_region_3rd_pass_4b GEN_DIFF_$21_KO -outputlayer diff_region_3rd_pass_4c;
+RECT_GEN -width 2.5 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4c -maintain_spacing -outputlayer diff_fillgen_alt3_3d;
+SIZE -by 0.4 diff_fillgen_alt3_3d -outputlayer GEN_DIFF_$22_KO;
+NOT diff_region_3rd_pass_4c GEN_DIFF_$22_KO -outputlayer diff_region_3rd_pass_4d;
+RECT_GEN -width 1.5 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4d -maintain_spacing -outputlayer diff_fillgen_alt3_3e;
+SIZE -by 0.4 diff_fillgen_alt3_3e -outputlayer GEN_DIFF_$23_KO;
+NOT diff_region_3rd_pass_4d GEN_DIFF_$23_KO -outputlayer diff_region_3rd_pass_4e;
+RECT_GEN -width 1 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4e -maintain_spacing -outputlayer diff_fillgen_alt3_3f;
+SIZE -by 0.4 diff_fillgen_alt3_3f -outputlayer GEN_DIFF_$24_KO;
+NOT diff_region_3rd_pass_4e GEN_DIFF_$24_KO -outputlayer diff_region_3rd_pass_4f;
+RECT_GEN -width 0.75 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4f -maintain_spacing -outputlayer diff_fillgen_alt3_3g;
+SIZE -by 0.4 diff_fillgen_alt3_3g -outputlayer GEN_DIFF_$25_KO;
+NOT diff_region_3rd_pass_4f GEN_DIFF_$25_KO -outputlayer diff_region_3rd_pass_4g;
+RECT_GEN -width 0.5 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4g -maintain_spacing -outputlayer diff_fillgen_alt3_3h;
+SIZE -by 0.4 diff_fillgen_alt3_3h -outputlayer GEN_DIFF_$26_KO;
+NOT diff_region_3rd_pass_4g GEN_DIFF_$26_KO -outputlayer diff_region_3rd_pass_4h;
+OR diff_fillgen_alt3_3a diff_fillgen_alt3_3b diff_fillgen_alt3_3c diff_fillgen_alt3_3d diff_fillgen_alt3_3e diff_fillgen_alt3_3f diff_fillgen_alt3_3g diff_fillgen_alt3_3h -outputlayer diff_fillgen_alt3_3;
+RECT_GEN -width 25 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4h -maintain_spacing -outputlayer diff_fillgen_alt3_4a;
+SIZE -by 0.4 diff_fillgen_alt3_4a -outputlayer GEN_DIFF_$27_KO;
+NOT diff_region_3rd_pass_4h GEN_DIFF_$27_KO -outputlayer diff_region_3rd_pass_5a;
+RECT_GEN -width 15 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5a -maintain_spacing -outputlayer diff_fillgen_alt3_4b;
+SIZE -by 0.4 diff_fillgen_alt3_4b -outputlayer GEN_DIFF_$28_KO;
+NOT diff_region_3rd_pass_5a GEN_DIFF_$28_KO -outputlayer diff_region_3rd_pass_5b;
+RECT_GEN -width 5 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5b -maintain_spacing -outputlayer diff_fillgen_alt3_4c;
+SIZE -by 0.4 diff_fillgen_alt3_4c -outputlayer GEN_DIFF_$29_KO;
+NOT diff_region_3rd_pass_5b GEN_DIFF_$29_KO -outputlayer diff_region_3rd_pass_5c;
+RECT_GEN -width 2.5 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5c -maintain_spacing -outputlayer diff_fillgen_alt3_4d;
+SIZE -by 0.4 diff_fillgen_alt3_4d -outputlayer GEN_DIFF_$30_KO;
+NOT diff_region_3rd_pass_5c GEN_DIFF_$30_KO -outputlayer diff_region_3rd_pass_5d;
+RECT_GEN -width 1.5 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5d -maintain_spacing -outputlayer diff_fillgen_alt3_4e;
+SIZE -by 0.4 diff_fillgen_alt3_4e -outputlayer GEN_DIFF_$31_KO;
+NOT diff_region_3rd_pass_5d GEN_DIFF_$31_KO -outputlayer diff_region_3rd_pass_5e;
+RECT_GEN -width 1 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5e -maintain_spacing -outputlayer diff_fillgen_alt3_4f;
+SIZE -by 0.4 diff_fillgen_alt3_4f -outputlayer GEN_DIFF_$32_KO;
+NOT diff_region_3rd_pass_5e GEN_DIFF_$32_KO -outputlayer diff_region_3rd_pass_5f;
+RECT_GEN -width 0.75 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5f -maintain_spacing -outputlayer diff_fillgen_alt3_4g;
+SIZE -by 0.4 diff_fillgen_alt3_4g -outputlayer GEN_DIFF_$33_KO;
+NOT diff_region_3rd_pass_5f GEN_DIFF_$33_KO -outputlayer diff_region_3rd_pass_5g;
+RECT_GEN -width 0.5 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5g -maintain_spacing -outputlayer diff_fillgen_alt3_4h;
+SIZE -by 0.4 diff_fillgen_alt3_4h -outputlayer GEN_DIFF_$34_KO;
+NOT diff_region_3rd_pass_5g GEN_DIFF_$34_KO -outputlayer diff_region_3rd_pass_5h;
+OR diff_fillgen_alt3_4a diff_fillgen_alt3_4b diff_fillgen_alt3_4c diff_fillgen_alt3_4d diff_fillgen_alt3_4e diff_fillgen_alt3_4f diff_fillgen_alt3_4g diff_fillgen_alt3_4h -outputlayer diff_fillgen_alt3_4;
+RECT_GEN -width 25 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5h -maintain_spacing -outputlayer diff_fillgen_alt3_5a;
+SIZE -by 0.4 diff_fillgen_alt3_5a -outputlayer GEN_DIFF_$35_KO;
+NOT diff_region_3rd_pass_5h GEN_DIFF_$35_KO -outputlayer diff_region_3rd_pass_6a;
+RECT_GEN -width 15 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6a -maintain_spacing -outputlayer diff_fillgen_alt3_5b;
+SIZE -by 0.4 diff_fillgen_alt3_5b -outputlayer GEN_DIFF_$36_KO;
+NOT diff_region_3rd_pass_6a GEN_DIFF_$36_KO -outputlayer diff_region_3rd_pass_6b;
+RECT_GEN -width 5 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6b -maintain_spacing -outputlayer diff_fillgen_alt3_5c;
+SIZE -by 0.4 diff_fillgen_alt3_5c -outputlayer GEN_DIFF_$37_KO;
+NOT diff_region_3rd_pass_6b GEN_DIFF_$37_KO -outputlayer diff_region_3rd_pass_6c;
+RECT_GEN -width 2.5 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6c -maintain_spacing -outputlayer diff_fillgen_alt3_5d;
+SIZE -by 0.4 diff_fillgen_alt3_5d -outputlayer GEN_DIFF_$38_KO;
+NOT diff_region_3rd_pass_6c GEN_DIFF_$38_KO -outputlayer diff_region_3rd_pass_6d;
+RECT_GEN -width 1.5 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6d -maintain_spacing -outputlayer diff_fillgen_alt3_5e;
+SIZE -by 0.4 diff_fillgen_alt3_5e -outputlayer GEN_DIFF_$39_KO;
+NOT diff_region_3rd_pass_6d GEN_DIFF_$39_KO -outputlayer diff_region_3rd_pass_6e;
+RECT_GEN -width 1 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6e -maintain_spacing -outputlayer diff_fillgen_alt3_5f;
+SIZE -by 0.4 diff_fillgen_alt3_5f -outputlayer GEN_DIFF_$40_KO;
+NOT diff_region_3rd_pass_6e GEN_DIFF_$40_KO -outputlayer diff_region_3rd_pass_6f;
+RECT_GEN -width 0.75 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6f -maintain_spacing -outputlayer diff_fillgen_alt3_5g;
+SIZE -by 0.4 diff_fillgen_alt3_5g -outputlayer GEN_DIFF_$41_KO;
+NOT diff_region_3rd_pass_6f GEN_DIFF_$41_KO -outputlayer diff_region_3rd_pass_6g;
+RECT_GEN -width 0.5 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6g -maintain_spacing -outputlayer diff_fillgen_alt3_5h;
+SIZE -by 0.4 diff_fillgen_alt3_5h -outputlayer GEN_DIFF_$42_KO;
+NOT diff_region_3rd_pass_6g GEN_DIFF_$42_KO -outputlayer diff_region_3rd_pass_6h;
+RECT_GEN -width 0.5 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6h -maintain_spacing -outputlayer diff_fillgen_alt3_5i;
+SIZE -by 0.4 diff_fillgen_alt3_5i -outputlayer GEN_DIFF_$43_KO;
+NOT diff_region_3rd_pass_6h GEN_DIFF_$43_KO -outputlayer diff_region_3rd_pass_6i;
+OR diff_fillgen_alt3_5a diff_fillgen_alt3_5b diff_fillgen_alt3_5c diff_fillgen_alt3_5d diff_fillgen_alt3_5e diff_fillgen_alt3_5f diff_fillgen_alt3_5g diff_fillgen_alt3_5h diff_fillgen_alt3_5i -outputlayer diff_fillgen_alt3_5;
+OR diff_fillgen_alt3_1 diff_fillgen_alt3_2 diff_fillgen_alt3_3 diff_fillgen_alt3_4 diff_fillgen_alt3_5 -outputlayer diff_fillgen_alt3;
+OR diff_fillgen_alt1 diff_fillgen_alt2 diff_fillgen_alt3 -outputlayer diff_fillgen_01;
+SELECT -cut -not diff_fillgen_01 areaid.ce -outputlayer diff_fillgen_02;
+SELECT -with_neighbor diff_fillgen_02 -ge 1 -space -lt 0.4 -outputlayer diff_fillgen_too_close;
+SIZE -by -0.2 diff_fillgen_too_close -outputlayer diff_fillgen_too_close_sized;
+RECT_CHK diff_fillgen_too_close_sized -ge 0.5 -by -ge 0.5 -outputlayer diff_fillgen_keep;
+NOT diff_fillgen_02 diff_fillgen_too_close -outputlayer diff_fillgen_03;
+OR diff_fillgen_03 diff_fillgen_keep -outputlayer diff_fillgen;
+
+RULE diff_fillgen {
+    COPY diff_fillgen ; // -outputlayer _EPTMPL262404
+}
+OR li1 licon mcon li_fill_block -outputlayer _EPTMPL262405;
+SIZE -by 0.5 _EPTMPL262405 -outputlayer LI_KO_1;
+SIZE -by 0.17 li_block -outputlayer LI_KO_2;
+SIZE -by 0.005 poly -outputlayer _EPTMPL262408;
+OR KO_all_1 KO_all_2 LI_KO_1 LI_KO_2 licon_KO mcon_KO _EPTMPL262408 -outputlayer LI_KO;
+NOT fill_area LI_KO -outputlayer LI_fill_area;
+RECT_GEN -width 1.1 -length 1.1 -spacing 0.5 -offset 0 0 -inside_of layer LI_fill_area -outputlayer LI_fillgen;
+
+RULE LI_fillgen {
+    COPY LI_fillgen ; // -outputlayer _EPTMPL262412
+}
+OR mcon m1 via1 m1_fill_block -outputlayer _EPTMPL262413;
+SIZE -by 0.3 _EPTMPL262413 -outputlayer m1_KO_1;
+SIZE -by 0.14 m1_block -outputlayer m1_KO_2;
+OR KO_all_1 KO_all_2 m1_KO_1 m1_KO_2 -outputlayer m1_KO;
+NOT fill_area m1_KO -outputlayer m1_fill_area;
+RECT_GEN -width 0.6 -length 0.6 -spacing 0.4 -offset 0.1 0.1 -inside_of layer m1_fill_area -outputlayer m1_fillgen;
+
+RULE m1_fillgen {
+    COPY m1_fillgen ; // -outputlayer _EPTMPL262419
+}
+OR via1 m2 via2 m2_fill_block -outputlayer _EPTMPL262420;
+SIZE -by 0.3 _EPTMPL262420 -outputlayer m2_KO_1;
+SIZE -by 0.14 m2_block -outputlayer m2_KO_2;
+OR KO_all_1 KO_all_2 m2_KO_1 m2_KO_2 -outputlayer m2_KO;
+NOT fill_area m2_KO -outputlayer m2_fill_area;
+RECT_GEN -width 0.8 -length 0.8 -spacing 0.4 -offset 0.1 0.1 -inside_of layer m2_fill_area -outputlayer m2_fillgen;
+
+RULE m2_fillgen {
+    COPY m2_fillgen ; // -outputlayer _EPTMPL262426
+}
+OR via2 m3_dg via3 m3_fill_block -outputlayer _EPTMPL262427;
+SIZE -by 0.5 _EPTMPL262427 -outputlayer m3_KO_1;
+OR m3_fill m3_block -outputlayer _EPTMPL262429;
+SIZE -by 0.3 _EPTMPL262429 -outputlayer m3_KO_2;
+SIZE -by 0.14 m3_block -outputlayer m3_KO_3;
+SIZE -by 1.34 capm -outputlayer m3_KO_4;
+OR KO_all_1 KO_all_2 m3_KO_1 m3_KO_2 m3_KO_3 m3_KO_4 -outputlayer m3_KO;
+NOT fill_area m3_KO -outputlayer m3_fill_area;
+RECT_GEN -width 1 -length 1 -spacing 0.75 -offset 0.5 0.25 -inside_of layer m3_fill_area -outputlayer m3_fillgen;
+
+RULE m3_fillgen {
+    COPY m3_fillgen ; // -outputlayer _EPTMPL262436
+}
+OR via3 m4_dg via4 m4_fill_block -outputlayer _EPTMPL262437;
+SIZE -by 0.5 _EPTMPL262437 -outputlayer m4_KO_1;
+OR m4_fill m4_block -outputlayer _EPTMPL262439;
+SIZE -by 0.3 _EPTMPL262439 -outputlayer m4_KO_2;
+SIZE -by 0.14 m4_block -outputlayer m4_KO_3;
+SIZE -by 1.34 cap2m -outputlayer m4_KO_4;
+OR KO_all_1 KO_all_2 m4_KO_1 m4_KO_2 m4_KO_3 m4_KO_4 -outputlayer m4_KO;
+NOT fill_area m4_KO -outputlayer m4_fill_area;
+RECT_GEN -width 1 -length 1 -spacing 0.75 -offset 0.25 0.25 -inside_of layer m4_fill_area -outputlayer m4_fillgen;
+
+RULE m4_fillgen {
+    COPY m4_fillgen ; // -outputlayer _EPTMPL262446
+}
+OR via4 m5_dg m5_fill_block -outputlayer _EPTMPL262447;
+SIZE -by 3 _EPTMPL262447 -outputlayer m5_KO_1;
+SIZE -by 1.6 SEALID -outputlayer m5_KO_2;
+EDGE_EXPAND -inside_by 1 -corner_fill areaid.ft -outputlayer m5_KO_3;
+OR m5_fill m5_block -outputlayer _EPTMPL262451;
+SIZE -by 1.6 _EPTMPL262451 -outputlayer m5_KO_4;
+SIZE -by 1.6 m5_block -outputlayer m5_KO_5;
+OR m5_KO_1 m5_KO_2 m5_KO_3 m5_KO_4 m5_KO_5 -outputlayer m5_KO;
+NOT fill_area m5_KO -outputlayer m5_fill_area;
+RECT_GEN -width 5 -length 5 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area -maintain_spacing -outputlayer m5_fillgen_1;
+SIZE -by 1.6 m5_fillgen_1 -outputlayer GEN_M5_$0_KO;
+NOT m5_fill_area GEN_M5_$0_KO -outputlayer m5_fill_area_2;
+RECT_GEN -width 5 -length 3.5 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_2 -maintain_spacing -outputlayer m5_fillgen_2;
+SIZE -by 1.6 m5_fillgen_2 -outputlayer GEN_M5_$1_KO;
+NOT m5_fill_area_2 GEN_M5_$1_KO -outputlayer m5_fill_area_3;
+RECT_GEN -width 3.5 -length 5 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_3 -maintain_spacing -outputlayer m5_fillgen_3;
+SIZE -by 1.6 m5_fillgen_3 -outputlayer GEN_M5_$2_KO;
+NOT m5_fill_area_3 GEN_M5_$2_KO -outputlayer m5_fill_area_4;
+RECT_GEN -width 5 -length 2 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_4 -maintain_spacing -outputlayer m5_fillgen_4;
+SIZE -by 1.6 m5_fillgen_4 -outputlayer GEN_M5_$3_KO;
+NOT m5_fill_area_4 GEN_M5_$3_KO -outputlayer m5_fill_area_5;
+RECT_GEN -width 2.5 -length 2.5 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_5 -maintain_spacing -outputlayer m5_fillgen_5;
+SIZE -by 1.6 m5_fillgen_5 -outputlayer GEN_M5_$4_KO;
+NOT m5_fill_area_5 GEN_M5_$4_KO -outputlayer m5_fill_area_6;
+RECT_GEN -width 2 -length 2 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_6 -maintain_spacing -outputlayer m5_fillgen_6;
+SIZE -by 1.6 m5_fillgen_6 -outputlayer GEN_M5_$5_KO;
+NOT m5_fill_area_6 GEN_M5_$5_KO -outputlayer m5_fill_area_7;
+RECT_GEN -width 2 -length 2 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_7 -maintain_spacing -outputlayer m5_fillgen_7;
+SIZE -by 1.6 m5_fillgen_7 -outputlayer GEN_M5_$6_KO;
+NOT m5_fill_area_7 GEN_M5_$6_KO -outputlayer m5_fill_area_8;
+OR m5_fillgen_1 m5_fillgen_2 m5_fillgen_3 m5_fillgen_4 m5_fillgen_5 m5_fillgen_6 m5_fillgen_7 -outputlayer m5_fillgen;
+
+RULE m5_fillgen {
+    COPY m5_fillgen ; // -outputlayer _EPTMPL262478
+}
+Layer 'm5_fill_block' and 'fillWindow' have the same mask number 1305.
+Operation 'OR' at line 622 in file /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'OR' at line 627 in file /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'OR' at line 628 in file /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'OR' at line 629 in file /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'NOT' at line 670 in file /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'DENSITY' at line 731 in file /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'NOT' at line 802 in file /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'OR' at line 825 in file /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'SIZE' at line 1065 in file fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'NOT' at line 1066 in file fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'SIZE' at line 1000 in file /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'SIZE' at line 1021 in file /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'SIZE' at line 1065 in file fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'NOT' at line 1066 in file fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'SIZE' at line 1380 in file fillgen.v08.pvl is not selected for executing, remove it.
+Operation 'NOT' at line 1381 in file fillgen.v08.pvl is not selected for executing, remove it.
+
+
+operation group: 1/293
+    ALL = EXTENT_DRAWN -original
+========================================================================
+
+
+operation group: 2/293
+    sealid_hole = HOLES SEALID
+========================================================================
+
+
+operation group: 3/293
+    ALL_outside_sealid = SELECT -enclose ALL sealid_hole -not
+========================================================================
+
+
+operation group: 4/293
+    fill_area = OR sealid_hole ALL_outside_sealid
+========================================================================
+
+
+operation group: 5/293
+    KO_all_1 = SIZE SEALID -by 1
+========================================================================
+
+
+operation group: 6/293
+    KO_all_2 = EDGE_EXPAND areaid.ft -inside_by 0.5 -corner_fill
+========================================================================
+
+
+operation group: 7/293
+    _EPTMPL262163 = OR diff_dg tap_dg poly_dg poly_fill_block
+========================================================================
+
+
+operation group: 8/293
+    poly_KO_1 = SIZE _EPTMPL262163 -by 1
+========================================================================
+
+
+operation group: 9/293
+    poly_KO_2 = SIZE diff_fill -by 0.3
+========================================================================
+
+
+operation group: 10/293
+    poly_KO_3 = SIZE poly_fill -by 0.36
+========================================================================
+
+
+operation group: 11/293
+    poly_KO = OR KO_all_1 KO_all_2 poly_KO_1 poly_KO_2 poly_KO_3
+========================================================================
+
+
+operation group: 12/293
+    _EPTMPL262168 = OR diff_dg tap_dg diff_fill_block poly_dg
+========================================================================
+
+
+operation group: 13/293
+    diff_KO_1 = SIZE _EPTMPL262168 -by 0.5
+========================================================================
+
+
+operation group: 14/293
+    diff_KO_2 = SIZE poly_fill -by 0.3
+========================================================================
+
+
+operation group: 15/293
+    diff_KO_3 = SIZE diff_fill -by 0.4
+========================================================================
+
+
+operation group: 16/293
+    _EPTMPL262172 = OR nsdm psdm
+========================================================================
+
+
+operation group: 17/293
+    diff_KO_4 = SIZE _EPTMPL262172 -by 0.13
+========================================================================
+
+
+operation group: 18/293
+    HV_all = OR hvi vhvi uhvi
+========================================================================
+
+
+operation group: 19/293
+    hvnwell = AND nwell HV_all
+========================================================================
+
+
+operation group: 20/293
+    hvnwell_inside = EDGE_EXPAND hvnwell -inside_by 0.43 -corner_fill
+========================================================================
+
+
+operation group: 21/293
+    lvnwell_inside = EDGE_EXPAND nwell -inside_by 0.18 -corner_fill
+========================================================================
+
+
+operation group: 22/293
+    lvnwell_outside = EDGE_EXPAND nwell -outside_by 0.34 -corner_fill
+========================================================================
+
+
+operation group: 23/293
+    hvnwell_outside = EDGE_EXPAND hvnwell -outside_by 0.43 -corner_fill
+========================================================================
+
+
+operation group: 24/293
+    diff_KO_5 = OR hvnwell_inside lvnwell_inside lvnwell_outside hvnwell_outside
+========================================================================
+
+
+operation group: 25/293
+    HV_all_outside = EDGE_EXPAND HV_all -outside_by 0.2 -corner_fill
+========================================================================
+
+
+operation group: 26/293
+    HV_all_inside = EDGE_EXPAND HV_all -inside_by 0.2 -corner_fill
+========================================================================
+
+
+operation group: 27/293
+    diff_KO_6 = OR HV_all_outside HV_all_inside
+========================================================================
+
+
+operation group: 28/293
+    licon_KO = SIZE licon -by 0.005
+========================================================================
+
+
+operation group: 29/293
+    _EPTMPL262187 = OR KO_all_1 poly_KO KO_all_2 diff_KO_1 diff_KO_2 diff_KO_3 diff_KO_4 diff_KO_5 diff_KO_6 licon_KO
+========================================================================
+
+
+operation group: 30/293
+    diff_poly_fill_area = NOT fill_area _EPTMPL262187
+========================================================================
+
+
+operation group: 31/293
+    diff_poly_fillgen_25i = RECT_GEN -width 25 -length 2.5 -spacing 0.4 -offset 0 -inside_of layer diff_poly_fill_area -maintain_spacing
+========================================================================
+
+
+operation group: 32/293
+    GEN_DIFF_$0_KO = SIZE diff_poly_fillgen_25i -by 0.4
+========================================================================
+
+
+operation group: 33/293
+    diff_poly_fill_area_25 = NOT diff_poly_fill_area GEN_DIFF_$0_KO
+========================================================================
+
+
+operation group: 34/293
+    diff_poly_fillgen_10i = RECT_GEN -width 10 -length 2.5 -spacing 0.4 -offset 0 -inside_of layer diff_poly_fill_area_25 -maintain_spacing
+========================================================================
+
+
+operation group: 35/293
+    GEN_DIFF_$1_KO = SIZE diff_poly_fillgen_10i -by 0.4
+========================================================================
+
+
+operation group: 36/293
+    diff_poly_fill_area_10 = NOT diff_poly_fill_area_25 GEN_DIFF_$1_KO
+========================================================================
+
+
+operation group: 37/293
+    diff_poly_fillgen_3i = RECT_GEN -width 3 -length 2.5 -spacing 0.4 -offset 0 -inside_of layer diff_poly_fill_area_10 -maintain_spacing
+========================================================================
+
+
+operation group: 38/293
+    diff_poly_fillgen_3 = SELECT -cut diff_poly_fillgen_3i hvi -not
+========================================================================
+
+
+operation group: 39/293
+    diff_poly_fillgen_3:L262202 = COPY diff_poly_fillgen_3
+========================================================================
+
+
+operation group: 40/293
+    diff_poly_fillgen_10 = SELECT -cut diff_poly_fillgen_10i hvi -not
+========================================================================
+
+
+operation group: 41/293
+    diff_poly_fillgen_10:L262203 = COPY diff_poly_fillgen_10
+========================================================================
+
+
+operation group: 42/293
+    diff_poly_fillgen_25 = SELECT -cut diff_poly_fillgen_25i hvi -not
+========================================================================
+
+
+operation group: 43/293
+    diff_poly_fillgen_25:L262204 = COPY diff_poly_fillgen_25
+========================================================================
+
+
+operation group: 44/293
+    diff_poly_fillgen = OR diff_poly_fillgen_3 diff_poly_fillgen_10 diff_poly_fillgen_25
+========================================================================
+
+
+operation group: 45/293
+    pass2_KO = SIZE diff_poly_fillgen -by 0.4
+========================================================================
+
+
+operation group: 46/293
+    nsdm_edge_0 = EDGE_EXPAND nsdm -inside_by 1
+========================================================================
+
+
+operation group: 47/293
+    nsdm_edge = SIZE nsdm_edge_0 -by 0.495 -underover
+========================================================================
+
+
+operation group: 48/293
+    polyd = SIZE poly_dg -by 0.5
+========================================================================
+
+
+operation group: 49/293
+    nws = SIZE nwell -by 0.34
+========================================================================
+
+
+operation group: 50/293
+    _EPTMPL262238 = OR diff_dg tap_dg
+========================================================================
+
+
+operation group: 51/293
+    diffg = SIZE _EPTMPL262238 -by 0.5
+========================================================================
+
+
+operation group: 52/293
+    diff_size_1 = OR polyd diff_KO_2 nws diff_KO_3 diffg
+========================================================================
+
+
+operation group: 53/293
+    diff_region_1i = NOT nsdm_edge diff_size_1
+========================================================================
+
+
+operation group: 54/293
+    m1_dg_si = SIZE m1_dg -by 0.155
+========================================================================
+
+
+operation group: 55/293
+    diff_fillgen_alt1_i = NOT diff_region_1i m1_dg_si
+========================================================================
+
+
+operation group: 56/293
+    diff_fillgen_alt1_i2 = SELECT -inside diff_fillgen_alt1_i nsdm
+========================================================================
+
+
+operation group: 57/293
+    diff_fillgen_alt1 = RECT_CHK diff_fillgen_alt1_i2 -ge 0.5 -by ge 0.5
+========================================================================
+
+
+operation group: 58/293
+    psdm_edge_0 = EDGE_EXPAND psdm -inside_by 1
+========================================================================
+
+
+operation group: 59/293
+    psdm_edge = SIZE psdm_edge_0 -by 0.495 -underover
+========================================================================
+
+
+operation group: 60/293
+    _EPTMPL262253 = AND nwell hvi
+========================================================================
+
+
+operation group: 61/293
+    nwe3 = EDGE_EXPAND _EPTMPL262253 -inside_by 0.43 -corner_fill
+========================================================================
+
+
+operation group: 62/293
+    diff_size_2 = OR polyd diff_KO_2 lvnwell_inside lvnwell_outside nwe3 diff_KO_3 diffg
+========================================================================
+
+
+operation group: 63/293
+    diff_region_2i = NOT psdm_edge diff_size_2
+========================================================================
+
+
+operation group: 64/293
+    diff_fillgen_alt2_i = NOT diff_region_2i m1_dg_si
+========================================================================
+
+
+operation group: 65/293
+    diff_fillgen_alt2_i2 = SELECT -inside diff_fillgen_alt2_i psdm
+========================================================================
+
+
+operation group: 66/293
+    nsdm_out13 = EDGE_EXPAND nsdm -outside_by 0.13 -corner_fill
+========================================================================
+
+
+operation group: 67/293
+    diff_fillgen_alt2_i3 = NOT diff_fillgen_alt2_i2 nsdm_out13
+========================================================================
+
+
+operation group: 68/293
+    diff_fillgen_alt2 = RECT_CHK diff_fillgen_alt2_i3 -ge 0.5 -by ge 0.5
+========================================================================
+
+
+operation group: 69/293
+    nsdm_psdm_p4 = EDGE_EXPAND _EPTMPL262172 -outside_by 0.4 -corner_fill
+========================================================================
+
+
+operation group: 70/293
+    nsdm_p13 = EDGE_EXPAND nsdm -inside_by 0.13 -corner_fill
+========================================================================
+
+
+operation group: 71/293
+    psdm_p13 = EDGE_EXPAND psdm -inside_by 0.13 -corner_fill
+========================================================================
+
+
+operation group: 72/293
+    _EPTMPL262212 = OR pass2_KO KO_all_1 KO_all_2 diff_KO_1 diff_KO_2 diff_KO_3 nsdm_psdm_p4 diff_KO_5 diff_KO_6 licon_KO nsdm_p13 psdm_p13
+========================================================================
+
+
+operation group: 73/293
+    diff_fill_area_pass2 = NOT fill_area _EPTMPL262212
+========================================================================
+
+
+operation group: 74/293
+    _EPTMPL262262 = OR diff_fillgen_alt1 diff_fillgen_alt2
+========================================================================
+
+
+operation group: 75/293
+    diff_alt_KO = SIZE _EPTMPL262262 -by 0.4
+========================================================================
+
+
+operation group: 76/293
+    psdm_out13 = EDGE_EXPAND psdm -outside_by 0.13 -corner_fill
+========================================================================
+
+
+operation group: 77/293
+    _EPTMPL262266 = OR diff_alt_KO nsdm_out13 psdm_out13
+========================================================================
+
+
+operation group: 78/293
+    diff_region_3rd_pass = NOT diff_fill_area_pass2 _EPTMPL262266
+========================================================================
+
+
+operation group: 79/293
+    diff_fillgen_alt3_1a = RECT_GEN -width 25 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass -maintain_spacing
+========================================================================
+
+
+operation group: 80/293
+    GEN_DIFF_$3_KO = SIZE diff_fillgen_alt3_1a -by 0.4
+========================================================================
+
+
+operation group: 81/293
+    diff_region_3rd_pass_2a = NOT diff_region_3rd_pass GEN_DIFF_$3_KO
+========================================================================
+
+
+operation group: 82/293
+    diff_fillgen_alt3_1b = RECT_GEN -width 15 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2a -maintain_spacing
+========================================================================
+
+
+operation group: 83/293
+    GEN_DIFF_$4_KO = SIZE diff_fillgen_alt3_1b -by 0.4
+========================================================================
+
+
+operation group: 84/293
+    diff_region_3rd_pass_2b = NOT diff_region_3rd_pass_2a GEN_DIFF_$4_KO
+========================================================================
+
+
+operation group: 85/293
+    diff_fillgen_alt3_1c = RECT_GEN -width 5 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2b -maintain_spacing
+========================================================================
+
+
+operation group: 86/293
+    GEN_DIFF_$5_KO = SIZE diff_fillgen_alt3_1c -by 0.4
+========================================================================
+
+
+operation group: 87/293
+    diff_region_3rd_pass_2c = NOT diff_region_3rd_pass_2b GEN_DIFF_$5_KO
+========================================================================
+
+
+operation group: 88/293
+    diff_fillgen_alt3_1d = RECT_GEN -width 2.5 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2c -maintain_spacing
+========================================================================
+
+
+operation group: 89/293
+    GEN_DIFF_$6_KO = SIZE diff_fillgen_alt3_1d -by 0.4
+========================================================================
+
+
+operation group: 90/293
+    diff_region_3rd_pass_2d = NOT diff_region_3rd_pass_2c GEN_DIFF_$6_KO
+========================================================================
+
+
+operation group: 91/293
+    diff_fillgen_alt3_1e = RECT_GEN -width 1.5 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2d -maintain_spacing
+========================================================================
+
+
+operation group: 92/293
+    GEN_DIFF_$7_KO = SIZE diff_fillgen_alt3_1e -by 0.4
+========================================================================
+
+
+operation group: 93/293
+    diff_region_3rd_pass_2e = NOT diff_region_3rd_pass_2d GEN_DIFF_$7_KO
+========================================================================
+
+
+operation group: 94/293
+    diff_fillgen_alt3_1f = RECT_GEN -width 1 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2e -maintain_spacing
+========================================================================
+
+
+operation group: 95/293
+    GEN_DIFF_$8_KO = SIZE diff_fillgen_alt3_1f -by 0.4
+========================================================================
+
+
+operation group: 96/293
+    diff_region_3rd_pass_2f = NOT diff_region_3rd_pass_2e GEN_DIFF_$8_KO
+========================================================================
+
+
+operation group: 97/293
+    diff_fillgen_alt3_1g = RECT_GEN -width 0.75 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2f -maintain_spacing
+========================================================================
+
+
+operation group: 98/293
+    GEN_DIFF_$9_KO = SIZE diff_fillgen_alt3_1g -by 0.4
+========================================================================
+
+
+operation group: 99/293
+    diff_region_3rd_pass_2g = NOT diff_region_3rd_pass_2f GEN_DIFF_$9_KO
+========================================================================
+
+
+operation group: 100/293
+    diff_fillgen_alt3_1h = RECT_GEN -width 0.5 -length 2 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2g -maintain_spacing
+========================================================================
+
+
+operation group: 101/293
+    GEN_DIFF_$10_KO = SIZE diff_fillgen_alt3_1h -by 0.4
+========================================================================
+
+
+operation group: 102/293
+    diff_region_3rd_pass_2h = NOT diff_region_3rd_pass_2g GEN_DIFF_$10_KO
+========================================================================
+
+
+operation group: 103/293
+    diff_fillgen_alt3_2a = RECT_GEN -width 25 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_2h -maintain_spacing
+========================================================================
+
+
+operation group: 104/293
+    GEN_DIFF_$11_KO = SIZE diff_fillgen_alt3_2a -by 0.4
+========================================================================
+
+
+operation group: 105/293
+    diff_region_3rd_pass_3a = NOT diff_region_3rd_pass_2h GEN_DIFF_$11_KO
+========================================================================
+
+
+operation group: 106/293
+    diff_fillgen_alt3_2b = RECT_GEN -width 15 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3a -maintain_spacing
+========================================================================
+
+
+operation group: 107/293
+    GEN_DIFF_$12_KO = SIZE diff_fillgen_alt3_2b -by 0.4
+========================================================================
+
+
+operation group: 108/293
+    diff_region_3rd_pass_3b = NOT diff_region_3rd_pass_3a GEN_DIFF_$12_KO
+========================================================================
+
+
+operation group: 109/293
+    diff_fillgen_alt3_2c = RECT_GEN -width 5 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3b -maintain_spacing
+========================================================================
+
+
+operation group: 110/293
+    GEN_DIFF_$13_KO = SIZE diff_fillgen_alt3_2c -by 0.4
+========================================================================
+
+
+operation group: 111/293
+    diff_region_3rd_pass_3c = NOT diff_region_3rd_pass_3b GEN_DIFF_$13_KO
+========================================================================
+
+
+operation group: 112/293
+    diff_fillgen_alt3_2d = RECT_GEN -width 2.5 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3c -maintain_spacing
+========================================================================
+
+
+operation group: 113/293
+    GEN_DIFF_$14_KO = SIZE diff_fillgen_alt3_2d -by 0.4
+========================================================================
+
+
+operation group: 114/293
+    diff_region_3rd_pass_3d = NOT diff_region_3rd_pass_3c GEN_DIFF_$14_KO
+========================================================================
+
+
+operation group: 115/293
+    diff_fillgen_alt3_2e = RECT_GEN -width 1.5 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3d -maintain_spacing
+========================================================================
+
+
+operation group: 116/293
+    GEN_DIFF_$15_KO = SIZE diff_fillgen_alt3_2e -by 0.4
+========================================================================
+
+
+operation group: 117/293
+    diff_region_3rd_pass_3e = NOT diff_region_3rd_pass_3d GEN_DIFF_$15_KO
+========================================================================
+
+
+operation group: 118/293
+    diff_fillgen_alt3_2f = RECT_GEN -width 1 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3e -maintain_spacing
+========================================================================
+
+
+operation group: 119/293
+    GEN_DIFF_$16_KO = SIZE diff_fillgen_alt3_2f -by 0.4
+========================================================================
+
+
+operation group: 120/293
+    diff_region_3rd_pass_3f = NOT diff_region_3rd_pass_3e GEN_DIFF_$16_KO
+========================================================================
+
+
+operation group: 121/293
+    diff_fillgen_alt3_2g = RECT_GEN -width 0.75 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3f -maintain_spacing
+========================================================================
+
+
+operation group: 122/293
+    GEN_DIFF_$17_KO = SIZE diff_fillgen_alt3_2g -by 0.4
+========================================================================
+
+
+operation group: 123/293
+    diff_region_3rd_pass_3g = NOT diff_region_3rd_pass_3f GEN_DIFF_$17_KO
+========================================================================
+
+
+operation group: 124/293
+    diff_fillgen_alt3_2h = RECT_GEN -width 0.5 -length 1.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3g -maintain_spacing
+========================================================================
+
+
+operation group: 125/293
+    GEN_DIFF_$18_KO = SIZE diff_fillgen_alt3_2h -by 0.4
+========================================================================
+
+
+operation group: 126/293
+    diff_region_3rd_pass_3h = NOT diff_region_3rd_pass_3g GEN_DIFF_$18_KO
+========================================================================
+
+
+operation group: 127/293
+    diff_fillgen_alt3_3a = RECT_GEN -width 25 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_3h -maintain_spacing
+========================================================================
+
+
+operation group: 128/293
+    GEN_DIFF_$19_KO = SIZE diff_fillgen_alt3_3a -by 0.4
+========================================================================
+
+
+operation group: 129/293
+    diff_region_3rd_pass_4a = NOT diff_region_3rd_pass_3h GEN_DIFF_$19_KO
+========================================================================
+
+
+operation group: 130/293
+    diff_fillgen_alt3_3b = RECT_GEN -width 15 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4a -maintain_spacing
+========================================================================
+
+
+operation group: 131/293
+    GEN_DIFF_$20_KO = SIZE diff_fillgen_alt3_3b -by 0.4
+========================================================================
+
+
+operation group: 132/293
+    diff_region_3rd_pass_4b = NOT diff_region_3rd_pass_4a GEN_DIFF_$20_KO
+========================================================================
+
+
+operation group: 133/293
+    diff_fillgen_alt3_3c = RECT_GEN -width 5 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4b -maintain_spacing
+========================================================================
+
+
+operation group: 134/293
+    GEN_DIFF_$21_KO = SIZE diff_fillgen_alt3_3c -by 0.4
+========================================================================
+
+
+operation group: 135/293
+    diff_region_3rd_pass_4c = NOT diff_region_3rd_pass_4b GEN_DIFF_$21_KO
+========================================================================
+
+
+operation group: 136/293
+    diff_fillgen_alt3_3d = RECT_GEN -width 2.5 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4c -maintain_spacing
+========================================================================
+
+
+operation group: 137/293
+    GEN_DIFF_$22_KO = SIZE diff_fillgen_alt3_3d -by 0.4
+========================================================================
+
+
+operation group: 138/293
+    diff_region_3rd_pass_4d = NOT diff_region_3rd_pass_4c GEN_DIFF_$22_KO
+========================================================================
+
+
+operation group: 139/293
+    diff_fillgen_alt3_3e = RECT_GEN -width 1.5 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4d -maintain_spacing
+========================================================================
+
+
+operation group: 140/293
+    GEN_DIFF_$23_KO = SIZE diff_fillgen_alt3_3e -by 0.4
+========================================================================
+
+
+operation group: 141/293
+    diff_region_3rd_pass_4e = NOT diff_region_3rd_pass_4d GEN_DIFF_$23_KO
+========================================================================
+
+
+operation group: 142/293
+    diff_fillgen_alt3_3f = RECT_GEN -width 1 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4e -maintain_spacing
+========================================================================
+
+
+operation group: 143/293
+    GEN_DIFF_$24_KO = SIZE diff_fillgen_alt3_3f -by 0.4
+========================================================================
+
+
+operation group: 144/293
+    diff_region_3rd_pass_4f = NOT diff_region_3rd_pass_4e GEN_DIFF_$24_KO
+========================================================================
+
+
+operation group: 145/293
+    diff_fillgen_alt3_3g = RECT_GEN -width 0.75 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4f -maintain_spacing
+========================================================================
+
+
+operation group: 146/293
+    GEN_DIFF_$25_KO = SIZE diff_fillgen_alt3_3g -by 0.4
+========================================================================
+
+
+operation group: 147/293
+    diff_region_3rd_pass_4g = NOT diff_region_3rd_pass_4f GEN_DIFF_$25_KO
+========================================================================
+
+
+operation group: 148/293
+    diff_fillgen_alt3_3h = RECT_GEN -width 0.5 -length 1 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4g -maintain_spacing
+========================================================================
+
+
+operation group: 149/293
+    GEN_DIFF_$26_KO = SIZE diff_fillgen_alt3_3h -by 0.4
+========================================================================
+
+
+operation group: 150/293
+    diff_region_3rd_pass_4h = NOT diff_region_3rd_pass_4g GEN_DIFF_$26_KO
+========================================================================
+
+
+operation group: 151/293
+    diff_fillgen_alt3_4a = RECT_GEN -width 25 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_4h -maintain_spacing
+========================================================================
+
+
+operation group: 152/293
+    GEN_DIFF_$27_KO = SIZE diff_fillgen_alt3_4a -by 0.4
+========================================================================
+
+
+operation group: 153/293
+    diff_region_3rd_pass_5a = NOT diff_region_3rd_pass_4h GEN_DIFF_$27_KO
+========================================================================
+
+
+operation group: 154/293
+    diff_fillgen_alt3_4b = RECT_GEN -width 15 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5a -maintain_spacing
+========================================================================
+
+
+operation group: 155/293
+    GEN_DIFF_$28_KO = SIZE diff_fillgen_alt3_4b -by 0.4
+========================================================================
+
+
+operation group: 156/293
+    diff_region_3rd_pass_5b = NOT diff_region_3rd_pass_5a GEN_DIFF_$28_KO
+========================================================================
+
+
+operation group: 157/293
+    diff_fillgen_alt3_4c = RECT_GEN -width 5 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5b -maintain_spacing
+========================================================================
+
+
+operation group: 158/293
+    GEN_DIFF_$29_KO = SIZE diff_fillgen_alt3_4c -by 0.4
+========================================================================
+
+
+operation group: 159/293
+    diff_region_3rd_pass_5c = NOT diff_region_3rd_pass_5b GEN_DIFF_$29_KO
+========================================================================
+
+
+operation group: 160/293
+    diff_fillgen_alt3_4d = RECT_GEN -width 2.5 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5c -maintain_spacing
+========================================================================
+
+
+operation group: 161/293
+    GEN_DIFF_$30_KO = SIZE diff_fillgen_alt3_4d -by 0.4
+========================================================================
+
+
+operation group: 162/293
+    diff_region_3rd_pass_5d = NOT diff_region_3rd_pass_5c GEN_DIFF_$30_KO
+========================================================================
+
+
+operation group: 163/293
+    diff_fillgen_alt3_4e = RECT_GEN -width 1.5 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5d -maintain_spacing
+========================================================================
+
+
+operation group: 164/293
+    GEN_DIFF_$31_KO = SIZE diff_fillgen_alt3_4e -by 0.4
+========================================================================
+
+
+operation group: 165/293
+    diff_region_3rd_pass_5e = NOT diff_region_3rd_pass_5d GEN_DIFF_$31_KO
+========================================================================
+
+
+operation group: 166/293
+    diff_fillgen_alt3_4f = RECT_GEN -width 1 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5e -maintain_spacing
+========================================================================
+
+
+operation group: 167/293
+    GEN_DIFF_$32_KO = SIZE diff_fillgen_alt3_4f -by 0.4
+========================================================================
+
+
+operation group: 168/293
+    diff_region_3rd_pass_5f = NOT diff_region_3rd_pass_5e GEN_DIFF_$32_KO
+========================================================================
+
+
+operation group: 169/293
+    diff_fillgen_alt3_4g = RECT_GEN -width 0.75 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5f -maintain_spacing
+========================================================================
+
+
+operation group: 170/293
+    GEN_DIFF_$33_KO = SIZE diff_fillgen_alt3_4g -by 0.4
+========================================================================
+
+
+operation group: 171/293
+    diff_region_3rd_pass_5g = NOT diff_region_3rd_pass_5f GEN_DIFF_$33_KO
+========================================================================
+
+
+operation group: 172/293
+    diff_fillgen_alt3_4h = RECT_GEN -width 0.5 -length 0.75 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5g -maintain_spacing
+========================================================================
+
+
+operation group: 173/293
+    GEN_DIFF_$34_KO = SIZE diff_fillgen_alt3_4h -by 0.4
+========================================================================
+
+
+operation group: 174/293
+    diff_region_3rd_pass_5h = NOT diff_region_3rd_pass_5g GEN_DIFF_$34_KO
+========================================================================
+
+
+operation group: 175/293
+    diff_fillgen_alt3_5a = RECT_GEN -width 25 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_5h -maintain_spacing
+========================================================================
+
+
+operation group: 176/293
+    GEN_DIFF_$35_KO = SIZE diff_fillgen_alt3_5a -by 0.4
+========================================================================
+
+
+operation group: 177/293
+    diff_region_3rd_pass_6a = NOT diff_region_3rd_pass_5h GEN_DIFF_$35_KO
+========================================================================
+
+
+operation group: 178/293
+    diff_fillgen_alt3_5b = RECT_GEN -width 15 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6a -maintain_spacing
+========================================================================
+
+
+operation group: 179/293
+    GEN_DIFF_$36_KO = SIZE diff_fillgen_alt3_5b -by 0.4
+========================================================================
+
+
+operation group: 180/293
+    diff_region_3rd_pass_6b = NOT diff_region_3rd_pass_6a GEN_DIFF_$36_KO
+========================================================================
+
+
+operation group: 181/293
+    diff_fillgen_alt3_5c = RECT_GEN -width 5 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6b -maintain_spacing
+========================================================================
+
+
+operation group: 182/293
+    GEN_DIFF_$37_KO = SIZE diff_fillgen_alt3_5c -by 0.4
+========================================================================
+
+
+operation group: 183/293
+    diff_region_3rd_pass_6c = NOT diff_region_3rd_pass_6b GEN_DIFF_$37_KO
+========================================================================
+
+
+operation group: 184/293
+    diff_fillgen_alt3_5d = RECT_GEN -width 2.5 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6c -maintain_spacing
+========================================================================
+
+
+operation group: 185/293
+    GEN_DIFF_$38_KO = SIZE diff_fillgen_alt3_5d -by 0.4
+========================================================================
+
+
+operation group: 186/293
+    diff_region_3rd_pass_6d = NOT diff_region_3rd_pass_6c GEN_DIFF_$38_KO
+========================================================================
+
+
+operation group: 187/293
+    diff_fillgen_alt3_5e = RECT_GEN -width 1.5 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6d -maintain_spacing
+========================================================================
+
+
+operation group: 188/293
+    GEN_DIFF_$39_KO = SIZE diff_fillgen_alt3_5e -by 0.4
+========================================================================
+
+
+operation group: 189/293
+    diff_region_3rd_pass_6e = NOT diff_region_3rd_pass_6d GEN_DIFF_$39_KO
+========================================================================
+
+
+operation group: 190/293
+    diff_fillgen_alt3_5f = RECT_GEN -width 1 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6e -maintain_spacing
+========================================================================
+
+
+operation group: 191/293
+    GEN_DIFF_$40_KO = SIZE diff_fillgen_alt3_5f -by 0.4
+========================================================================
+
+
+operation group: 192/293
+    diff_region_3rd_pass_6f = NOT diff_region_3rd_pass_6e GEN_DIFF_$40_KO
+========================================================================
+
+
+operation group: 193/293
+    diff_fillgen_alt3_5g = RECT_GEN -width 0.75 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6f -maintain_spacing
+========================================================================
+
+
+operation group: 194/293
+    GEN_DIFF_$41_KO = SIZE diff_fillgen_alt3_5g -by 0.4
+========================================================================
+
+
+operation group: 195/293
+    diff_region_3rd_pass_6g = NOT diff_region_3rd_pass_6f GEN_DIFF_$41_KO
+========================================================================
+
+
+operation group: 196/293
+    diff_fillgen_alt3_5h = RECT_GEN -width 0.5 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6g -maintain_spacing
+========================================================================
+
+
+operation group: 197/293
+    GEN_DIFF_$42_KO = SIZE diff_fillgen_alt3_5h -by 0.4
+========================================================================
+
+
+operation group: 198/293
+    diff_region_3rd_pass_6h = NOT diff_region_3rd_pass_6g GEN_DIFF_$42_KO
+========================================================================
+
+
+operation group: 199/293
+    diff_fillgen_alt3_5i = RECT_GEN -width 0.5 -length 0.5 -spacing 0.4 -offset 0 -inside_of layer diff_region_3rd_pass_6h -maintain_spacing
+========================================================================
+
+
+operation group: 200/293
+    diff_fillgen_01 = OR diff_fillgen_alt1 diff_fillgen_alt2 diff_fillgen_alt3_1a diff_fillgen_alt3_2a diff_fillgen_alt3_3a diff_fillgen_alt3_4a diff_fillgen_alt3_5a diff_fillgen_alt3_1b diff_fillgen_alt3_1c diff_fillgen_alt3_1d diff_fillgen_alt3_1e diff_fillgen_alt3_1f diff_fillgen_alt3_1g diff_fillgen_alt3_1h diff_fillgen_alt3_2b diff_fillgen_alt3_2c diff_fillgen_alt3_2d diff_fillgen_alt3_2e diff_fillgen_alt3_2f diff_fillgen_alt3_2g diff_fillgen_alt3_2h diff_fillgen_alt3_3b diff_fillgen_alt3_3c diff_fillgen_alt3_3d diff_fillgen_alt3_3e diff_fillgen_alt3_3f diff_fillgen_alt3_3g diff_fillgen_alt3_3h diff_fillgen_alt3_4b diff_fillgen_alt3_4c diff_fillgen_alt3_4d diff_fillgen_alt3_4e diff_fillgen_alt3_4f diff_fillgen_alt3_4g diff_fillgen_alt3_4h diff_fillgen_alt3_5b diff_fillgen_alt3_5c diff_fillgen_alt3_5d diff_fillgen_alt3_5e diff_fillgen_alt3_5f diff_fillgen_alt3_5g diff_fillgen_alt3_5h diff_fillgen_alt3_5i
+========================================================================
+
+
+operation group: 201/293
+    diff_fillgen_02 = SELECT -cut diff_fillgen_01 areaid.ce -not
+========================================================================
+
+
+operation group: 202/293
+    diff_fillgen_too_close = SELECT -with_neighbor diff_fillgen_02 -ge 1 -space lt 0.4
+========================================================================
+
+
+operation group: 203/293
+    diff_fillgen_03 = NOT diff_fillgen_02 diff_fillgen_too_close
+========================================================================
+
+
+operation group: 204/293
+    diff_fillgen_too_close_sized = SIZE diff_fillgen_too_close -by -0.2
+========================================================================
+
+
+operation group: 205/293
+    diff_fillgen_keep = RECT_CHK diff_fillgen_too_close_sized -ge 0.5 -by ge 0.5
+========================================================================
+
+
+operation group: 206/293
+    diff_fillgen = OR diff_fillgen_03 diff_fillgen_keep
+========================================================================
+
+
+operation group: 207/293
+    _EPTMPL262214 = SIZE diff_fillgen -by 0.36
+========================================================================
+
+
+operation group: 208/293
+    _EPTMPL262216 = OR pass2_KO poly_KO _EPTMPL262214
+========================================================================
+
+
+operation group: 209/293
+    poly_fill_area_pass2 = NOT fill_area _EPTMPL262216
+========================================================================
+
+
+operation group: 210/293
+    poly_fillgen_72 = RECT_GEN -width 0.72 -length 0.72 -spacing 0.36 -offset 0 -inside_of layer poly_fill_area_pass2 -maintain_spacing
+========================================================================
+
+
+operation group: 211/293
+    GEN_POLY_$0_KO = SIZE poly_fillgen_72 -by 0.36
+========================================================================
+
+
+operation group: 212/293
+    poly_fill_area_pass3 = NOT poly_fill_area_pass2 GEN_POLY_$0_KO
+========================================================================
+
+
+operation group: 213/293
+    poly_fillgen_48 = RECT_GEN -width 0.48 -length 0.48 -spacing 0.36 -offset 0 -inside_of layer poly_fill_area_pass3 -maintain_spacing
+========================================================================
+
+
+operation group: 214/293
+    GEN_POLY_$1_KO = SIZE poly_fillgen_48 -by 0.36
+========================================================================
+
+
+operation group: 215/293
+    poly_fill_area_pass4 = NOT poly_fill_area_pass3 GEN_POLY_$1_KO
+========================================================================
+
+
+operation group: 216/293
+    poly_fillgen_48_2 = RECT_GEN -width 0.48 -length 0.48 -spacing 0.36 -offset 0 -inside_of layer poly_fill_area_pass4 -maintain_spacing
+========================================================================
+
+
+operation group: 217/293
+    GEN_POLY_$2_KO = SIZE poly_fillgen_48_2 -by 0.36
+========================================================================
+
+
+operation group: 218/293
+    poly_fill_area_pass5 = NOT poly_fill_area_pass4 GEN_POLY_$2_KO
+========================================================================
+
+
+operation group: 219/293
+    poly_fill_underover = SIZE poly_fill_area_pass5 -by 0.24 -underover
+========================================================================
+
+
+operation group: 220/293
+    poly_bbox_c02 = BBOX poly_fill_underover -centers 0.02
+========================================================================
+
+
+operation group: 221/293
+    poly_fill_maybe = SIZE poly_bbox_c02 -by 0.23 -inside_of poly_fill_underover
+========================================================================
+
+
+operation group: 222/293
+    poly_fill_bbox = RECT_CHK poly_fill_maybe -ge 0.48 -by ge 0.48
+========================================================================
+
+
+operation group: 223/293
+    poly_fillgen_0 = OR poly_fillgen_72 poly_fillgen_48 poly_fillgen_48_2 poly_fill_bbox
+========================================================================
+
+
+operation group: 224/293
+    poly_fillgen:L262233 = SELECT -with_neighbor poly_fillgen_0 -ge 1 -not -space lt 0.36
+========================================================================
+
+
+operation group: 225/293
+    diff_fillgen:L262404 = COPY diff_fillgen
+========================================================================
+
+
+operation group: 226/293
+    _EPTMPL262405 = OR li1_dg licon mcon li_fill_block li_fill
+========================================================================
+
+
+operation group: 227/293
+    LI_KO_1 = SIZE _EPTMPL262405 -by 0.5
+========================================================================
+
+
+operation group: 228/293
+    LI_KO_2 = SIZE li_block -by 0.17
+========================================================================
+
+
+operation group: 229/293
+    mcon_KO = SIZE mcon -by 0.005
+========================================================================
+
+
+operation group: 230/293
+    poly = OR poly_dg poly_fill
+========================================================================
+
+
+operation group: 231/293
+    _EPTMPL262408 = SIZE poly -by 0.005
+========================================================================
+
+
+operation group: 232/293
+    LI_KO = OR KO_all_1 KO_all_2 LI_KO_1 LI_KO_2 licon_KO mcon_KO _EPTMPL262408
+========================================================================
+
+
+operation group: 233/293
+    LI_fill_area = NOT fill_area LI_KO
+========================================================================
+
+
+operation group: 234/293
+    LI_fillgen:L262412 = RECT_GEN -width 1.1 -length 1.1 -spacing 0.5 -offset 0 0 -inside_of layer LI_fill_area
+========================================================================
+
+
+operation group: 235/293
+    _EPTMPL262413 = OR mcon m1_dg via1 m1_fill_block m1_fill
+========================================================================
+
+
+operation group: 236/293
+    m1_KO_1 = SIZE _EPTMPL262413 -by 0.3
+========================================================================
+
+
+operation group: 237/293
+    m1_KO_2 = SIZE m1_block -by 0.14
+========================================================================
+
+
+operation group: 238/293
+    m1_KO = OR KO_all_1 KO_all_2 m1_KO_1 m1_KO_2
+========================================================================
+
+
+operation group: 239/293
+    m1_fill_area = NOT fill_area m1_KO
+========================================================================
+
+
+operation group: 240/293
+    m1_fillgen:L262419 = RECT_GEN -width 0.6 -length 0.6 -spacing 0.4 -offset 0.1 0.1 -inside_of layer m1_fill_area
+========================================================================
+
+
+operation group: 241/293
+    _EPTMPL262420 = OR via1 m2_dg via2 m2_fill_block m2_fill
+========================================================================
+
+
+operation group: 242/293
+    m2_KO_1 = SIZE _EPTMPL262420 -by 0.3
+========================================================================
+
+
+operation group: 243/293
+    m2_KO_2 = SIZE m2_block -by 0.14
+========================================================================
+
+
+operation group: 244/293
+    m2_KO = OR KO_all_1 KO_all_2 m2_KO_1 m2_KO_2
+========================================================================
+
+
+operation group: 245/293
+    m2_fill_area = NOT fill_area m2_KO
+========================================================================
+
+
+operation group: 246/293
+    m2_fillgen:L262426 = RECT_GEN -width 0.8 -length 0.8 -spacing 0.4 -offset 0.1 0.1 -inside_of layer m2_fill_area
+========================================================================
+
+
+operation group: 247/293
+    _EPTMPL262427 = OR via2 m3_dg via3 m3_fill_block
+========================================================================
+
+
+operation group: 248/293
+    m3_KO_1 = SIZE _EPTMPL262427 -by 0.5
+========================================================================
+
+
+operation group: 249/293
+    _EPTMPL262429 = OR m3_fill m3_block
+========================================================================
+
+
+operation group: 250/293
+    m3_KO_2 = SIZE _EPTMPL262429 -by 0.3
+========================================================================
+
+
+operation group: 251/293
+    m3_KO_3 = SIZE m3_block -by 0.14
+========================================================================
+
+
+operation group: 252/293
+    m3_KO_4 = SIZE capm -by 1.34
+========================================================================
+
+
+operation group: 253/293
+    m3_KO = OR KO_all_1 KO_all_2 m3_KO_1 m3_KO_2 m3_KO_3 m3_KO_4
+========================================================================
+
+
+operation group: 254/293
+    m3_fill_area = NOT fill_area m3_KO
+========================================================================
+
+
+operation group: 255/293
+    m3_fillgen:L262436 = RECT_GEN -width 1 -length 1 -spacing 0.75 -offset 0.5 0.25 -inside_of layer m3_fill_area
+========================================================================
+
+
+operation group: 256/293
+    _EPTMPL262437 = OR via3 m4_dg via4 m4_fill_block
+========================================================================
+
+
+operation group: 257/293
+    m4_KO_1 = SIZE _EPTMPL262437 -by 0.5
+========================================================================
+
+
+operation group: 258/293
+    _EPTMPL262439 = OR m4_fill m4_block
+========================================================================
+
+
+operation group: 259/293
+    m4_KO_2 = SIZE _EPTMPL262439 -by 0.3
+========================================================================
+
+
+operation group: 260/293
+    m4_KO_3 = SIZE m4_block -by 0.14
+========================================================================
+
+
+operation group: 261/293
+    m4_KO_4 = SIZE cap2m -by 1.34
+========================================================================
+
+
+operation group: 262/293
+    m4_KO = OR KO_all_1 KO_all_2 m4_KO_1 m4_KO_2 m4_KO_3 m4_KO_4
+========================================================================
+
+
+operation group: 263/293
+    m4_fill_area = NOT fill_area m4_KO
+========================================================================
+
+
+operation group: 264/293
+    m4_fillgen:L262446 = RECT_GEN -width 1 -length 1 -spacing 0.75 -offset 0.25 0.25 -inside_of layer m4_fill_area
+========================================================================
+
+
+operation group: 265/293
+    _EPTMPL262447 = OR via4 m5_dg m5_fill_block
+========================================================================
+
+
+operation group: 266/293
+    m5_KO_1 = SIZE _EPTMPL262447 -by 3
+========================================================================
+
+
+operation group: 267/293
+    m5_KO_2 = SIZE SEALID -by 1.6
+========================================================================
+
+
+operation group: 268/293
+    m5_KO_3 = EDGE_EXPAND areaid.ft -inside_by 1 -corner_fill
+========================================================================
+
+
+operation group: 269/293
+    _EPTMPL262451 = OR m5_fill m5_block
+========================================================================
+
+
+operation group: 270/293
+    m5_KO_4 = SIZE _EPTMPL262451 -by 1.6
+========================================================================
+
+
+operation group: 271/293
+    m5_KO_5 = SIZE m5_block -by 1.6
+========================================================================
+
+
+operation group: 272/293
+    m5_KO = OR m5_KO_1 m5_KO_2 m5_KO_3 m5_KO_4 m5_KO_5
+========================================================================
+
+
+operation group: 273/293
+    m5_fill_area = NOT fill_area m5_KO
+========================================================================
+
+
+operation group: 274/293
+    m5_fillgen_1 = RECT_GEN -width 5 -length 5 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area -maintain_spacing
+========================================================================
+
+
+operation group: 275/293
+    GEN_M5_$0_KO = SIZE m5_fillgen_1 -by 1.6
+========================================================================
+
+
+operation group: 276/293
+    m5_fill_area_2 = NOT m5_fill_area GEN_M5_$0_KO
+========================================================================
+
+
+operation group: 277/293
+    m5_fillgen_2 = RECT_GEN -width 5 -length 3.5 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_2 -maintain_spacing
+========================================================================
+
+
+operation group: 278/293
+    GEN_M5_$1_KO = SIZE m5_fillgen_2 -by 1.6
+========================================================================
+
+
+operation group: 279/293
+    m5_fill_area_3 = NOT m5_fill_area_2 GEN_M5_$1_KO
+========================================================================
+
+
+operation group: 280/293
+    m5_fillgen_3 = RECT_GEN -width 3.5 -length 5 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_3 -maintain_spacing
+========================================================================
+
+
+operation group: 281/293
+    GEN_M5_$2_KO = SIZE m5_fillgen_3 -by 1.6
+========================================================================
+
+
+operation group: 282/293
+    m5_fill_area_4 = NOT m5_fill_area_3 GEN_M5_$2_KO
+========================================================================
+
+
+operation group: 283/293
+    m5_fillgen_4 = RECT_GEN -width 5 -length 2 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_4 -maintain_spacing
+========================================================================
+
+
+operation group: 284/293
+    GEN_M5_$3_KO = SIZE m5_fillgen_4 -by 1.6
+========================================================================
+
+
+operation group: 285/293
+    m5_fill_area_5 = NOT m5_fill_area_4 GEN_M5_$3_KO
+========================================================================
+
+
+operation group: 286/293
+    m5_fillgen_5 = RECT_GEN -width 2.5 -length 2.5 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_5 -maintain_spacing
+========================================================================
+
+
+operation group: 287/293
+    GEN_M5_$4_KO = SIZE m5_fillgen_5 -by 1.6
+========================================================================
+
+
+operation group: 288/293
+    m5_fill_area_6 = NOT m5_fill_area_5 GEN_M5_$4_KO
+========================================================================
+
+
+operation group: 289/293
+    m5_fillgen_6 = RECT_GEN -width 2 -length 2 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_6 -maintain_spacing
+========================================================================
+
+
+operation group: 290/293
+    GEN_M5_$5_KO = SIZE m5_fillgen_6 -by 1.6
+========================================================================
+
+
+operation group: 291/293
+    m5_fill_area_7 = NOT m5_fill_area_6 GEN_M5_$5_KO
+========================================================================
+
+
+operation group: 292/293
+    m5_fillgen_7 = RECT_GEN -width 2 -length 2 -spacing 1.6 -offset 0.1 -inside_of layer m5_fill_area_7 -maintain_spacing
+========================================================================
+
+
+operation group: 293/293
+    m5_fillgen:L262478 = OR m5_fillgen_1 m5_fillgen_2 m5_fillgen_3 m5_fillgen_4 m5_fillgen_5 m5_fillgen_6 m5_fillgen_7
+========================================================================
+Completed execution after parsing the rules, as requested by the "-p" flag or "-get_rules" flag 
+
+
+Design rule check finished normally. Sat Aug  8 18:02:31 2026
+
+

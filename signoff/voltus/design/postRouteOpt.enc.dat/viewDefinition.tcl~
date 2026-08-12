@@ -1,0 +1,255 @@
+create_library_set -name LS_bc\
+   -timing\
+    [list /grid/tfo/EVAL_KITS/SOURCE/libs/gsclib090_v3.3/timing/fast.lib_ecsm\
+    /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/pll/libs/pll.lib\
+    /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/bufao.lib\
+    /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/pso_header.lib\
+    /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/pso_ring.lib]\
+   -si\
+    [list /grid/tfo/EVAL_KITS/SOURCE/libs/gsclib090_v3.3/celtic/gsclib090_0.9V_125C_SS.cdB]
+create_library_set -name LS_wc\
+   -timing\
+    [list /grid/tfo/EVAL_KITS/SOURCE/libs/gsclib090_v3.3/timing/slow.lib_ecsm\
+    /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/pll/libs/pll.lib\
+    /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/bufao.lib\
+    /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/pso_header.lib\
+    /grid/tfo/EVAL_KITS/USERS/bwareham/super_filter/lp_cells/libs/pso_ring.lib]\
+   -si\
+    [list /grid/tfo/EVAL_KITS/SOURCE/libs/gsclib090_v3.3/celtic/gsclib090_1.1V_0C_FF.cdB]
+create_op_cond -name OC_wc_virtual -library_file /grid/tfo/EVAL_KITS/SOURCE/libs/gsclib090_v3.3/timing/slow.lib_ecsm -P 1 -V 0.9 -T 125
+create_op_cond -name OC_bc_virtual -library_file /grid/tfo/EVAL_KITS/SOURCE/libs/gsclib090_v3.3/timing/fast.lib_ecsm -P 1 -V 1.1 -T 0
+create_op_cond -name OC_off_virtual -library_file /grid/tfo/EVAL_KITS/SOURCE/libs/gsclib090_v3.3/timing/slow.lib_ecsm -P 1 -V 0 -T 0
+create_rc_corner -name RC_bc_125\
+   -cap_table /grid/tfo/EVAL_KITS/SOURCE/libs/gpdk090_v4.6/soce/gpdk090.lef.extended.CapTbl\
+   -preRoute_res 1\
+   -postRoute_res 1\
+   -preRoute_cap 1\
+   -postRoute_cap 1\
+   -postRoute_xcap 1\
+   -preRoute_clkres 0\
+   -preRoute_clkcap 0\
+   -T 125\
+   -qx_tech_file /grid/tfo/EVAL_KITS/SOURCE/libs/gpdk090_v4.6/fireIce/qx/gpdk090_9l.tch
+create_rc_corner -name default_rc_corner\
+   -preRoute_res 1\
+   -postRoute_res 1\
+   -preRoute_cap 1\
+   -postRoute_cap 1\
+   -postRoute_xcap 1\
+   -preRoute_clkres 0\
+   -preRoute_clkcap 0
+create_rc_corner -name RC_wc_0\
+   -cap_table /grid/tfo/EVAL_KITS/SOURCE/libs/gpdk090_v4.6/soce/gpdk090.lef.extended.CapTbl\
+   -preRoute_res 1\
+   -postRoute_res 1\
+   -preRoute_cap 1\
+   -postRoute_cap 1\
+   -postRoute_xcap 1\
+   -preRoute_clkres 0\
+   -preRoute_clkcap 0\
+   -T 0\
+   -qx_tech_file /grid/tfo/EVAL_KITS/SOURCE/libs/gpdk090_v4.6/fireIce/qx/gpdk090_9l.tch
+create_rc_corner -name RC_bc_0\
+   -cap_table /grid/tfo/EVAL_KITS/SOURCE/libs/gpdk090_v4.6/soce/gpdk090.lef.extended.CapTbl\
+   -preRoute_res 1\
+   -postRoute_res 1\
+   -preRoute_cap 1\
+   -postRoute_cap 1\
+   -postRoute_xcap 1\
+   -preRoute_clkres 0\
+   -preRoute_clkcap 0\
+   -T 0\
+   -qx_tech_file /grid/tfo/EVAL_KITS/SOURCE/libs/gpdk090_v4.6/fireIce/qx/gpdk090_9l.tch
+create_rc_corner -name RC_wc_125\
+   -cap_table /grid/tfo/EVAL_KITS/SOURCE/libs/gpdk090_v4.6/soce/gpdk090.lef.extended.CapTbl\
+   -preRoute_res 1\
+   -postRoute_res 1\
+   -preRoute_cap 1\
+   -postRoute_cap 1\
+   -postRoute_xcap 1\
+   -preRoute_clkres 0\
+   -preRoute_clkcap 0\
+   -T 125\
+   -qx_tech_file /grid/tfo/EVAL_KITS/SOURCE/libs/gpdk090_v4.6/fireIce/qx/gpdk090_9l.tch
+create_delay_corner -name AV_wc_off_dc\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_wc_virtual
+update_delay_corner -name AV_wc_off_dc -power_domain PD_external\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_off_virtual
+update_delay_corner -name AV_wc_off_dc -power_domain PD_ring\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_off_virtual
+update_delay_corner -name AV_wc_off_dc -power_domain PD_column\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_off_virtual
+update_delay_corner -name AV_wc_off_dc -power_domain PD_AO\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_wc_virtual
+create_delay_corner -name AV_bc_off_dc\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond OC_bc_virtual
+update_delay_corner -name AV_bc_off_dc -power_domain PD_external\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_off_virtual
+update_delay_corner -name AV_bc_off_dc -power_domain PD_ring\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_off_virtual
+update_delay_corner -name AV_bc_off_dc -power_domain PD_column\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_off_virtual
+update_delay_corner -name AV_bc_off_dc -power_domain PD_AO\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond OC_bc_virtual
+create_delay_corner -name DC_wc_125\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_wc_virtual\
+   -rc_corner RC_wc_125
+update_delay_corner -name DC_wc_125 -power_domain PD_external\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond slow
+update_delay_corner -name DC_wc_125 -power_domain PD_ring\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond slow
+update_delay_corner -name DC_wc_125 -power_domain PD_column\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond slow
+update_delay_corner -name DC_wc_125 -power_domain PD_AO\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond slow
+create_delay_corner -name DC_wc_0\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_wc_virtual\
+   -rc_corner RC_wc_0
+update_delay_corner -name DC_wc_0 -power_domain PD_external\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond slow
+update_delay_corner -name DC_wc_0 -power_domain PD_ring\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond slow
+update_delay_corner -name DC_wc_0 -power_domain PD_column\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond slow
+update_delay_corner -name DC_wc_0 -power_domain PD_AO\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond slow
+create_delay_corner -name AV_bc_on_dc\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond OC_bc_virtual
+update_delay_corner -name AV_bc_on_dc -power_domain PD_external\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond OC_bc_virtual
+update_delay_corner -name AV_bc_on_dc -power_domain PD_ring\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond OC_bc_virtual
+update_delay_corner -name AV_bc_on_dc -power_domain PD_column\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond OC_bc_virtual
+update_delay_corner -name AV_bc_on_dc -power_domain PD_AO\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond OC_bc_virtual
+create_delay_corner -name DC_bc_0\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond OC_bc_virtual\
+   -rc_corner RC_bc_0
+update_delay_corner -name DC_bc_0 -power_domain PD_external\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond fast
+update_delay_corner -name DC_bc_0 -power_domain PD_ring\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond fast
+update_delay_corner -name DC_bc_0 -power_domain PD_column\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond fast
+update_delay_corner -name DC_bc_0 -power_domain PD_AO\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond fast
+create_delay_corner -name AV_wc_on_dc\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_wc_virtual
+update_delay_corner -name AV_wc_on_dc -power_domain PD_external\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_wc_virtual
+update_delay_corner -name AV_wc_on_dc -power_domain PD_ring\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_wc_virtual
+update_delay_corner -name AV_wc_on_dc -power_domain PD_column\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_wc_virtual
+update_delay_corner -name AV_wc_on_dc -power_domain PD_AO\
+   -library_set LS_wc\
+   -opcond_library slow\
+   -opcond OC_wc_virtual
+create_delay_corner -name DC_bc_125\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond OC_bc_virtual\
+   -rc_corner RC_bc_125
+update_delay_corner -name DC_bc_125 -power_domain PD_external\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond fast
+update_delay_corner -name DC_bc_125 -power_domain PD_ring\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond fast
+update_delay_corner -name DC_bc_125 -power_domain PD_column\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond fast
+update_delay_corner -name DC_bc_125 -power_domain PD_AO\
+   -library_set LS_bc\
+   -opcond_library fast\
+   -opcond fast
+create_constraint_mode -name CM_base\
+   -sdc_files\
+    [list ../sdc/base.sdc]
+create_constraint_mode -name PM_off\
+   -sdc_files\
+    [list ../sdc/base.sdc]
+create_constraint_mode -name PM_on\
+   -sdc_files\
+    [list ../sdc/base.sdc]
+create_analysis_view -name AV_bc_off -constraint_mode PM_off -delay_corner AV_bc_off_dc
+create_analysis_view -name AV_bc_on -constraint_mode PM_on -delay_corner AV_bc_on_dc
+create_analysis_view -name AV_wc_0 -constraint_mode CM_base -delay_corner DC_wc_0
+create_analysis_view -name AV_wc_125 -constraint_mode CM_base -delay_corner DC_wc_125
+create_analysis_view -name AV_bc_0 -constraint_mode CM_base -delay_corner DC_bc_0
+create_analysis_view -name AV_wc_off -constraint_mode PM_off -delay_corner AV_wc_off_dc
+create_analysis_view -name AV_wc_on -constraint_mode PM_on -delay_corner AV_wc_on_dc
+create_analysis_view -name AV_bc_125 -constraint_mode CM_base -delay_corner DC_bc_125
+set_analysis_view -setup [list AV_wc_0 AV_wc_125 AV_bc_0 AV_bc_125] -hold [list AV_wc_0 AV_wc_125 AV_bc_0 AV_bc_125]

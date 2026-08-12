@@ -1,0 +1,169 @@
+set_cpf_version 1.1
+set_hierarchy_separator /
+
+set wc [subst { ../data/libs/slow.lib_ecsm \
+                ../data/libs/pll.lib \
+                ../data/libs/bufao.lib \
+                ../data/libs/pso_header.lib \
+                ../data/libs/pso_ring.lib } ]
+
+set bc [subst { ../data/libs/fast.lib_ecsm \
+                ../data/libs/pll.lib \
+                ../data/libs/bufao.lib \
+                ../data/libs/pso_header.lib \
+                ../data/libs/pso_ring.lib } ]
+
+
+define_library_set -name LS_wc \
+     -libraries $wc
+
+define_library_set -name LS_bc \
+     -libraries $bc
+
+# Define LP cells
+define_isolation_cell -cells AND2X8 \
+        -power VDD \
+        -ground VSS \
+        -enable B  \
+        -valid_location to \
+        -non_dedicated
+
+# Define always on cell
+define_always_on_cell -cells {BUFAO} \
+                         -power_switchable VDD \
+                         -power GVDD \
+			 -ground VSS
+
+# Define PSO cells here
+define_power_switch_cell -cells "HEADER_SWITCH" \
+        -stage_1_enable NSLEEPIN \
+        -stage_1_output NSLEEPOUT \
+        -type header \
+        -power TVDD \
+        -power_switchable VDD 
+
+define_power_switch_cell -cells "RING_SWITCH" \
+        -stage_1_enable NSLEEPIN \
+        -stage_1_output NSLEEPOUT \
+        -type header \
+        -power TVDD \
+        -power_switchable VDD 
+
+set_design super_filter
+
+#####################################################################
+# Define the power/gnd nets in the design.
+#####################################################################
+
+create_ground_nets -nets VSS
+create_power_nets -nets VDD_external   -voltage 0.9 
+create_power_nets -nets VDD_ring       -voltage 0.9  -internal
+create_power_nets -nets VDD_column     -voltage 0.9  -internal
+create_power_nets -nets VDD_AO         -voltage 0.9
+
+# Define the nominal conditions
+create_nominal_condition -name NC_wc  -voltage 0.9
+update_nominal_condition -name NC_wc  -library_set LS_wc
+create_nominal_condition -name NC_off  -voltage 0.0
+
+
+# Define the power domains and assign the power/gnd nets that were just created
+
+# note: for externally controlled switchable domains that do not have a control signal:
+#   1) do not specify -external_contolled_shutoff -shutoff_condition in the create_power_domain
+#   2) do create a mode where the domain is off
+# that should be sufficient.
+
+create_power_domain -name PD_AO -default
+update_power_domain -name PD_AO -primary_power_net VDD_AO -primary_ground_net VSS
+
+create_power_domain -name PD_external -instances "external" 
+update_power_domain -name PD_external -primary_power_net VDD_external -primary_ground_net VSS
+
+create_power_domain -name PD_ring -instances "ring" -shutoff_condition shutdown -base_domains PD_AO
+update_power_domain -name PD_ring -primary_power_net VDD_ring -primary_ground_net VSS
+
+create_power_domain -name PD_column -instances "column" -shutoff_condition shutdown -base_domains PD_AO
+update_power_domain -name PD_column -primary_power_net VDD_column -primary_ground_net VSS
+
+
+# Let's keep it simple. There are two power modes: on and off
+# We'll shutdown external, ring and column off at the same time.
+# AO will always be on.
+
+create_power_mode \
+  -name PM_on \
+  -domain_conditions " \
+    PD_AO@NC_wc \
+    PD_external@NC_wc \
+    PD_ring@NC_wc \
+    PD_column@NC_wc " \
+ -default
+
+update_power_mode \
+  -name PM_on \
+  -sdc_files { ../design/base.sdc }
+
+create_power_mode \
+  -name PM_off \
+  -domain_conditions " \
+    PD_AO@NC_wc \
+    PD_external@NC_off \
+    PD_ring@NC_off \
+    PD_column@NC_off "
+
+update_power_mode \
+  -name PM_off \
+  -sdc_files { ../design/base.sdc }
+
+
+# isolation rule
+
+create_isolation_rule -name ISO_RULE \
+   -isolation_condition {isolate} \
+   -from {PD_external PD_column PD_ring} -to PD_AO \
+   -isolation_output low
+update_isolation_rules -names ISO_RULE \
+   -location to \
+   -cells {AND2X8} \
+   -prefix ISO_RULE
+
+create_power_switch_rule -name PSO_RULE1 -domain PD_ring -external_power_net VDD_AO
+update_power_switch_rule -name PSO_RULE1 -enable_condition_1 !shutdown \
+                -cells {RING_SWITCH} -prefix PSO_RING_
+
+create_power_switch_rule -name PSO_RULE2 -domain PD_column -external_power_net VDD_AO
+update_power_switch_rule -name PSO_RULE2 -enable_condition_1 !shutdown \
+                -cells {HEADER_SWITCH} -prefix PSO_COLUMN_
+
+# define operating corners and analysis views for EDI
+create_operating_corner -name OC_wc   -voltage 0.9 -library_set LS_wc -temperature 125 -process 1
+create_operating_corner -name OC_bc   -voltage 1.1 -library_set LS_bc -temperature 0   -process 1
+create_operating_corner -name OC_off  -voltage 0.0 -library_set LS_wc -temperature 0   -process 1
+
+
+create_analysis_view -name AV_wc_on -mode PM_on \
+   -domain_corners {PD_external@OC_wc \
+                    PD_ring@OC_wc \
+                    PD_column@OC_wc \
+                    PD_AO@OC_wc }
+
+create_analysis_view -name AV_wc_off -mode PM_off \
+   -domain_corners {PD_external@OC_off \
+                    PD_ring@OC_off \
+                    PD_column@OC_off \
+                    PD_AO@OC_wc }
+
+create_analysis_view -name AV_bc_on -mode PM_on \
+   -domain_corners {PD_external@OC_bc \
+                    PD_ring@OC_bc \
+                    PD_column@OC_bc \
+                    PD_AO@OC_bc }
+
+create_analysis_view -name AV_bc_off -mode PM_off \
+   -domain_corners {PD_external@OC_off \
+                    PD_ring@OC_off \
+                    PD_column@OC_off \
+                    PD_AO@OC_bc }
+
+end_design

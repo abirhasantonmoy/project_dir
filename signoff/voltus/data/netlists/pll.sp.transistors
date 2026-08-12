@@ -1,0 +1,26 @@
+Transistors Types :
+		gpdk090_nmos1v                115
+		gpdk090_pmos1v                115
+Bulk Connnections : 
+	gpdk090_nmos1v
+		VSS                           115 	81
+	gpdk090_pmos1v
+		VDD                           115 	97
+Transistors Length : 
+	gpdk090_nmos1v
+		0.1U                          115
+	gpdk090_pmos1v
+		0.1U                          115
+Transistors Width : 
+	gpdk090_nmos1v
+		0.24U                         45
+		0.34U                         6
+		0.43U                         43
+		0.495U                        6
+		0.49U                         15
+	gpdk090_pmos1v
+		0.36U                         45
+		0.52U                         6
+		0.65U                         43
+		0.745U                        12
+		0.74U                         9

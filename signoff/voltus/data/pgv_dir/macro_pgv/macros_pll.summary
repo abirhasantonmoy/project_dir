@@ -1,0 +1,98 @@
+
+==============================================================================
+Library path name:		macro_pgv/
+Library name:			macros_pll
+Hierarchical library:		NO
+User login:			rosel
+Date:				2015-Jul-22 16:16:09 (2015-Jul-22 23:16:09 GMT)
+ToolIdentifier: 		LIBGEN
+Application version: 		voltus_libGen Version v15.11-s048_1 (06/05/2015 01:35:46)
+Number of cells in library:	1
+==============================================================================
+Abbreviations:  O (Obstruction), G (GreyBox)
+                P (EARLY Powergrid),
+                D (EM Powergrid),
+                C (IR Powergrid)
+
+Abbrevations    IPK (Ipeak current), ACT (Activity Average current),
+for dynamic     SPA (SPA current), AVG (Tallied Average),
+tap current:    PEK (Tallied Peak), RMS (Tallied RMS),
+                TIA (Tallied Interval Average),
+                TIP (Tallied Interval Peak), TIR (Tallied Interval RMS),
+                TDA (Timing Derived interval Average),
+                TDP (Timing Derived interval Peak),
+                PIA (Tallied Interval Average from PowerMeter),
+                PIP (Tallied Interval Peak from PowerMeter),
+                PIR (Tallied Interval RSM from PowerMeter),
+                LIA (Tallied Interval Average from Lightning),
+                LIP (Tallied Interval Peak from Lightning),
+                LIR (Tallied Interval RMS from Lightning)
+
+Cell: pll                 Type: MACRO           EFT Views: O  G   PGS views:  P  7/7  D  2/7  C  2/7   DTC views:  -/-   PGT views:  -/- 
+Date Created: 2015-Jul-22 16:16:09 (2015-Jul-22 23:16:09 GMT)
+Last Modified: 2015-Jul-22 16:16:44 (2015-Jul-22 23:16:44 GMT)
+Bounding Box: (0, 0) - (800000, 400000)
+Real Bounding Box: (0, 0) - (800000, 400000)
+Origin: (0, 0)
+Foreign: (0, 0)
+Total power-net capacitance : 8.46156e-14   
+Total ground-net capacitance : 8.46156e-14   
+Total power-net internal-load : 2.20974e-13   
+Total ground-net internal-load : 2.20974e-13   
+Total power-net current : 1.30507e-05   
+Total ground-net current : -1.30507e-05  
+Temperature: 25            
+Technology: gpdk090       
+md5sum of techfile: fe28e1ed2fb76de4e79c1ca06fa6ce94
+Total leakage power: 2.90597e-06   
+Layers containing obstructions: METAL_1, METAL_2, METAL_3, METAL_4, METAL_5
+Number of Pins: 7
+  Pin Name        Net Name        Direction       Type            Library Layers
+    reset         reset           INPUT           SIGNAL          METAL_2
+    control1      control1        INPUT           SIGNAL          METAL_2
+    control2      control2        INPUT           SIGNAL          METAL_2
+    ref_clk       ref_clk         INPUT           SIGNAL          METAL_3
+    pll_clk       pll_clk         OUTPUT          SIGNAL          METAL_3
+    VSS           VSS             INOUT           GROUND          METAL_6
+    VDD           VDD             INOUT           POWER           METAL_6
+
+PowerGrid Views
+
+  Net: reset           Supply Type: SIGNAL          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 1 / 1
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               1 / - (-)                                          METAL_2
+
+  Net: control1        Supply Type: SIGNAL          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 1 / 1
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               1 / - (-)                                          METAL_2
+
+  Net: control2        Supply Type: SIGNAL          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 1 / 1
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               1 / - (-)                                          METAL_2
+
+  Net: ref_clk         Supply Type: SIGNAL          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 1 / 1
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               1 / - (-)                                          METAL_3
+
+  Net: pll_clk         Supply Type: SIGNAL          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 1 / 1
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               1 / - (-)                                          METAL_3
+
+  Net: VSS             Supply Type: GROUND          Supply Voltage: 0.0000  
+			Number of partitions Promoted / Internal: 2 / 2
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               2 / - (-)                                          METAL_6
+      EM                 352             81 / -1.30507e-05 (-)                              SOURCE_DRAIN, CONT, METAL_1, VIA_1, METAL_2, VIA_2, METAL_3, VIA_3, METAL_4, VIA_4, METAL_5, VIA_5, METAL_6
+      IR                 3               81 / -1.30507e-05 (-)                              REDUCED
+
+  Net: VDD             Supply Type: POWER           Supply Voltage: 0.9000  
+			Number of partitions Promoted / Internal: 2 / 2
+    View                 Resistors       Taps / Total Current (Total Worstcase Current )    Library Layers
+      EARLY              0               2 / - (-)                                          METAL_6
+      EM                 890             103 / 1.30507e-05 (-)                              SOURCE_DRAIN, CONT, METAL_1, VIA_1, METAL_2, VIA_2, METAL_3, VIA_3, METAL_4, VIA_4, METAL_5, VIA_5, METAL_6
+      IR                 195             103 / 1.30507e-05 (-)                              REDUCED

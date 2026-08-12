@@ -1,0 +1,33 @@
+{
+
+  "queues": {
+    "large": {
+      "mb_per_slot": 240000,
+      "cpus_per_slot": 8
+    },
+    "medium": {
+      "mb_per_slot": 120000,
+      "cpus_per_slot": 4
+    },
+    "small": {
+      "mb_per_slot": 60000,
+      "cpus_per_slot": 2
+    },
+   "default": {
+      "mb_per_slot": 30000,
+      "cpus_per_slot": 1
+    }
+  },
+
+
+  "resources": [
+    {
+        "type": "ssh",
+        "host": "localhost",
+        "runs": 1,
+        "slots": 1,
+        "queue": "large"
+    }
+  ]
+
+}

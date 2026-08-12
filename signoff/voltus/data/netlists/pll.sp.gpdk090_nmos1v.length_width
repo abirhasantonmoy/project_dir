@@ -1,0 +1,6 @@
+MODEL=gpdk090_nmos1v
+l=0.1Uu w=0.24Uu	45
+l=0.1Uu w=0.34Uu	6
+l=0.1Uu w=0.43Uu	43
+l=0.1Uu w=0.495Uu	6
+l=0.1Uu w=0.49Uu	15

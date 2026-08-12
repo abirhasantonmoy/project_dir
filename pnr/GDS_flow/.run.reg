@@ -1,0 +1,16 @@
+# This Pegasus GUI File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to Pegasus GUI Tools malfunction.
+# 
+"Pegasus Job Mode" internal none drc
+"Rule File" input text /pdk/sky130_release_0.1.0/Sky130_FILLGEN/fillgen.v08.pvl
+"Layout GDSII" input none /pnr_training/WORK_BATCH1/tonmoy_30/FINAL_PROJECT/pnr/pnr_test/GDS_flow/../outputs/picosoc.gds
+"DRC Summary" output text /pnr_training/WORK_BATCH1/tonmoy_30/FINAL_PROJECT/pnr/pnr_test/GDS_flow/fill.sum
+"Run Directory" internal none /pnr_training/WORK_BATCH1/tonmoy_30/FINAL_PROJECT/pnr/pnr_test/GDS_flow/
+"UI Data" internal none ENABLED
+"Pegasus Mode Info" internal none DEODJPIJIPHIBGJLFOPEBHFOEAHPIJEC
+"Report MaxResults" internal none all
+"Pegasus Version" internal none 22.13-s008
+"Binary Name" internal none Pegasus
+"Pegasus Build Date" internal none "Wed Dec 7 16:06:21 PST 2022"
+"Pegasus Job Time" internal none 1786190551

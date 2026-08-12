@@ -1,0 +1,1 @@
+setvar keep_debug_files true

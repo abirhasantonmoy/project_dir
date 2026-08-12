@@ -1,0 +1,193 @@
+VERSION 5.6 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+
+MACRO DECAP1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DECAP1 0 0 ;
+  SIZE 0.29 BY 2.61 ;
+  SYMMETRY X Y ;
+  SITE gsclib090site ;
+  PIN VSS
+    DIRECTION INPUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 -0.18 0.29 0.18 ;
+    END
+  END VSS
+  PIN VDD
+    DIRECTION INPUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 2.43 0.29 2.79 ;
+    END
+  END VDD
+END DECAP1
+
+MACRO DECAP2
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DECAP2 0 0 ;
+  SIZE 0.58 BY 2.61 ;
+  SYMMETRY X Y ;
+  SITE gsclib090site ;
+  PIN VDD
+    DIRECTION INPUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 2.43 0.58 2.79 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INPUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 -0.18 0.58 0.18 ;
+    END
+  END VSS
+END DECAP2
+
+MACRO DECAP64
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DECAP64 0 0 ;
+  SIZE 18.56 BY 2.61 ;
+  SYMMETRY X Y ;
+  SITE gsclib090site ;
+  PIN VDD
+    DIRECTION INPUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 2.43 18.56 2.79 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INPUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 -0.18 18.56 0.18 ;
+    END
+  END VSS
+END DECAP64
+
+MACRO DECAP8
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DECAP8 0 0 ;
+  SIZE 2.32 BY 2.61 ;
+  SYMMETRY X Y ;
+  SITE gsclib090site ;
+  PIN VDD
+    DIRECTION INPUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 2.43 2.32 2.79 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INPUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 -0.18 2.32 0.18 ;
+    END
+  END VSS
+END DECAP8
+
+MACRO DECAP16
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DECAP16 0 0 ;
+  SIZE 4.64 BY 2.61 ;
+  SYMMETRY X Y ;
+  SITE gsclib090site ;
+  PIN VDD
+    DIRECTION INPUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 2.43 4.64 2.79 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INPUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 -0.18 4.64 0.18 ;
+    END
+  END VSS
+END DECAP16
+
+MACRO DECAP4
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DECAP4 0 0 ;
+  SIZE 1.16 BY 2.61 ;
+  SYMMETRY X Y ;
+  SITE gsclib090site ;
+  PIN VDD
+    DIRECTION INPUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 2.43 1.16 2.79 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INPUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 -0.18 1.16 0.18 ;
+    END
+  END VSS
+END DECAP4
+
+MACRO DECAP32
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DECAP32 0 0 ;
+  SIZE 9.28 BY 2.61 ;
+  SYMMETRY X Y ;
+  SITE gsclib090site ;
+  PIN VDD
+    DIRECTION INPUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 2.43 9.28 2.79 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INPUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER Metal1 ;
+        RECT 0 -0.18 9.28 0.18 ;
+    END
+  END VSS
+END DECAP32
+

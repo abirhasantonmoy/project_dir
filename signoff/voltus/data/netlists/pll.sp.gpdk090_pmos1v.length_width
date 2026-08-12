@@ -1,0 +1,6 @@
+MODEL=gpdk090_pmos1v
+l=0.1Uu w=0.36Uu	45
+l=0.1Uu w=0.52Uu	6
+l=0.1Uu w=0.65Uu	43
+l=0.1Uu w=0.745Uu	12
+l=0.1Uu w=0.74Uu	9

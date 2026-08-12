@@ -1,0 +1,77 @@
+
+** INFO:  (VOLTUS_LGEN-3449): Layer(s) CSUBSTRATE, SOURCE_DRAIN defined in
+technology file are neither present in lefdef layer map nor in gds layer
+map files.
+
+*** Command file: /tmp/tempus_tmpdir_9085_reH3GE/voltus_libgen_pll_9085.cmd ***
+input_type pr_lef
+setvar output_directory_path macro_pgv/
+setvar generate_port_powerview true
+setvar library_name macros_pll
+setvar tech_file /grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/qrc/gpdk090_9l.tch
+include /grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/voltus/lefdef.layermap
+generic_power_names 0.9 {VDD}
+generic_ground_names 0.0 {VSS}
+spice_model_file /grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/netlists/spectre_load.sp
+current_region_default CONT 1uA
+setvar device_recognition_required false
+netlist_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/netlists/pll.sp}
+gds_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/gds/pll.gds}
+include /grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/voltus/gds.layermap
+cell_list {pll}
+detailed_dynamic_powerview_cell_list {pll}
+setvar generate_detailed_powerview true
+setvar generate_collapsed_powerview true
+setvar default_frequency 200e+06
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/gsclib090_tech.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/buf_ao.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/decap.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/gsclib090_macro.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pso_header.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pso_ring.lef}
+lef_file_list {/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pll.lef}
+
+***End of command file.***
+Started PGV Library Generator at 16:16:07 07/22/2015
+
+** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+	Mode: allcells 
+	Capacitance: simulation_based 
+	Current Distribution: current_region 
+	Grid Port Definition: LEF 
+	Grid Current Sinks: CONT 
+	Power Gate: no
+
+** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/gsclib090_tech.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/buf_ao.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/decap.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/gsclib090_macro.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pso_header.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pso_ring.lef
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/lef/pll.lef
+
+** INFO:  (VOLTUS_LGEN-3597): Processing GDS files: 
+/grid/tfo/vol57/rosel/Training_Dev/EPS_RAK/2nd/voltus_rak_151/data/gds/pll.gds
+
+** INFO:  (VOLTUS_LGEN-3258): Extracting pll, 0 more cells to extract.
+
+** WARN:  (VOLTUS_LGEN-3591): Coordinates in spice netlist do not match the
+coordinates in the layout. This may result in improper current taps
+creation. Check the coordinates in spice netlist and set
+-spice_subckts_xyscaling option in set_pg_library_mode command.
+
+** WARN:  (VOLTUS_LGEN-3591): Coordinates in spice netlist do not match the
+coordinates in the layout. This may result in improper current taps
+creation. Check the coordinates in spice netlist and set
+-spice_subckts_xyscaling option in set_pg_library_mode command.
+
+** INFO:  (VOLTUS_LGEN-3265): 
+Power Grid View Generation Statistics:
+        # Total number of cells: 1 
+        # EARLY view created: 1 (100%)
+        # IR view created: 1 (100%)
+        # EM view created: 1 (100%)
+
+Finished PGV Library Generator at 16:16:45 07/22/2015 (cpu=0:00:03, real=0:00:38, peak mem=461.36MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:04:29, real=0:05:41, mem=345.19MB)

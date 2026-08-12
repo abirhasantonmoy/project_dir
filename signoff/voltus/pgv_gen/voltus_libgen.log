@@ -1,0 +1,198 @@
+
+*** Command file: /tmp/ssv_tmpdir_6116_f357054d-dbae-4476-a206-d24c04484afc_X3fZDm/voltus_libgen_6116.cmd ***
+input_type pr_techonly
+setvar process_sub_conducting_layers true
+setvar output_directory_path tech_pgv
+setvar generate_port_powerview true
+setvar library_name techonly
+setvar tech_file /pdk/sky130_release_0.1.0/quantus/extraction/typical/qrcTechFile
+include /pdk/sky130_release_0.1.0/quantus/extraction/typical/layer_setup
+generic_power_names 0.9 {VDD}
+generic_power_names 0.9 {VDDG}
+generic_power_names 0.9 {TVDD}
+generic_ground_names 0.0 {VSS}
+cell_decap_area {*} 0.01
+port_power_gate cell RING_SWITCH supply TVDD switched VDD ron 750 idsat 0.5 ileak 4.0e-8
+port_power_gate cell HEADER_SWITCH supply TVDD switched VDD ron 750 idsat 0.5 ileak 4.0e-8
+filler_cell_list	{ \
+	FILL8\
+	FILL64\
+	FILL4\
+	FILL32\
+	FILL2\
+	FILL16\
+	FILL1\
+}
+decap_cell_list	{ \
+	DECAP8\
+	DECAP64\
+	DECAP4\
+	DECAP32\
+	DECAP2\
+	DECAP16\
+	DECAP1\
+}
+cell_list {*}
+detailed_powerview_cell_list {*}
+cell_decap_file /pnr_training/WORK_BATCH1/REFERENCE/voltus_rak_2313/data/voltus/decap.cmd
+setvar default_frequency 200e+06
+lef_file_list {/pdk/sky130_scl_9T_0.1.2/sky130_scl_9T_tech/lef/sky130_scl_9T.tlef}
+lef_file_list {/pdk/sky130_scl_9T_0.1.2/sky130_scl_9T_tech/lef/sky130_scl_9T_phyCells.lef}
+lef_file_list {/pdk/sky130_scl_9T_0.1.2/sky130_scl_9T/lef/sky130_scl_9T.lef}
+lef_file_list {/pdk/sky130_scl_9T_0.1.2/sky130_scl_9T_LP/lef/sky130_scl_9T_LP.lef}
+lef_file_list {/pdk/sky130_scl_9T_0.1.2/sky130_scl_9T_HS/lef/sky130_scl_9T_HS.lef}
+
+***End of command file.***
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=FOX""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=diff""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=diff""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=diff""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=diff""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=diff""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=diff""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=diff""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=poly""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=poly""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=poly""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=poly""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=poly""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=poly""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=poly""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=li""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=metal1""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=metal2""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=metal3""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=metal4""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_layer=metal5""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_cont=licon""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_cont=licon_diff""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_cont=mcon""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_cont=via1""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_cont=via2""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_cont=via3""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "pro_cont=via4""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"unknown command "delete_layer=isolated_tap""
+
+
+** ERROR: (VOLTUS_LGEN-3228): The command interpreter reported the
+following error message:
+"29 errors were found while processing the file
+/pdk/sky130_release_0.1.0/quantus/extraction/typical/layer_setup"
+
+
+Session cannot continue due to errors while processing command file.

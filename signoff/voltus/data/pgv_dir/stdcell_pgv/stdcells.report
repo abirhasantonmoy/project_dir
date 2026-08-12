@@ -1,0 +1,2542 @@
+
+==============================================================================
+Library path name:		stdcell_pgv
+Library name:			stdcells
+Hierarchical library:		NO
+User login:			rosel
+Date:				2015-Jul-22 16:11:26 (2015-Jul-22 23:11:26 GMT)
+ToolIdentifier: 		LIBGEN
+Application version: 		voltus_libGen Version v15.11-s048_1 (06/05/2015 01:35:46)
+Number of cells in library:	488
+==============================================================================
+Cell                PowerNets       Capacitance      PowerGrid Views
+---------------------------------------------------------------------------------------------------------------------|
+
+FILL1 
+                    VSS(0.0000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILL16 
+                    VDD(0.9000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILL2 
+                    VDD(0.9000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILL32 
+                    VDD(0.9000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILL4 
+                    VDD(0.9000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILL64 
+                    VDD(0.9000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILL8 
+                    VDD(0.9000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     0.0e+00          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ACHCONX2 
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDFHX1 
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDFHX2 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDFHX4 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDFHXL 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDFX1 
+                    VSS(0.0000)     9.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDFX2 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDFX4 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDFXL 
+                    VSS(0.0000)     8.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDHX1 
+                    VSS(0.0000)     7.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDHX2 
+                    VSS(0.0000)     8.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDHX4 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+ADDHXL 
+                    VSS(0.0000)     6.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND2X1 
+                    VSS(0.0000)     3.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND2X2 
+                    VSS(0.0000)     3.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND2X4 
+                    VSS(0.0000)     7.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND2X6 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND2X8 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND2XL 
+                    VSS(0.0000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND3X1 
+                    VSS(0.0000)     3.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND3X2 
+                    VSS(0.0000)     4.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND3X4 
+                    VSS(0.0000)     8.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND3X6 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND3X8 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND3XL 
+                    VSS(0.0000)     3.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND4X1 
+                    VSS(0.0000)     4.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND4X2 
+                    VSS(0.0000)     5.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND4X4 
+                    VSS(0.0000)     9.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND4X6 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND4X8 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AND4XL 
+                    VSS(0.0000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AO21X1 
+                    VSS(0.0000)     3.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AO21X2 
+                    VSS(0.0000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AO21X4 
+                    VSS(0.0000)     7.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AO21XL 
+                    VSS(0.0000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AO22X1 
+                    VSS(0.0000)     3.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AO22X2 
+                    VSS(0.0000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AO22X4 
+                    VSS(0.0000)     8.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AO22XL 
+                    VSS(0.0000)     3.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI211X1 
+                    VSS(0.0000)     4.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI211X2 
+                    VSS(0.0000)     7.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI211X4 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI211XL 
+                    VSS(0.0000)     2.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI21X1 
+                    VSS(0.0000)     3.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI21X2 
+                    VDD(0.9000)     6.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     6.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI21X4 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI21XL 
+                    VSS(0.0000)     1.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI221X1 
+                    VSS(0.0000)     4.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI221X2 
+                    VSS(0.0000)     9.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI221X4 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI221XL 
+                    VSS(0.0000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI222X1 
+                    VSS(0.0000)     5.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI222X2 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI222X4 
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI222XL 
+                    VSS(0.0000)     3.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI22X1 
+                    VSS(0.0000)     4.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI22X2 
+                    VSS(0.0000)     8.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI22X4 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI22XL 
+                    VSS(0.0000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI2BB1X1 
+                    VSS(0.0000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI2BB1X2 
+                    VSS(0.0000)     4.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI2BB1X4 
+                    VSS(0.0000)     7.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI2BB1XL 
+                    VSS(0.0000)     2.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI2BB2X1 
+                    VSS(0.0000)     5.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI2BB2X2 
+                    VSS(0.0000)     7.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI2BB2X4 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI2BB2XL 
+                    VSS(0.0000)     3.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI31X1 
+                    VSS(0.0000)     4.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI31X2 
+                    VSS(0.0000)     8.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI31X4 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI31XL 
+                    VSS(0.0000)     2.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI32X1 
+                    VSS(0.0000)     5.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI32X2 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI32X4 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI32XL 
+                    VSS(0.0000)     2.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI33X1 
+                    VSS(0.0000)     5.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI33X2 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI33X4 
+                    VSS(0.0000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+AOI33XL 
+                    VSS(0.0000)     3.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+BMXIX2 
+                    VSS(0.0000)     9.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+BMXIX4 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+BUFX12 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+BUFX16 
+                    VSS(0.0000)     2.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+BUFX2 
+                    VSS(0.0000)     3.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+BUFX20 
+                    VSS(0.0000)     3.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+BUFX3 
+                    VSS(0.0000)     5.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+BUFX4 
+                    VSS(0.0000)     6.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+BUFX6 
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+BUFX8 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKAND2X12 
+                    VSS(0.0000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKAND2X2 
+                    VSS(0.0000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKAND2X3 
+                    VSS(0.0000)     6.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKAND2X4 
+                    VSS(0.0000)     7.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKAND2X6 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKAND2X8 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUFX12 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUFX16 
+                    VSS(0.0000)     2.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUFX2 
+                    VSS(0.0000)     3.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUFX20 
+                    VSS(0.0000)     3.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUFX3 
+                    VSS(0.0000)     5.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUFX4 
+                    VSS(0.0000)     6.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUFX6 
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUFX8 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKINVX1 
+                    VSS(0.0000)     1.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKINVX12 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKINVX16 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKINVX2 
+                    VSS(0.0000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKINVX20 
+                    VSS(0.0000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKINVX3 
+                    VSS(0.0000)     3.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKINVX4 
+                    VSS(0.0000)     4.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKINVX6 
+                    VSS(0.0000)     7.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKINVX8 
+                    VSS(0.0000)     9.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKMX2X12 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKMX2X2 
+                    VSS(0.0000)     4.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKMX2X3 
+                    VSS(0.0000)     7.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKMX2X4 
+                    VSS(0.0000)     6.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKMX2X6 
+                    VSS(0.0000)     7.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKMX2X8 
+                    VSS(0.0000)     8.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKXOR2X1 
+                    VSS(0.0000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKXOR2X2 
+                    VSS(0.0000)     4.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKXOR2X4 
+                    VSS(0.0000)     6.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+CLKXOR2X8 
+                    VSS(0.0000)     8.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFHQX1 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFHQX2 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFHQX4 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFHQX8 
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFNSRX1 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFNSRX2 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFNSRX4 
+                    VSS(0.0000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFNSRXL 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFQX1 
+                    VSS(0.0000)     8.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFQX2 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFQX4 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFQXL 
+                    VSS(0.0000)     8.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFRHQX1 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFRHQX2 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFRHQX4 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFRHQX8 
+                    VSS(0.0000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFRX1 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFRX2 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFRX4 
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFRXL 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSHQX1 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSHQX2 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSHQX4 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSHQX8 
+                    VSS(0.0000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSRHQX1 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSRHQX2 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSRHQX4 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSRHQX8 
+                    VSS(0.0000)     2.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSRX1 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSRX2 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSRX4 
+                    VSS(0.0000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSRXL 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSX1 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSX2 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSX4 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFSXL 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFTRX1 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFTRX2 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFTRX4 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFTRXL 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFX1 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFX2 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFX4 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DFFXL 
+                    VSS(0.0000)     9.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DLY1X1 
+                    VSS(0.0000)     4.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DLY1X4 
+                    VSS(0.0000)     8.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DLY2X1 
+                    VSS(0.0000)     8.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DLY2X4 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DLY3X1 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DLY3X4 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DLY4X1 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+DLY4X4 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFHQX1 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFHQX2 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFHQX4 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFHQX8 
+                    VSS(0.0000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFTRX1 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFTRX2 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFTRX4 
+                    VSS(0.0000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFTRXL 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFX1 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFX2 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFX4 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+EDFFXL 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+HEADER_SWITCH 
+                    TVDD(0.9000)     1.1e-15          EARLY(2 taps) EM(2 taps) IR(2 taps)
+                    VDD(0.9000)     2.3e-15          EARLY(18 taps) EM(18 taps) IR(18 taps)
+                    VSS(0.0000)     3.2e-15          EARLY(14 taps) EM(14 taps) IR(14 taps)
+INFO: This is a POWERGATE cell. The EM view of this cell.
+Following Powergates are driven by enable Pin NSLEEPIN
+	Powergate M2 has Idsat = 0.0005839A, Ileakage = 3.602e-05A, Ron = 254.722 Ohm at Voltage = 0.45 
+	                 Idsat = 0.0008977A, Ileakage = 5.216e-05A, Ron = 189.01 Ohm at Voltage = 0.63 
+	                 Idsat = 0.001208A, Ileakage = 7.151e-05A, Ron = 158.797 Ohm at Voltage = 0.81 
+	                 Idsat = 0.001361A, Ileakage = 8.244e-05A, Ron = 149.459 Ohm at Voltage = 0.9 
+	                 Idsat = 0.001664A, Ileakage = 0.0001075A, Ron = 137.179 Ohm at Voltage = 1.08 
+	                 Idsat = 0.001973A, Ileakage = 0.0001393A, Ron = 130.245 Ohm at Voltage = 1.26 
+	                 	Powergate M2 has Roff = 0 Ohm at Voltage = 0.45 
+	                                   Roff = 0 Ohm at Voltage = 0.63 
+	                                   Roff = 0 Ohm at Voltage = 0.81 
+	                                   Roff = 0 Ohm at Voltage = 0.9 
+	                                   Roff = 0 Ohm at Voltage = 1.08 
+	                                   Roff = 0 Ohm at Voltage = 1.26 
+	Powergate M3 has Idsat = 0.0005839A, Ileakage = 3.602e-05A, Ron = 254.722 Ohm at Voltage = 0.45 
+	                 Idsat = 0.0008977A, Ileakage = 5.216e-05A, Ron = 189.01 Ohm at Voltage = 0.63 
+	                 Idsat = 0.001208A, Ileakage = 7.151e-05A, Ron = 158.797 Ohm at Voltage = 0.81 
+	                 Idsat = 0.001361A, Ileakage = 8.244e-05A, Ron = 149.459 Ohm at Voltage = 0.9 
+	                 Idsat = 0.001664A, Ileakage = 0.0001075A, Ron = 137.179 Ohm at Voltage = 1.08 
+	                 Idsat = 0.001973A, Ileakage = 0.0001393A, Ron = 130.245 Ohm at Voltage = 1.26 
+	                 	Powergate M3 has Roff = 0 Ohm at Voltage = 0.45 
+	                                   Roff = 0 Ohm at Voltage = 0.63 
+	                                   Roff = 0 Ohm at Voltage = 0.81 
+	                                   Roff = 0 Ohm at Voltage = 0.9 
+	                                   Roff = 0 Ohm at Voltage = 1.08 
+	                                   Roff = 0 Ohm at Voltage = 1.26 
+
+INFO: This is a POWERGATE cell. The EARLY power grid view of this cell.
+Following Powergates are driven by enable Pin NSLEEPIN
+	Powergate PG_NSLEEPIN_1 has Idsat = 0.0011678A, Ileakage = 7.204e-05A, Ron = 127.361 Ohm at Voltage = 0.45 
+	                            Idsat = 0.0017954A, Ileakage = 0.00010432A, Ron = 94.5048 Ohm at Voltage = 0.63 
+	                            Idsat = 0.002416A, Ileakage = 0.00014302A, Ron = 79.3986 Ohm at Voltage = 0.81 
+	                            Idsat = 0.002722A, Ileakage = 0.00016488A, Ron = 74.7294 Ohm at Voltage = 0.9 
+	                            Idsat = 0.003328A, Ileakage = 0.000215A, Ron = 68.5897 Ohm at Voltage = 1.08 
+	                            Idsat = 0.003946A, Ileakage = 0.0002786A, Ron = 65.1225 Ohm at Voltage = 1.26 
+	                            	Powergate PG_NSLEEPIN_1 has Roff = 0 Ohm at Voltage = 0.45 
+	                                                         Roff = 0 Ohm at Voltage = 0.63 
+	                                                         Roff = 0 Ohm at Voltage = 0.81 
+	                                                         Roff = 0 Ohm at Voltage = 0.9 
+	                                                         Roff = 0 Ohm at Voltage = 1.08 
+	                                                         Roff = 0 Ohm at Voltage = 1.26 
+INFO: Powergate Ids-Vds tables are present.
+
+ Cell Type = POWER_GATE                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+HOLDX1 
+                    VSS(0.0000)     2.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+INVX1 
+                    VSS(0.0000)     1.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+INVX12 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+INVX16 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+INVX2 
+                    VSS(0.0000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+INVX20 
+                    VSS(0.0000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+INVX3 
+                    VSS(0.0000)     3.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+INVX4 
+                    VSS(0.0000)     4.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+INVX6 
+                    VSS(0.0000)     7.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+INVX8 
+                    VSS(0.0000)     9.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+INVXL 
+                    VSS(0.0000)     8.1e-16          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.1e-16          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MDFFHQX1 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MDFFHQX2 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MDFFHQX4 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MDFFHQX8 
+                    VSS(0.0000)     2.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX2X1 
+                    VSS(0.0000)     4.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX2X2 
+                    VSS(0.0000)     4.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX2X4 
+                    VSS(0.0000)     6.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX2X6 
+                    VSS(0.0000)     7.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX2X8 
+                    VSS(0.0000)     8.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX2XL 
+                    VSS(0.0000)     3.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX3X1 
+                    VSS(0.0000)     6.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX3X2 
+                    VSS(0.0000)     6.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX3X4 
+                    VSS(0.0000)     9.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX3XL 
+                    VSS(0.0000)     5.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX4X1 
+                    VSS(0.0000)     7.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX4X2 
+                    VSS(0.0000)     8.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX4X4 
+                    VSS(0.0000)     9.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MX4XL 
+                    VSS(0.0000)     7.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI2X1 
+                    VSS(0.0000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI2X2 
+                    VSS(0.0000)     6.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI2X4 
+                    VSS(0.0000)     9.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI2X6 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI2X8 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI2XL 
+                    VSS(0.0000)     3.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI3X1 
+                    VSS(0.0000)     8.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI3X2 
+                    VSS(0.0000)     8.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI3X4 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI3XL 
+                    VSS(0.0000)     7.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI4X1 
+                    VSS(0.0000)     9.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI4X2 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI4X4 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+MXI4XL 
+                    VSS(0.0000)     8.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2BX1 
+                    VSS(0.0000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2BX2 
+                    VSS(0.0000)     5.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2BX4 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2BXL 
+                    VSS(0.0000)     2.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2X1 
+                    VSS(0.0000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2X2 
+                    VSS(0.0000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2X4 
+                    VSS(0.0000)     9.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2X6 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2X8 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2XL 
+                    VSS(0.0000)     1.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3BX1 
+                    VSS(0.0000)     4.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3BX2 
+                    VSS(0.0000)     8.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3BX4 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3BXL 
+                    VSS(0.0000)     3.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3X1 
+                    VSS(0.0000)     3.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3X2 
+                    VSS(0.0000)     6.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3X4 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3X6 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3X8 
+                    VSS(0.0000)     2.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3XL 
+                    VSS(0.0000)     2.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4BBX1 
+                    VSS(0.0000)     6.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4BBX2 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4BBX4 
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4BBXL 
+                    VSS(0.0000)     4.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4BX1 
+                    VSS(0.0000)     5.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4BX2 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4BX4 
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4BXL 
+                    VSS(0.0000)     3.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4X1 
+                    VSS(0.0000)     4.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4X2 
+                    VSS(0.0000)     9.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4X4 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4X6 
+                    VSS(0.0000)     2.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4X8 
+                    VSS(0.0000)     3.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4XL 
+                    VSS(0.0000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2BX1 
+                    VSS(0.0000)     2.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2BX2 
+                    VSS(0.0000)     4.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2BX4 
+                    VSS(0.0000)     6.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2BXL 
+                    VSS(0.0000)     1.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2X1 
+                    VSS(0.0000)     2.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2X2 
+                    VSS(0.0000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2X4 
+                    VSS(0.0000)     8.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2X6 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2X8 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2XL 
+                    VSS(0.0000)     1.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3BX1 
+                    VSS(0.0000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3BX2 
+                    VSS(0.0000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3BX4 
+                    VSS(0.0000)     9.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3BXL 
+                    VSS(0.0000)     2.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3X1 
+                    VSS(0.0000)     2.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3X2 
+                    VSS(0.0000)     5.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3X4 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3X6 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3X8 
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3XL 
+                    VSS(0.0000)     1.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4BBX1 
+                    VSS(0.0000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4BBX2 
+                    VSS(0.0000)     7.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4BBX4 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4BBXL 
+                    VSS(0.0000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4BX1 
+                    VSS(0.0000)     3.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4BX2 
+                    VSS(0.0000)     5.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4BX4 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4BXL 
+                    VSS(0.0000)     2.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4X1 
+                    VSS(0.0000)     3.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4X2 
+                    VSS(0.0000)     5.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4X4 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4X6 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4X8 
+                    VSS(0.0000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4XL 
+                    VSS(0.0000)     1.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OA21X1 
+                    VSS(0.0000)     3.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OA21X2 
+                    VSS(0.0000)     4.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OA21X4 
+                    VSS(0.0000)     7.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OA21XL 
+                    VSS(0.0000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OA22X1 
+                    VSS(0.0000)     3.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OA22X2 
+                    VSS(0.0000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OA22X4 
+                    VSS(0.0000)     8.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OA22XL 
+                    VSS(0.0000)     3.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI211X1 
+                    VSS(0.0000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI211X2 
+                    VSS(0.0000)     8.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI211X4 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI211XL 
+                    VSS(0.0000)     2.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI21X1 
+                    VSS(0.0000)     3.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI21X2 
+                    VSS(0.0000)     6.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI21X4 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI21XL 
+                    VSS(0.0000)     1.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI221X1 
+                    VSS(0.0000)     5.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI221X2 
+                    VSS(0.0000)     9.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI221X4 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI221XL 
+                    VSS(0.0000)     3.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI222X1 
+                    VSS(0.0000)     5.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI222X2 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI222X4 
+                    VSS(0.0000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI222XL 
+                    VSS(0.0000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI22X1 
+                    VSS(0.0000)     4.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI22X2 
+                    VSS(0.0000)     7.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI22X4 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI22XL 
+                    VSS(0.0000)     2.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI2BB1X1 
+                    VSS(0.0000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI2BB1X2 
+                    VSS(0.0000)     5.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI2BB1X4 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI2BB1XL 
+                    VSS(0.0000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI2BB2X1 
+                    VSS(0.0000)     6.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI2BB2X2 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI2BB2X4 
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI2BB2XL 
+                    VSS(0.0000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI31X1 
+                    VSS(0.0000)     3.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI31X2 
+                    VSS(0.0000)     7.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI31X4 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI31XL 
+                    VSS(0.0000)     2.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI32X1 
+                    VSS(0.0000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI32X2 
+                    VSS(0.0000)     9.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI32X4 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI32XL 
+                    VSS(0.0000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI33X1 
+                    VSS(0.0000)     5.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI33X2 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI33X4 
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OAI33XL 
+                    VSS(0.0000)     3.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR2X1 
+                    VSS(0.0000)     2.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR2X2 
+                    VSS(0.0000)     3.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR2X4 
+                    VSS(0.0000)     6.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR2X6 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR2X8 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR2XL 
+                    VSS(0.0000)     2.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR3X1 
+                    VSS(0.0000)     2.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.7e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR3X2 
+                    VSS(0.0000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR3X4 
+                    VSS(0.0000)     6.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR3X6 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR3X8 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR3XL 
+                    VSS(0.0000)     2.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR4X1 
+                    VSS(0.0000)     2.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR4X2 
+                    VSS(0.0000)     3.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR4X4 
+                    VSS(0.0000)     7.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR4X6 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR4X8 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+OR4XL 
+                    VSS(0.0000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+RING_SWITCH 
+                    TVDD(0.9000)     1.1e-15          EARLY(2 taps) EM(2 taps) IR(2 taps)
+                    VDD(0.9000)     2.3e-15          EARLY(2 taps) EM(2 taps) IR(2 taps)
+                    VSS(0.0000)     3.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+INFO: This is a POWERGATE cell. The EM view of this cell.
+Following Powergates are driven by enable Pin NSLEEPIN
+	Powergate MI52_0 has Idsat = 0.0005839A, Ileakage = 3.602e-05A, Ron = 254.722 Ohm at Voltage = 0.45 
+	                     Idsat = 0.0008977A, Ileakage = 5.216e-05A, Ron = 189.01 Ohm at Voltage = 0.63 
+	                     Idsat = 0.001208A, Ileakage = 7.151e-05A, Ron = 158.797 Ohm at Voltage = 0.81 
+	                     Idsat = 0.001361A, Ileakage = 8.244e-05A, Ron = 149.459 Ohm at Voltage = 0.9 
+	                     Idsat = 0.001664A, Ileakage = 0.0001075A, Ron = 137.179 Ohm at Voltage = 1.08 
+	                     Idsat = 0.001973A, Ileakage = 0.0001393A, Ron = 130.245 Ohm at Voltage = 1.26 
+	                     	Powergate MI52_0 has Roff = 0 Ohm at Voltage = 0.45 
+	                                           Roff = 0 Ohm at Voltage = 0.63 
+	                                           Roff = 0 Ohm at Voltage = 0.81 
+	                                           Roff = 0 Ohm at Voltage = 0.9 
+	                                           Roff = 0 Ohm at Voltage = 1.08 
+	                                           Roff = 0 Ohm at Voltage = 1.26 
+	Powergate MI52_1 has Idsat = 0.0005839A, Ileakage = 3.602e-05A, Ron = 254.722 Ohm at Voltage = 0.45 
+	                     Idsat = 0.0008977A, Ileakage = 5.216e-05A, Ron = 189.01 Ohm at Voltage = 0.63 
+	                     Idsat = 0.001208A, Ileakage = 7.151e-05A, Ron = 158.797 Ohm at Voltage = 0.81 
+	                     Idsat = 0.001361A, Ileakage = 8.244e-05A, Ron = 149.459 Ohm at Voltage = 0.9 
+	                     Idsat = 0.001664A, Ileakage = 0.0001075A, Ron = 137.179 Ohm at Voltage = 1.08 
+	                     Idsat = 0.001973A, Ileakage = 0.0001393A, Ron = 130.245 Ohm at Voltage = 1.26 
+	                     	Powergate MI52_1 has Roff = 0 Ohm at Voltage = 0.45 
+	                                           Roff = 0 Ohm at Voltage = 0.63 
+	                                           Roff = 0 Ohm at Voltage = 0.81 
+	                                           Roff = 0 Ohm at Voltage = 0.9 
+	                                           Roff = 0 Ohm at Voltage = 1.08 
+	                                           Roff = 0 Ohm at Voltage = 1.26 
+
+INFO: This is a POWERGATE cell. The EARLY power grid view of this cell.
+Following Powergates are driven by enable Pin NSLEEPIN
+	Powergate PG_NSLEEPIN_1 has Idsat = 0.0011678A, Ileakage = 7.204e-05A, Ron = 127.361 Ohm at Voltage = 0.45 
+	                            Idsat = 0.0017954A, Ileakage = 0.00010432A, Ron = 94.5048 Ohm at Voltage = 0.63 
+	                            Idsat = 0.002416A, Ileakage = 0.00014302A, Ron = 79.3986 Ohm at Voltage = 0.81 
+	                            Idsat = 0.002722A, Ileakage = 0.00016488A, Ron = 74.7294 Ohm at Voltage = 0.9 
+	                            Idsat = 0.003328A, Ileakage = 0.000215A, Ron = 68.5897 Ohm at Voltage = 1.08 
+	                            Idsat = 0.003946A, Ileakage = 0.0002786A, Ron = 65.1225 Ohm at Voltage = 1.26 
+	                            	Powergate PG_NSLEEPIN_1 has Roff = 0 Ohm at Voltage = 0.45 
+	                                                         Roff = 0 Ohm at Voltage = 0.63 
+	                                                         Roff = 0 Ohm at Voltage = 0.81 
+	                                                         Roff = 0 Ohm at Voltage = 0.9 
+	                                                         Roff = 0 Ohm at Voltage = 1.08 
+	                                                         Roff = 0 Ohm at Voltage = 1.26 
+INFO: Powergate Ids-Vds tables are present.
+
+ Cell Type = POWER_GATE                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFHQX1 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFHQX2 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFHQX4 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFHQX8 
+                    VSS(0.0000)     2.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFNSRX1 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFNSRX2 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFNSRX4 
+                    VSS(0.0000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFNSRXL 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFQX1 
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFQX2 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFQX4 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFQXL 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFRHQX1 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFRHQX2 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFRHQX4 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFRHQX8 
+                    VSS(0.0000)     2.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFRX1 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFRX2 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFRX4 
+                    VSS(0.0000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFRXL 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSHQX1 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSHQX2 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSHQX4 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSHQX8 
+                    VSS(0.0000)     2.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSRHQX1 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSRHQX2 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSRHQX4 
+                    VSS(0.0000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSRHQX8 
+                    VSS(0.0000)     2.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSRX1 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSRX2 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSRX4 
+                    VSS(0.0000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSRXL 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSX1 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSX2 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSX4 
+                    VSS(0.0000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFSXL 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFTRX1 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFTRX2 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFTRX4 
+                    VSS(0.0000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFTRXL 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFX1 
+                    VSS(0.0000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFX2 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFX4 
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFXL 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFHQX1 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFHQX2 
+                    VSS(0.0000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFHQX4 
+                    VSS(0.0000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFHQX8 
+                    VSS(0.0000)     3.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFTRX1 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFTRX2 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFTRX4 
+                    VSS(0.0000)     2.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFTRXL 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFX1 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFX2 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFX4 
+                    VSS(0.0000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SEDFFXL 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SMDFFHQX1 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SMDFFHQX2 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SMDFFHQX4 
+                    VSS(0.0000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+SMDFFHQX8 
+                    VSS(0.0000)     2.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TBUFX1 
+                    VSS(0.0000)     4.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TBUFX12 
+                    VSS(0.0000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TBUFX16 
+                    VSS(0.0000)     2.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TBUFX2 
+                    VSS(0.0000)     4.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.9e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TBUFX20 
+                    VSS(0.0000)     3.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TBUFX3 
+                    VSS(0.0000)     7.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TBUFX4 
+                    VSS(0.0000)     8.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TBUFX6 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TBUFX8 
+                    VSS(0.0000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.5e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TBUFXL 
+                    VSS(0.0000)     4.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TIEHI 
+                    VSS(0.0000)     4.0e-16          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.0e-16          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TIELO 
+                    VSS(0.0000)     4.6e-16          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.6e-16          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNCAX12 
+                    VSS(0.0000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNCAX16 
+                    VSS(0.0000)     2.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNCAX2 
+                    VSS(0.0000)     8.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNCAX20 
+                    VSS(0.0000)     3.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNCAX3 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNCAX4 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNCAX6 
+                    VSS(0.0000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.6e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNCAX8 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNSRX1 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNSRX2 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNSRX4 
+                    VSS(0.0000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNSRXL 
+                    VSS(0.0000)     9.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNTSCAX12 
+                    VSS(0.0000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNTSCAX16 
+                    VSS(0.0000)     2.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.9e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNTSCAX2 
+                    VSS(0.0000)     9.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNTSCAX20 
+                    VSS(0.0000)     3.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     3.3e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNTSCAX3 
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNTSCAX4 
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNTSCAX6 
+                    VSS(0.0000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.7e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNTSCAX8 
+                    VSS(0.0000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.8e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNX1 
+                    VSS(0.0000)     9.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.1e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNX2 
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNX4 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATNXL 
+                    VSS(0.0000)     7.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATSRX1 
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATSRX2 
+                    VSS(0.0000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     1.4e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATSRX4 
+                    VSS(0.0000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATSRXL 
+                    VSS(0.0000)     8.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATX1 
+                    VSS(0.0000)     8.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     8.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATX2 
+                    VDD(0.9000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     1.2e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATX4 
+                    VSS(0.0000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     2.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+TLATXL 
+                    VSS(0.0000)     7.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.4e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XNOR2X1 
+                    VSS(0.0000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XNOR2X2 
+                    VSS(0.0000)     5.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     5.3e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XNOR2X4 
+                    VSS(0.0000)     7.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     7.6e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XNOR2XL 
+                    VSS(0.0000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XNOR3X1 
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XNOR3XL 
+                    VSS(0.0000)     9.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     9.8e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XOR2X1 
+                    VSS(0.0000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.2e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XOR2X2 
+                    VSS(0.0000)     4.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XOR2X4 
+                    VSS(0.0000)     6.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     6.5e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XOR2XL 
+                    VSS(0.0000)     4.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VDD(0.9000)     4.0e-15          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XOR3X1 
+                    VDD(0.9000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     1.1e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+XOR3XL 
+                    VDD(0.9000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+                    VSS(0.0000)     1.0e-14          EARLY(1 taps) EM(1 taps) IR(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
