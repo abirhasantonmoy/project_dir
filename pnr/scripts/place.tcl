@@ -14,6 +14,8 @@ specifyCellPad SDF* -left 1 -right 1
 specifyCellPad DFF* -left 1 -right 1
 
 place_design
+setTieHiLoMode -maxFanout 10 -maxDistance 500 -cell "TIEHI TIELO" -prefix TIEHILO
+addTieHiLo
 mkdir -p reports/place_reports
 checkDesign -all > reports/place_reports/place_Design_checkDesign.rpt
 
